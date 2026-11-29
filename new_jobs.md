@@ -5513,3 +5513,4 @@
 - PayPal - Data Scientist Intern (San Jose, CA) https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Data-Scientist-Intern---Summer-2027_R0138582 · posted 2026-11-05
 - PayPal - Machine Learning Engineer Intern (San Jose, CA) https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Machine-Learning-Engineer-Intern---Summer-2027_R0138581 · posted 2026-11-05
 - TTM Technologies - Software Engineer Intern (Farmingdale, NY) https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Farmingdale-NY/Software-Engineering-Internship_R17948 · posted 2026-09-09
+- Honeywell - Intern Bachelors Software Eng (Bengaluru, Karnataka, India) https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/161703 · posted 2026-11-29
