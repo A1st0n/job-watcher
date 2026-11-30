@@ -5525,3 +5525,6 @@
 - Amazon - Critical Infrastructure Engineer Intern, Fielding Engineering (Jakarta, JABODETABEK, IDN) https://www.amazon.jobs/en/jobs/10616252/critical-infrastructure-engineer-intern-fielding-engineering · posted 2026-11-30
 - Trimble - Software Engineer Intern (Lake Oswego, OR) https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---OR-Lake-Oswego/Software-Engineering-Intern_R58214 · posted 2026-11-29
 - Travelers - Data Science Leadership Development Program Intern (Hartford, CT, St Paul, MN) https://travelers.wd5.myworkdayjobs.com/External/job/CT---Hartford/Data-Science-Leadership-Development-Program--DSLDP--Intern_R-53886-1 · posted 2026-11-30
+- Bosch - Extracurricular Internship: Embedded Firmware Support & GUI Developer (f/m/div.)  (Ovar) https://jobs.smartrecruiters.com/BoschGroup/744000164239489 · posted 2026-11-30
+- Nucor - Software Engineer Intern (Rock Hill, SC) https://jobs.nucor.com/job/Rock-Hill-Software-Engineer-Intern-SC-29730/1453148000/?ats=successfactors · posted 2026-11-30
+- MSCI - Software Engineer (NYC) https://globalcareers-msci.icims.com/jobs/6079/job?mobile=true&needsRedirect=false · posted 2026-11-30
