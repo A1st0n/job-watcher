@@ -5573,3 +5573,32 @@
 - Honeywell - Intern Bachelors Software Engineer (Des Moines, IA, United States) https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/158336 · posted 2026-11-30
 - KLA - Software Quality Engineering Intern (Milpitas, CA) https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Software-Quality-Engineering-Intern_2642233-2 · posted 2026-11-30
 - RTX - Software Engineer I (Onsite) (US-IA-CEDAR RAPIDS-130 ~ 5350 C Ave NE ~ BLDG 130) https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-IA-CEDAR-RAPIDS-130--5350-C-Ave-NE--BLDG-130/Software-Engineer-I--Onsite-_01891149 · posted 2026-11-30
+- Visa - Systems Engineer Intern - Summer 2027, Austin, TX (US - Austin, TX) https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/Systems-Engineer-Intern---Summer-2027--Austin--TX_REF091124W-1 · posted 2026-11-30
+- Nightwing Intelligence Solutions - Cyber Engineer Intern (Sterling, VA) https://nwis.wd12.myworkdayjobs.com/NW/job/VA543-22270-Pacific-Boulevard-Sterling-VA/Cyber-Engineering-Internship_JR102294 · posted 2026-11-30
+- Nightwing Intelligence Solutions - Cyber Engineering Intern (Greenville, SC) https://nwis.wd12.myworkdayjobs.com/NW/job/SC102-10-Patewood-Drive-Suite-200-Greenville-SC/Cyber-Engineering-Intern_JR102293 · posted 2026-11-30
+- Honeywell - Software Engineer Intern (Des Moines, IA) https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/158336 · posted 2026-11-30
+- BCM One - AI Automation Intern (Grand Rapids, MI, Alpharetta, GA, Blue Bell, PA, Herndon, VA) https://bcmone.bamboohr.com/careers/628/ · posted 2026-11-30
+- Staples - Supply Chain Data & AI Intern (Framingham, MA) https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/77704 · posted 2026-11-30
+- National Laboratory of the Rockies - Spring Semester Undergraduate Intern - Vehicle Infrastructure Analysis (Golden, CO) https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Spring-Semester-Undergraduate-Intern---Vehicle-Infrastructure-Analysis_R14639 · posted 2026-11-30
+- CIBC - Software Engineer Intern (Chicago, IL) https://cibc.wd3.myworkdayjobs.com/campus/job/Chicago-IL/XMLNAME-2027-UIUC-City-Scholar_2620135 · posted 2026-11-30
+- Toyota Research Institute - Robotics Intern - Mobile Manipulation (Los Altos, CA) https://jobs.lever.co/tri/6bd01d1f-bad6-45f3-984a-4ec2eefa6b72/apply · posted 2026-11-30
+- Keysight Technologies - Applied AI Intern - RAG & Agents (Santa Rosa, CA) https://jobs.keysight.com/jobs/58554?icims=1&lang=en-us · posted 2026-11-30
+- Qualcomm - Embedded Software Engineering Intern - Interim Engineering Intern - Systems (Markham, ON, Canada) https://qualcomm.eightfold.ai/careers/job/446722433802 · posted 2026-11-30
+- Dairyland Power Cooperative - Software Engineer Intern (La Crosse, WI) https://dairynet.wd1.myworkdayjobs.com/DPCcareers/job/La-Crosse-Wisconsin/Intern--Software-Engineering_JR101118 · posted 2026-11-30
+- Meta - Research Scientist Intern - AI Core Machine Learning (NYC) https://www.metacareers.com/jobs/2725531314532977 · posted 2026-11-30
+- Mariner Finance - .NET Developer Intern (Nottingham, MD) https://careers-marinerfinance.icims.com/jobs/2644/job?mobile=true&needsRedirect=false · posted 2026-11-30
+- Intuitive Surgical - AI/ML Engineer Intern (Sunnyvale, CA) https://jobs.smartrecruiters.com/Intuitive/744000164381059 · posted 2026-11-30
+- Ralliant - Software Platform Engineer Intern (Beaverton, OR) https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11321 · posted 2026-11-30
+- Ralliant - Software Engineer Intern (Beaverton, OR) https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11320 · posted 2026-11-30
+- Thornton Tomasetti - AI & Computer Vision Intern (NYC) https://tt.wd503.myworkdayjobs.com/thorntontomasetti/job/New-York-NY-USA/AI---Computer-Vision-Intern_R7675 · posted 2026-11-30
+- Anduril - Business Systems Engineer Intern (Costa Mesa, CA) https://boards.greenhouse.io/andurilindustries/jobs/5275848007 · posted 2026-11-30
+- KPMG - AI Builder Intern/Co-op (Montreal, QC, Canada, Toronto, ON, Canada, Calgary, AB, Canada, Vancouver, BC, Canada) https://careers.kpmg.ca/jobs/38679?icims=1&lang=en-us · posted 2026-11-30
+- Garmin - Embedded Software Engineer Intern - Audio Products (Portland, OR) https://careers.garmin.com/jobs/19887?icims=1&lang=en-us · posted 2026-11-30
+- CareSource - Software Engineer Intern (Remote in USA) https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Software-Engineer_R14137 · posted 2026-11-30
+- Amazon - Software Developer Engineer Intern (San Jose, CA, San José Province, San José, Costa Rica) https://amazon.jobs/en/jobs/10617199/software-dev-engineer-intern · posted 2026-11-30
+- Northrop Grumman - Associate Embedded Software Engineer (Roy, UT) https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Utah-Roy/XMLNAME-2027-Associate-Embedded-Software-Engineer---Roy-UT_R10262293-1 · posted 2026-11-30
+- Varsity Brands - Full Stack Developer (Farmers Branch, TX, Indianapolis, IN) https://varsitybrands.wd503.myworkdayjobs.com/externalcareersite/job/Full-Stack-Developer_JR114516 · posted 2026-11-30
+- SBA Communications - UAS Automation & AI Specialist - Drone Program (Boca Raton, FL) https://sbasite.wd5.myworkdayjobs.com/SBA_Communications_Careers/job/Boca-Raton-FL-Corporate-Office/UAS-Automation---AI-Specialist_JR102771 · posted 2026-11-30
+- Amazon - Software Developer Engineer (San Jose, CA, San José Province, San José, Costa Rica) https://amazon.jobs/en/jobs/10616800/software-dev-engineer · posted 2026-11-30
+- Eide Bailly - AI Engineer (Remote in USA) https://eb-eidebailly.icims.com/jobs/10092/job?mobile=true&needsRedirect=false · posted 2026-11-30
+- Booz Allen - Software Engineer (Rome, NY) https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Rome-NY/Software-Engineer_R0254410 · posted 2026-11-30
