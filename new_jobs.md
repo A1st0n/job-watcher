@@ -5560,3 +5560,5 @@
 - Anduril - 2027 Business Systems Engineer Intern - AES (Costa Mesa, California, United States) https://boards.greenhouse.io/andurilindustries/jobs/5275848007?gh_jid=5275848007 · posted 2026-11-30
 - Cadence - AI Transformation Associate Intern for Marketing (CESSON SEVIGNE 01) https://cadence.wd1.myworkdayjobs.com/External_Careers/job/CESSON-SEVIGNE-01/AI-Transformation-Associate-Intern-for-Marketing_R57392-1 · posted 2026-11-30
 - Trimble - Firmware Engineering Intern (US - OH, Dayton) https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/Firmware-Engineering-Intern_R58163 · posted 2026-11-30
+- Trimble - Software Engineering Intern (US - NH, Portsmouth) https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---NH-Portsmouth/Software-Engineering-Intern_R57965 · posted 2026-11-30
+- Gusto - Software Engineer Internship (Summer 2027) (New York, NY - Hybrid; San Francisco, CA - Hybrid) https://job-boards.greenhouse.io/gusto/jobs/8415853 · posted 2026-11-30
