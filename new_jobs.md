@@ -5572,3 +5572,4 @@
 - Lockheed Martin - Test Engineering Summer Intern (Archbald, PA) https://lockheedmartin.eightfold.ai/careers/job/996477705552 · posted 2026-11-30
 - Honeywell - Intern Bachelors Software Engineer (Des Moines, IA, United States) https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/158336 · posted 2026-11-30
 - KLA - Software Quality Engineering Intern (Milpitas, CA) https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Software-Quality-Engineering-Intern_2642233-2 · posted 2026-11-30
+- RTX - Software Engineer I (Onsite) (US-IA-CEDAR RAPIDS-130 ~ 5350 C Ave NE ~ BLDG 130) https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-IA-CEDAR-RAPIDS-130--5350-C-Ave-NE--BLDG-130/Software-Engineer-I--Onsite-_01891149 · posted 2026-11-30
