@@ -5530,3 +5530,5 @@
 - MSCI - Software Engineer (NYC) https://globalcareers-msci.icims.com/jobs/6079/job?mobile=true&needsRedirect=false · posted 2026-11-30
 - Accenture - Software Engineer (C++) Internship Program (She/He/They) () https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/Software-Engineer--C----Internship-Program--She-He-They-_R00375758-1 · posted 2026-11-30
 - Valnet Freelance - AI Operations Analyst (Saint-Laurent, Montreal, QC, Canada) https://valnetconcept.applytojob.com/apply/ao02yw8amd/AI-Operations-Analyst · posted 2026-11-17
+- Analog Devices - RF & Embedded Software Intern (Germany, Munich, Otl-Aicher-Strasse) https://analogdevices.wd1.myworkdayjobs.com/External/job/Germany-Munich-Otl-Aicher-Strasse/RF---Embedded-Software-Intern_R267086 · posted 2026-11-30
+- Theodo - Graduate Software Engineer (London, UK) https://jobs.lever.co/theodo/50719697-c4ea-4936-afad-aa887da576d0/apply · posted 2026-07-23
