@@ -5520,3 +5520,4 @@
 - Micron - Intern - Product Development AI (Boise, ID - Main Site) https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Product-Development-AI_JR116871 · posted 2026-11-30
 - Micron Technology - Product Development AI Intern (Boise, ID) https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Product-Development-AI_JR116871 · posted 2026-11-29
 - Honeywell - Intern Bachelors Software Eng (Bengaluru, Karnataka, India) https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/161770 · posted 2026-11-30
+- Intel - Graduate Talent (Firmware Development) (Malaysia, Penang) https://intel.wd1.myworkdayjobs.com/External/job/Malaysia-Penang/Graduate-Talent--Firmware-Development-_JR0288970 · posted 2026-11-30
