@@ -5555,3 +5555,4 @@
 - Bosch - Digital Design Intern - AI + Automation - Summer 2027 - Diablo Tools (Atlanta, GA) https://jobs.smartrecruiters.com/BoschGroup/744000164349935 · posted 2026-11-30
 - Bosch - Video Production Intern - AI & Automation - Summer 2027 - Diablo Tools (Atlanta, GA) https://jobs.smartrecruiters.com/BoschGroup/744000164350259 · posted 2026-11-30
 - Fiserv - Software Development Engineering - Professional II (King of Prussia, PA, Alpharetta, GA) https://fiserv.wd5.myworkdayjobs.com/ext/job/Alpharetta-Georgia/Software-Development-Engineering---Professional-II_R-10407128 · posted 2026-11-30
+- Blacksmith - Software Engineering Intern (New York City) https://jobs.ashbyhq.com/Blacksmith/0536033c-4e6a-4aa5-8418-d412a4ae6374 · posted 2026-11-30
