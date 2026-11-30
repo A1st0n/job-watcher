@@ -5562,3 +5562,5 @@
 - Trimble - Firmware Engineering Intern (US - OH, Dayton) https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/Firmware-Engineering-Intern_R58163 · posted 2026-11-30
 - Trimble - Software Engineering Intern (US - NH, Portsmouth) https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---NH-Portsmouth/Software-Engineering-Intern_R57965 · posted 2026-11-30
 - Gusto - Software Engineer Internship (Summer 2027) (New York, NY - Hybrid; San Francisco, CA - Hybrid) https://job-boards.greenhouse.io/gusto/jobs/8415853 · posted 2026-11-30
+- Texas Instruments - Systems Engineering Intern - Edge AI (Dallas, TX, United States) https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016332 · posted 2026-11-30
+- Intuitive Surgical - AI/ML Engineer Intern (Sunnyvale, CA) https://jobs.smartrecruiters.com/Intuitive/744000164381059 · posted 2026-11-30
