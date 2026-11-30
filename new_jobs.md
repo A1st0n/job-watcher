@@ -5566,3 +5566,5 @@
 - Intuitive Surgical - AI/ML Engineer Intern (Sunnyvale, CA) https://jobs.smartrecruiters.com/Intuitive/744000164381059 · posted 2026-11-30
 - Texas Instruments - Product/Test Engineering Intern (Dallas, TX, United States) https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25019774 · posted 2026-11-30
 - Caterpillar - 2027 Summer Intern - Information Technology (Nashville, Tennessee) https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Nashville-Tennessee/XMLNAME-2027-Summer-Intern---Information-Technology_R0000387802 · posted 2026-11-30
+- Visa - Associate Software Engineer, PWD (BR - Remote - Brazil) https://visa.wd5.myworkdayjobs.com/Visa/job/BR---Remote---Brazil/Associate-Software-Engineer--PWD_REF090491W · posted 2026-11-30
+- RTX - Software Engineering Intern (Summer 2027) (US-CA-EL SEGUNDO-R01 ~ 2000 E Imperial Hwy ~ BLDG R01) https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-CA-EL-SEGUNDO-R01--2000-E-Imperial-Hwy--BLDG-R01/Software-Engineering-Intern--Summer-2027-_01890927 · posted 2026-11-30
