@@ -5571,3 +5571,4 @@
 - Amazon - Software Dev Engineer Intern (San Jose, San Jose, CRI) https://www.amazon.jobs/en/jobs/10617199/software-dev-engineer-intern · posted 2026-11-30
 - Lockheed Martin - Test Engineering Summer Intern (Archbald, PA) https://lockheedmartin.eightfold.ai/careers/job/996477705552 · posted 2026-11-30
 - Honeywell - Intern Bachelors Software Engineer (Des Moines, IA, United States) https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/158336 · posted 2026-11-30
+- KLA - Software Quality Engineering Intern (Milpitas, CA) https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Software-Quality-Engineering-Intern_2642233-2 · posted 2026-11-30
