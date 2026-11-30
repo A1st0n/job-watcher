@@ -5534,3 +5534,5 @@
 - Theodo - Graduate Software Engineer (London, UK) https://jobs.lever.co/theodo/50719697-c4ea-4936-afad-aa887da576d0/apply · posted 2026-07-23
 - Bosch - Extracurricular Internship: Embedded Data Engineer Intern – AI & Computer Vision (f/m/div.) (Ovar) https://jobs.smartrecruiters.com/BoschGroup/744000164291879 · posted 2026-11-30
 - Nvidia - Software Engineer Intern - Test Infrastructure (Germany, Wuerselen) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Wuerselen/Software-Engineer-Intern---Test-Infrastructure_JR2030593 · posted 2026-11-30
+- Northrop Grumman - Software Engineer (McLean, VA, Dulles, VA) https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Dulles/XMLNAME-2027-Software-Engineer-Dulles-VA_R10256306 · posted 2026-10-15
+- Third Bridge Group - Associate/Junior Software Engineer (London, UK) https://job-boards.eu.greenhouse.io/thirdbridge/jobs/5054904101?gh_jid=5054904101 · posted 2026-11-30
