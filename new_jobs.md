@@ -5518,3 +5518,4 @@
 - Honeywell - Intern Bachelors Software Eng (Bengaluru, Karnataka, India) https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/161711 · posted 2026-11-29
 - Thermo Fisher - Software Development Intern (Brno, Czechia) https://thermofisher.wd5.myworkdayjobs.com/ThermofisherCareers/job/Brno-Czechia/Software-Development-Intern_R-01374040 · posted 2026-11-29
 - Micron - Intern - Product Development AI (Boise, ID - Main Site) https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Product-Development-AI_JR116871 · posted 2026-11-30
+- Micron Technology - Product Development AI Intern (Boise, ID) https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Product-Development-AI_JR116871 · posted 2026-11-29
