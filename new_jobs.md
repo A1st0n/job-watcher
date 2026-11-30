@@ -5556,3 +5556,7 @@
 - Bosch - Video Production Intern - AI & Automation - Summer 2027 - Diablo Tools (Atlanta, GA) https://jobs.smartrecruiters.com/BoschGroup/744000164350259 · posted 2026-11-30
 - Fiserv - Software Development Engineering - Professional II (King of Prussia, PA, Alpharetta, GA) https://fiserv.wd5.myworkdayjobs.com/ext/job/Alpharetta-Georgia/Software-Development-Engineering---Professional-II_R-10407128 · posted 2026-11-30
 - Blacksmith - Software Engineering Intern (New York City) https://jobs.ashbyhq.com/Blacksmith/0536033c-4e6a-4aa5-8418-d412a4ae6374 · posted 2026-11-30
+- Capital One - Current Master's - Data Science Internship - Summer 2027 (8 Locations) https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Current-Master-s---Data-Science-Internship---Summer-2027_R244285-1 · posted 2026-11-30
+- Anduril - 2027 Business Systems Engineer Intern - AES (Costa Mesa, California, United States) https://boards.greenhouse.io/andurilindustries/jobs/5275848007?gh_jid=5275848007 · posted 2026-11-30
+- Cadence - AI Transformation Associate Intern for Marketing (CESSON SEVIGNE 01) https://cadence.wd1.myworkdayjobs.com/External_Careers/job/CESSON-SEVIGNE-01/AI-Transformation-Associate-Intern-for-Marketing_R57392-1 · posted 2026-11-30
+- Trimble - Firmware Engineering Intern (US - OH, Dayton) https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/Firmware-Engineering-Intern_R58163 · posted 2026-11-30
