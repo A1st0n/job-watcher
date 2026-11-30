@@ -5528,3 +5528,5 @@
 - Bosch - Extracurricular Internship: Embedded Firmware Support & GUI Developer (f/m/div.)  (Ovar) https://jobs.smartrecruiters.com/BoschGroup/744000164239489 · posted 2026-11-30
 - Nucor - Software Engineer Intern (Rock Hill, SC) https://jobs.nucor.com/job/Rock-Hill-Software-Engineer-Intern-SC-29730/1453148000/?ats=successfactors · posted 2026-11-30
 - MSCI - Software Engineer (NYC) https://globalcareers-msci.icims.com/jobs/6079/job?mobile=true&needsRedirect=false · posted 2026-11-30
+- Accenture - Software Engineer (C++) Internship Program (She/He/They) () https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/Software-Engineer--C----Internship-Program--She-He-They-_R00375758-1 · posted 2026-11-30
+- Valnet Freelance - AI Operations Analyst (Saint-Laurent, Montreal, QC, Canada) https://valnetconcept.applytojob.com/apply/ao02yw8amd/AI-Operations-Analyst · posted 2026-11-17
