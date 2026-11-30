@@ -5564,3 +5564,5 @@
 - Gusto - Software Engineer Internship (Summer 2027) (New York, NY - Hybrid; San Francisco, CA - Hybrid) https://job-boards.greenhouse.io/gusto/jobs/8415853 · posted 2026-11-30
 - Texas Instruments - Systems Engineering Intern - Edge AI (Dallas, TX, United States) https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016332 · posted 2026-11-30
 - Intuitive Surgical - AI/ML Engineer Intern (Sunnyvale, CA) https://jobs.smartrecruiters.com/Intuitive/744000164381059 · posted 2026-11-30
+- Texas Instruments - Product/Test Engineering Intern (Dallas, TX, United States) https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25019774 · posted 2026-11-30
+- Caterpillar - 2027 Summer Intern - Information Technology (Nashville, Tennessee) https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Nashville-Tennessee/XMLNAME-2027-Summer-Intern---Information-Technology_R0000387802 · posted 2026-11-30
