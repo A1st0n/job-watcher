@@ -5568,3 +5568,6 @@
 - Caterpillar - 2027 Summer Intern - Information Technology (Nashville, Tennessee) https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Nashville-Tennessee/XMLNAME-2027-Summer-Intern---Information-Technology_R0000387802 · posted 2026-11-30
 - Visa - Associate Software Engineer, PWD (BR - Remote - Brazil) https://visa.wd5.myworkdayjobs.com/Visa/job/BR---Remote---Brazil/Associate-Software-Engineer--PWD_REF090491W · posted 2026-11-30
 - RTX - Software Engineering Intern (Summer 2027) (US-CA-EL SEGUNDO-R01 ~ 2000 E Imperial Hwy ~ BLDG R01) https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-CA-EL-SEGUNDO-R01--2000-E-Imperial-Hwy--BLDG-R01/Software-Engineering-Intern--Summer-2027-_01890927 · posted 2026-11-30
+- Amazon - Software Dev Engineer Intern (San Jose, San Jose, CRI) https://www.amazon.jobs/en/jobs/10617199/software-dev-engineer-intern · posted 2026-11-30
+- Lockheed Martin - Test Engineering Summer Intern (Archbald, PA) https://lockheedmartin.eightfold.ai/careers/job/996477705552 · posted 2026-11-30
+- Honeywell - Intern Bachelors Software Engineer (Des Moines, IA, United States) https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/158336 · posted 2026-11-30
