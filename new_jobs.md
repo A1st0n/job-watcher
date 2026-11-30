@@ -5522,3 +5522,6 @@
 - Honeywell - Intern Bachelors Software Eng (Bengaluru, Karnataka, India) https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/161770 · posted 2026-11-30
 - Intel - Graduate Talent (Firmware Development) (Malaysia, Penang) https://intel.wd1.myworkdayjobs.com/External/job/Malaysia-Penang/Graduate-Talent--Firmware-Development-_JR0288970 · posted 2026-11-30
 - Trimble - Software Engineering Intern (US - OR, Lake Oswego) https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OR-Lake-Oswego/Software-Engineering-Intern_R58214 · posted 2026-11-30
+- Amazon - Critical Infrastructure Engineer Intern, Fielding Engineering (Jakarta, JABODETABEK, IDN) https://www.amazon.jobs/en/jobs/10616252/critical-infrastructure-engineer-intern-fielding-engineering · posted 2026-11-30
+- Trimble - Software Engineer Intern (Lake Oswego, OR) https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---OR-Lake-Oswego/Software-Engineering-Intern_R58214 · posted 2026-11-29
+- Travelers - Data Science Leadership Development Program Intern (Hartford, CT, St Paul, MN) https://travelers.wd5.myworkdayjobs.com/External/job/CT---Hartford/Data-Science-Leadership-Development-Program--DSLDP--Intern_R-53886-1 · posted 2026-11-30
