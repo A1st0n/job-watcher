@@ -5533,3 +5533,4 @@
 - Analog Devices - RF & Embedded Software Intern (Germany, Munich, Otl-Aicher-Strasse) https://analogdevices.wd1.myworkdayjobs.com/External/job/Germany-Munich-Otl-Aicher-Strasse/RF---Embedded-Software-Intern_R267086 · posted 2026-11-30
 - Theodo - Graduate Software Engineer (London, UK) https://jobs.lever.co/theodo/50719697-c4ea-4936-afad-aa887da576d0/apply · posted 2026-07-23
 - Bosch - Extracurricular Internship: Embedded Data Engineer Intern – AI & Computer Vision (f/m/div.) (Ovar) https://jobs.smartrecruiters.com/BoschGroup/744000164291879 · posted 2026-11-30
+- Nvidia - Software Engineer Intern - Test Infrastructure (Germany, Wuerselen) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Wuerselen/Software-Engineer-Intern---Test-Infrastructure_JR2030593 · posted 2026-11-30
