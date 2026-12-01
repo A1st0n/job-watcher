@@ -5647,3 +5647,6 @@
 - VAST Data - Software Engineer New Grad (Raleigh, NC) https://www.comeet.com/jobs/vastdata/43.001/top-graduate-software-engineer----v-force---rtp/F1.261 · posted 2026-12-01
 - Nvidia - Hardware Applications Engineering Intern, Physical AI – Summer 2027 (US, CA, Santa Clara) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Hardware-Applications-Engineering-Intern--Physical-AI---Summer-2027_JR2029120 · posted 2026-12-01
 - Snorkel - Research Internship — Human AI Systems (San Francisco, CA (Hybrid)) https://job-boards.greenhouse.io/snorkelai/jobs/6275141004 · posted 2026-11-30
+- Uber Freight - Software Engineer Intern - Summer 2027 (Chicago, IL) https://job-boards.greenhouse.io/uberfreight/jobs/5476043008 · posted 2026-12-01
+- ITC Federal - Data Scientist (Springfield, VA, Redmond, WA, Reston, VA) https://careers-itcfederal.icims.com/jobs/1773/job?mobile=true&needsRedirect=false · posted 2026-12-01
+- The Home Depot - Data Engineer 2 (Georgia) https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/GEORGIA---VIRTUAL---GA01/Data-Engineer-II--Remote-_Req200367 · posted 2026-11-30
