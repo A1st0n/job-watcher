@@ -5692,3 +5692,4 @@
 - TikTok - AI Agent Research Engineer Intern (San Jose, CA) https://lifeattiktok.com/search/7712474642816764213 · posted 2026-12-01
 - Daycos - Software Engineer Intern (Norfolk, NE) https://daycos.bamboohr.com/careers/32/ · posted 2026-12-01
 - Booz Allen - Artificial Intelligence Solutions Architect (Chantilly, VA, McLean, VA) https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/Artificial-Intelligence-Solutions-Architect_R0248949 · posted 2026-09-08
+- Nvidia - Applied AI Engineer - New College Grad 2027 (China, Shanghai) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Applied-AI-Engineer---New-College-Grad-2027_JR2030657 · posted 2026-12-01
