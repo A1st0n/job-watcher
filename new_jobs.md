@@ -5637,3 +5637,11 @@
 - Hastings Direct - Data Science Graduate (Leicester, UK, Bexhill, Bexhill-on-Sea, UK) https://hastingsdirect.wd3.myworkdayjobs.com/external_careers/job/Leicester/Data-Science-Graduate_60014334 · posted 2026-11-30
 - Hastings Direct - Graduate Data Engineer (Leicester, UK, Bexhill, Bexhill-on-Sea, UK) https://hastingsdirect.wd3.myworkdayjobs.com/external_careers/job/Leicester/Data-Engineering-Graduate_60014336 · posted 2026-11-30
 - DriveTime - Data Scientist (Tempe, AZ) https://drivetime.wd1.myworkdayjobs.com/DriveTime/job/1720-W-Rio-Salado-Pkwy-Tempe-AZ-85281/Data-Scientist_R16755-1 · posted 2026-11-30
+- Zynga - Software Engineering Intern (Toronto, ON, Canada) https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6264896004 · posted 2026-11-25
+- Zynga - Software Engineer Intern (Toronto, ON, Canada) https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6261014004 · posted 2026-11-24
+- Bank of Montreal - Data Science Analyst Co-op Intern - Audit AI & Analytics (Toronto, ON, Canada) https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--Summer-2027--Co-op-Internship----4-Months_R260032932 · posted 2026-11-30
+- Broadcom - Test Engineer - Ate (San Jose, CA) https://broadcom.wd1.myworkdayjobs.com/external_career/job/USA-CA-San-Jose-Innovation-Drive/Test-Engineer--ATE-_R027896 · posted 2026-11-30
+- Investure - Software Engineer - Generalist (Charlottesville, VA) https://investure.bamboohr.com/careers/85/ · posted 2026-12-01
+- VAST Data - Top Graduate Software Engineer - V-Force (NYC) https://www.comeet.com/jobs/vastdata/43.001/top-graduate-software-engineer---v-force---new-york/B7.765 · posted 2026-12-01
+- Torch Technologies - Entry Level Software Engineer (Huntsville, AL) https://starfish.wd501.myworkdayjobs.com/Careers/job/Huntsville-AL/Entry-Level-Software-Engineer_R2232 · posted 2026-11-30
+- VAST Data - Software Engineer New Grad (Raleigh, NC) https://www.comeet.com/jobs/vastdata/43.001/top-graduate-software-engineer----v-force---rtp/F1.261 · posted 2026-12-01
