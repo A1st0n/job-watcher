@@ -5645,3 +5645,4 @@
 - VAST Data - Top Graduate Software Engineer - V-Force (NYC) https://www.comeet.com/jobs/vastdata/43.001/top-graduate-software-engineer---v-force---new-york/B7.765 · posted 2026-12-01
 - Torch Technologies - Entry Level Software Engineer (Huntsville, AL) https://starfish.wd501.myworkdayjobs.com/Careers/job/Huntsville-AL/Entry-Level-Software-Engineer_R2232 · posted 2026-11-30
 - VAST Data - Software Engineer New Grad (Raleigh, NC) https://www.comeet.com/jobs/vastdata/43.001/top-graduate-software-engineer----v-force---rtp/F1.261 · posted 2026-12-01
+- Nvidia - Hardware Applications Engineering Intern, Physical AI – Summer 2027 (US, CA, Santa Clara) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Hardware-Applications-Engineering-Intern--Physical-AI---Summer-2027_JR2029120 · posted 2026-12-01
