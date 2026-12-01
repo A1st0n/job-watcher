@@ -5733,3 +5733,4 @@
 - T-Mobile - Summer 2027 Site Reliability Engineering, Supply Chain Technology Internship (Atlanta, Georgia) https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Site-Reliability-Engineering--Supply-Chain-Technology-Internship_REQ384368 · posted 2026-12-01
 - Toast - Software Engineer I (Boston, MA) https://careers.toasttab.com/jobs?gh_jid=8396511 · posted 2026-12-01
 - Hartford - Intern, Model & AI Risk Management (Hartford, CT) https://thehartford.wd5.myworkdayjobs.com/Careers_External/job/Hartford-CT/Intern--Model---AI-Risk-Management_R2627969 · posted 2026-12-01
+- Intuitive Surgical - Product Analytics & Data Science Intern (Sunnyvale, CA) https://jobs.smartrecruiters.com/Intuitive/744000164650119 · posted 2026-12-01
