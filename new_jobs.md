@@ -5737,3 +5737,7 @@
 - Scout AI - Software Engineer, Agent Harnessing (New Grad, 2027) (Sunnyvale, CA) https://jobs.ashbyhq.com/scout-ai/1646dcb9-ed6d-468f-a2a6-c088fe92e48e · posted 2026-12-01
 - Centene - 2027 Software Engineer Intern (Undergraduate) (Remote-MO) https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/XMLNAME-2027-Software-Engineer-Intern--Undergraduate-_1667716-1 · posted 2026-12-01
 - IMC - 2027 Launchpad Software Engineer Program (Chicago, United States) https://job-boards.eu.greenhouse.io/imc/jobs/5039502101 · posted 2026-12-01
+- Leidos - Aviation Software Engineer Intern (Huntsville, AL) https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Aviation-Software-Engineer-Intern_R-00197802-1 · posted 2026-12-01
+- Centene - 2027 Machine Learning Engineer Intern (Graduate) (Remote-MO) https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/XMLNAME-2027-Machine-Learning-Engineer-Intern--Graduate-_1667724 · posted 2026-12-01
+- Centene - 2027 Firewall Security Engineer Intern (Undergraduate) (Remote-MO) https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/XMLNAME-2027-Firewall-Security-Engineer-Intern--Undergraduate-_1667745-1 · posted 2026-12-01
+- Centene - 2027 Security Engineering Intern – AI & Automation (Undergraduate) (Remote-MO) https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/XMLNAME-2027-Security-Engineering-Intern---AI---Automation--Undergraduate-_1667743 · posted 2026-12-01
