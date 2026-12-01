@@ -5734,3 +5734,4 @@
 - Toast - Software Engineer I (Boston, MA) https://careers.toasttab.com/jobs?gh_jid=8396511 · posted 2026-12-01
 - Hartford - Intern, Model & AI Risk Management (Hartford, CT) https://thehartford.wd5.myworkdayjobs.com/Careers_External/job/Hartford-CT/Intern--Model---AI-Risk-Management_R2627969 · posted 2026-12-01
 - Intuitive Surgical - Product Analytics & Data Science Intern (Sunnyvale, CA) https://jobs.smartrecruiters.com/Intuitive/744000164650119 · posted 2026-12-01
+- Scout AI - Software Engineer, Agent Harnessing (New Grad, 2027) (Sunnyvale, CA) https://jobs.ashbyhq.com/scout-ai/1646dcb9-ed6d-468f-a2a6-c088fe92e48e · posted 2026-12-01
