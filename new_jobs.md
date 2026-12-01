@@ -5688,3 +5688,7 @@
 - NCR Atleos - Robotics & Automation Intern (Dundee, UK) https://ncratleos.wd1.myworkdayjobs.com/ext_non_usalteos/job/DUNDEE-GBR/Robotics---Automation-Internship_R1155213 · posted 2026-12-01
 - NCR Atleos - Junior Software Engineer - Data Analytics & Insights (Dundee, UK) https://ncratleos.wd1.myworkdayjobs.com/ext_non_usalteos/job/DUNDEE-GBR/SW-Engineer-III---Data-Analytics---Insights_R1153861-1 · posted 2026-07-24
 - Digital Monitoring Products - Hardware Quality Assurance Technician (Springfield, MO) https://secure6.saashr.com/ta/6168115.careers?ShowJob=721857294&lang=en-US · posted 2026-11-11
+- TikTok - AI Agent Research Engineer Project Intern - TikTok Generalized Arch (San Jose, CA) https://lifeattiktok.com/search/7712474541516687621 · posted 2026-12-01
+- TikTok - AI Agent Research Engineer Intern (San Jose, CA) https://lifeattiktok.com/search/7712474642816764213 · posted 2026-12-01
+- Daycos - Software Engineer Intern (Norfolk, NE) https://daycos.bamboohr.com/careers/32/ · posted 2026-12-01
+- Booz Allen - Artificial Intelligence Solutions Architect (Chantilly, VA, McLean, VA) https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/Artificial-Intelligence-Solutions-Architect_R0248949 · posted 2026-09-08
