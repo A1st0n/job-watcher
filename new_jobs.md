@@ -5667,3 +5667,7 @@
 - Robinhood - Software Engineering Intern, iOS (Summer 2027) (Menlo Park, CA) https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735 · posted 2026-12-01
 - RaceTrac - Software Developer Intern (Atlanta, GA) https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Software-Development-Intern_R10021044 · posted 2026-11-30
 - NVIDIA - Optical Package Test Engineer New Grad (Santa Clara, CA, United States) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Optical-Package-Test-Engineer---New-College-Grad-2027_JR2029525 · posted 2026-11-30
+- Microsoft - Software Engineer: Cloud & Distributed Backend Intern Opportunities for University Students, Redmond (United States, Washington, Redmond) https://apply.careers.microsoft.com/careers/job/1970393556922923 · posted 2026-12-01
+- Microsoft - Software Engineer: AI/ML & LLM Intern Opportunities for University Students, Redmond (United States, Washington, Redmond) https://apply.careers.microsoft.com/careers/job/1970393556922929 · posted 2026-12-01
+- Bosch - [QMM] Quality Assurance Admin Intern (Power BI) (Ho Chi Minh) https://jobs.smartrecruiters.com/BoschGroup/744000164498469 · posted 2026-12-01
+- TikTok - Data Scientist Graduate - Product (San Jose, CA) https://lifeattiktok.com/search/7714180602812221701 · posted 2026-12-01
