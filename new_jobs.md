@@ -5727,3 +5727,4 @@
 - CME Group - Cyber Defense Monitoring Internship - Summer 2027 (Chicago - 20 S. Wacker) https://cmegroup.wd1.myworkdayjobs.com/cme_careers/job/Chicago---20-S-Wacker/Cyber-Defense-Monitoring-Internship---Summer-2027_35072 · posted 2026-12-01
 - Travelers - Data Engineer I (Databricks, Python, SQL) (2 Locations) https://travelers.wd5.myworkdayjobs.com/External/job/CT---Hartford/Data-Engineer-I--Databricks--Python--SQL-_R-53867-1 · posted 2026-12-01
 - Verkada - Embedded Software Engineer - University Graduate 2027 (San Mateo, CA United States) https://job-boards.greenhouse.io/verkada/jobs/5298961007 · posted 2026-12-01
+- Medtronic - Quality Engineer I - Software (Surgical) (Lafayette, Colorado, United States of America) https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Lafayette-Colorado-United-States-of-America/Quality-Engineer-I---Software--Surgical-_R82359-1 · posted 2026-12-01
