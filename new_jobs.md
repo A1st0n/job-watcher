@@ -5720,3 +5720,5 @@
 - CTDI - 2nd Shift System Test Engineer (Charlestown, IN) https://recruiting.ultipro.com/COM1019CTDI1/JobBoard/ab728dae-48cf-43af-8869-6b591e5d9495/OpportunityDetail?opportunityId=c4fe2e76-0f6c-4380-9828-4db0f4e15e32 · posted 2026-12-01
 - Radius Telematics - Graduate C# Developer (Crewe, UK) https://jobs.smartrecruiters.com/RadiusLimited/744000164532465 · posted 2026-12-01
 - Data Intellect - Graduate STEM Developer (Belfast, UK) https://jobs.smartrecruiters.com/DataIntellect/744000164585440 · posted 2026-12-01
+- Northrop Grumman - 2027 Associate Embedded Software Engineer Beavercreek Ohio (United States-Ohio-Beavercreek) https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Ohio-Beavercreek/XMLNAME-2027-Associate-Embedded-Software-Engineer-Beavercreek-Ohio_R10256623 · posted 2026-12-01
+- Labelbox - Cyber Security Intern (contract)  (San Francisco Bay Area) https://job-boards.greenhouse.io/labelbox/jobs/5177341007 · posted 2026-07-07
