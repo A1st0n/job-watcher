@@ -5682,3 +5682,9 @@
 - By Light Professional IT Services - Test Engineer - Hardware (Orlando, FL, Remote in USA) https://jobs-bylight.icims.com/jobs/11801/job?mobile=true&needsRedirect=false · posted 2026-11-05
 - Simpson Strong-Tie - Associate Equipment Software Engineer New Grad (Fulton, MO) https://strongtie.wd1.myworkdayjobs.com/en-US/External/job/US---Fulton-MO-3100-Site-1/Equipment-Software-Engineer_R8127 · posted 2026-10-08
 - DRW - Software Engineer - Commodities Data Team (London, UK) https://job-boards.greenhouse.io/drweng/jobs/8124601 · posted 2026-08-14
+- Microsoft - Software Engineer: AI/ML & LLM Intern (Redmond, WA) https://apply.careers.microsoft.com/careers/job/1970393556922929 · posted 2026-08-04
+- Microsoft - Software Engineer Intern - Cloud & Distributed Backend (Redmond, WA) https://apply.careers.microsoft.com/careers/job/1970393556922923 · posted 2026-08-04
+- PhysicsX - Data Science Intern (London, UK) https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5033938101 · posted 2026-11-11
+- NCR Atleos - Robotics & Automation Intern (Dundee, UK) https://ncratleos.wd1.myworkdayjobs.com/ext_non_usalteos/job/DUNDEE-GBR/Robotics---Automation-Internship_R1155213 · posted 2026-12-01
+- NCR Atleos - Junior Software Engineer - Data Analytics & Insights (Dundee, UK) https://ncratleos.wd1.myworkdayjobs.com/ext_non_usalteos/job/DUNDEE-GBR/SW-Engineer-III---Data-Analytics---Insights_R1153861-1 · posted 2026-07-24
+- Digital Monitoring Products - Hardware Quality Assurance Technician (Springfield, MO) https://secure6.saashr.com/ta/6168115.careers?ShowJob=721857294&lang=en-US · posted 2026-11-11
