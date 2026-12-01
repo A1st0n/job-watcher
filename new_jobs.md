@@ -5650,3 +5650,10 @@
 - Uber Freight - Software Engineer Intern - Summer 2027 (Chicago, IL) https://job-boards.greenhouse.io/uberfreight/jobs/5476043008 · posted 2026-12-01
 - ITC Federal - Data Scientist (Springfield, VA, Redmond, WA, Reston, VA) https://careers-itcfederal.icims.com/jobs/1773/job?mobile=true&needsRedirect=false · posted 2026-12-01
 - The Home Depot - Data Engineer 2 (Georgia) https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/GEORGIA---VIRTUAL---GA01/Data-Engineer-II--Remote-_Req200367 · posted 2026-11-30
+- NVIDIA - Hardware Applications Engineer Intern - Physical AI (Santa Clara, CA) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Hardware-Applications-Engineering-Intern--Physical-AI---Summer-2027_JR2029120 · posted 2026-11-30
+- Solidigm - AI Software Engineer Intern (San Jose, CA) https://jobs.smartrecruiters.com/Solidigm/744000164417609 · posted 2026-11-30
+- Zebra Technologies - Product Management Intern - Gen AI (Holtsville, NY) https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Gen-AI--Product-Management_JR103655 · posted 2026-11-30
+- Zoox - Data Scientist Intern (Boston, MA, Foster City, CA) https://jobs.lever.co/zoox/1e4756a9-74a7-4406-b5d5-6c708db9d92d/apply · posted 2026-12-01
+- NVIDIA - Deep Learning Software Engineer New Grad - Inference and Model Optimization (Remote in USA, United States) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928 · posted 2026-11-30
+- Marvell - Software/Firmware Engineer – Early Career (Santa Clara, CA) https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Software-Firmware-Engineer---Early-Career_2604933-2 · posted 2026-11-30
+- Meyer Distributing - Junior Full Stack Developer (Indianapolis, IN) https://recruiting.paylocity.com/Recruiting/Jobs/Details/4699129 · posted 2026-12-01
