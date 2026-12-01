@@ -5660,3 +5660,6 @@
 - Snorkel AI - Research Internship - Human AI Systems (SF, NYC) https://job-boards.greenhouse.io/snorkelai/jobs/6275141004 · posted 2026-12-01
 - Bosch - Hardware Internship for High Perform Computing Platform (6-month Internship) (Ho Chi Minh) https://jobs.smartrecruiters.com/BoschGroup/744000164464049 · posted 2026-12-01
 - Bosch - [SX/BSV-VN] Embedded Android Intern (Ho Chi Minh) https://jobs.smartrecruiters.com/BoschGroup/744000164466959 · posted 2026-12-01
+- Bosch - [Internship Program Q1 2027] Embedded Software Engineer Intern (C/C++/Linux) (Ho Chi Minh) https://jobs.smartrecruiters.com/BoschGroup/744000164490295 · posted 2026-12-01
+- ByteDance - Software Engineer Intern - CIS (San Jose, CA) https://jobs.bytedance.com/en/position/7713877957139810613/detail · posted 2026-12-01
+- By Light Professional IT Services - Test Engineer - Hardware (Orlando, FL, Remote in USA) https://jobs-vincir.icims.com/jobs/11801/job?mobile=true&needsRedirect=false · posted 2026-10-09
