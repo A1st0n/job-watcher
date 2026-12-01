@@ -5602,3 +5602,38 @@
 - Amazon - Software Developer Engineer (San Jose, CA, San José Province, San José, Costa Rica) https://amazon.jobs/en/jobs/10616800/software-dev-engineer · posted 2026-11-30
 - Eide Bailly - AI Engineer (Remote in USA) https://eb-eidebailly.icims.com/jobs/10092/job?mobile=true&needsRedirect=false · posted 2026-11-30
 - Booz Allen - Software Engineer (Rome, NY) https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Rome-NY/Software-Engineer_R0254410 · posted 2026-11-30
+- Qualcomm - FY27 Intern - Embedded Software Engineering Intern - Canada (16 months) (Markham, Ontario, Canada) https://qualcomm.eightfold.ai/careers/job/446722433802 · posted 2026-11-30
+- CrowdStrike - AI Research Intern - Launch (Austin, TX, Redmond, WA, Arlington County, Arlington, VA, Sunnyvale, CA) https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/AI-Research-Launch-Intern_R30599 · posted 2026-11-30
+- Gusto - Software Engineer Intern (SF, NYC) https://job-boards.greenhouse.io/gusto/jobs/8415853 · posted 2026-11-30
+- RTX - Software Engineer Intern (El Segundo, CA) https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CA-EL-SEGUNDO-R01--2000-E-Imperial-Hwy--BLDG-R01/Software-Engineering-Intern--Summer-2027-_01890927 · posted 2026-11-30
+- Stand Insurance - Applied Science Software Engineer Intern (SF) https://jobs.ashbyhq.com/standinsurance/3b895f53-9bb3-4b0f-a6da-6745a7736f58/application?embed=true · posted 2026-11-30
+- The Aerospace Corporation - Data Engineer Intern (Colorado Springs, CO) https://aero.wd5.myworkdayjobs.com/external/job/Colorado-Springs-CO/XMLNAME-2027-Data-Engineer-Grad-Intern_R017343 · posted 2026-11-30
+- Signet Jewelers - Developer Intern (Dallas, TX) https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/Developer-Intern_REQ_84731 · posted 2026-11-30
+- Signet Jewelers - AWS Developer Intern (Dallas, TX) https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/AWS-Developer-Intern_REQ_84730-1 · posted 2026-11-30
+- Jonas Software - Software Engineer Intern (Remote in USA) https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareUSA/job/Remote---USA/Software-Engineer---Intern_R55584 · posted 2026-11-30
+- Trimble - Firmware Engineer Intern (Dayton, OH) https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---OH-Dayton/Firmware-Engineering-Intern_R58163 · posted 2026-11-30
+- Blacksmith - Software Engineer Intern (NYC) https://jobs.ashbyhq.com/Blacksmith/0536033c-4e6a-4aa5-8418-d412a4ae6374/application?embed=true · posted 2026-11-30
+- Trimble - Software Engineering Intern (Portsmouth, NH) https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---NH-Portsmouth/Software-Engineering-Intern_R57965 · posted 2026-11-30
+- Arkansas Blue Cross - Federal Employee Program Developer Intern (Little Rock, AR) https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Little-Rock-AR/Federal-Employee-Program-Developer-Intern_R0013890 · posted 2026-11-30
+- Texas Instruments - Systems Engineer Intern - Edge AI (Dallas, TX) https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016332 · posted 2026-11-30
+- Wex - Software Engineer Intern (Georgia) https://wexinc.wd5.myworkdayjobs.com/en-US/WEXInc/job/Georgia---Remote-Office/IT-Undergraduate-Student_R22553 · posted 2026-11-30
+- Coco Robotics - ML Engineer Intern (LA) https://jobs.ashbyhq.com/cocodelivery/16c75d81-08af-4d95-8dfe-15fc0516b57a/application?embed=true · posted 2026-11-30
+- Netic - Software Engineer Intern (SF) https://jobs.ashbyhq.com/netic/4fdf0ad2-7cc7-465d-8045-80adf42e90f1/application?embed=true · posted 2026-11-30
+- KLA - Engineering AI Analytics for Robotics Intern (Milpitas, CA) https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Engineering-AI-Analytics-for-Robotics-Intern_2643387 · posted 2026-11-30
+- ASML - AI & Computational Science Intern (San Diego, CA) https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship--AI---Computational-Science--Virtual-Source_J-00359008 · posted 2026-11-30
+- CACI - AI Prompt Engineer (Ashburn, VA) https://caci.wd1.myworkdayjobs.com/external/job/Ashburn-VA-US/AI-Prompt-Engineer_328834 · posted 2026-07-10
+- Fidelity Investments - Software Engineer (Boston, MA, Westlake, TX, Durham, NC, Merrimack, NH) https://fmr.wd1.myworkdayjobs.com/fidelitycareers/job/Westlake-TX/April-2027---Leap-Software-Engineer_2133870-1 · posted 2026-09-29
+- Chewy - Software Engineer 2 (Boston, MA) https://wd5.myworkdaysite.com/recruiting/chewy/External/job/Boston-MA/Software-Engineer-II_R31648-1 · posted 2026-11-30
+- Frontier Economics - Junior Data Scientist (London, UK) https://frontiereconomics.wd3.myworkdayjobs.com/Frontier_Economics_Careers/job/London/XMLNAME-2027-Junior-Data-Scientist---London_JR10258 · posted 2026-11-30
+- RTX - Software Engineer 1 (Cedar Rapids, IA) https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-130--5350-C-Ave-NE--BLDG-130/Software-Engineer-I--Onsite-_01891149 · posted 2026-11-30
+- CAE - Software Engineer (Dayton, OH) https://cae.wd3.myworkdayjobs.com/career/job/Wright-Patterson-AFB-OH/Software-Engineer_124607-1 · posted 2026-11-30
+- Veradigm - Associate Software Engineer (Raleigh, NC) https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Associate-Software-Engineer_JR11219 · posted 2026-11-30
+- Applied Materials - Systems Engineer 3 (Santa Clara, CA) https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Systems-Engineer-III---E2-_R2634886 · posted 2026-11-30
+- Apple - Systems Software Engineer (San Diego, CA) https://jobs.apple.com/en-us/details/200695350 · posted 2026-11-30
+- BRG - Junior Software Engineer (Chicago, IL) https://thinkbrg.wd5.myworkdayjobs.com/en-US/BRG_External_Career_Site/job/Chicago-IL/Junior-Software-Engineer_JR101279 · posted 2026-11-30
+- Varsity Brands - Full Stack Developer (Farmers Branch, TX, Indianapolis, IN) https://careers.varsitybrands.com/global/en/job/JR114516 · posted 2026-11-30
+- Space Dynamics Laboratory - Embedded Software Engineer (North Logan, UT) https://spacedynamicslaboratory.applytojob.com/apply/17AuKTkHt6/Embedded-Software-Engineer · posted 2026-11-30
+- Hastings Direct - Data Engineering Graduate (Leicester, UK, Bexhill, Bexhill-on-Sea, UK) https://hastingsdirect.wd3.myworkdayjobs.com/external_careers/job/Bexhill/Data-Engineering-Graduate_60014335 · posted 2026-11-30
+- Hastings Direct - Data Science Graduate (Leicester, UK, Bexhill, Bexhill-on-Sea, UK) https://hastingsdirect.wd3.myworkdayjobs.com/external_careers/job/Leicester/Data-Science-Graduate_60014334 · posted 2026-11-30
+- Hastings Direct - Graduate Data Engineer (Leicester, UK, Bexhill, Bexhill-on-Sea, UK) https://hastingsdirect.wd3.myworkdayjobs.com/external_careers/job/Leicester/Data-Engineering-Graduate_60014336 · posted 2026-11-30
+- DriveTime - Data Scientist (Tempe, AZ) https://drivetime.wd1.myworkdayjobs.com/DriveTime/job/1720-W-Rio-Salado-Pkwy-Tempe-AZ-85281/Data-Scientist_R16755-1 · posted 2026-11-30
