@@ -5672,3 +5672,4 @@
 - Bosch - [QMM] Quality Assurance Admin Intern (Power BI) (Ho Chi Minh) https://jobs.smartrecruiters.com/BoschGroup/744000164498469 · posted 2026-12-01
 - TikTok - Data Scientist Graduate - Product (San Jose, CA) https://lifeattiktok.com/search/7714180602812221701 · posted 2026-12-01
 - Lockheed Martin - Test Engineering Summer Intern (Chelmsford, MA) https://lockheedmartin.eightfold.ai/careers/job/996478242324 · posted 2026-11-30
+- Nvidia - Deep Learning Software Engineer, Inference and Model Optimization - New College Grad 2027 (2 Locations) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928 · posted 2026-11-30
