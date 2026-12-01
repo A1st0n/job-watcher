@@ -5722,3 +5722,4 @@
 - Data Intellect - Graduate STEM Developer (Belfast, UK) https://jobs.smartrecruiters.com/DataIntellect/744000164585440 · posted 2026-12-01
 - Northrop Grumman - 2027 Associate Embedded Software Engineer Beavercreek Ohio (United States-Ohio-Beavercreek) https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Ohio-Beavercreek/XMLNAME-2027-Associate-Embedded-Software-Engineer-Beavercreek-Ohio_R10256623 · posted 2026-12-01
 - Labelbox - Cyber Security Intern (contract)  (San Francisco Bay Area) https://job-boards.greenhouse.io/labelbox/jobs/5177341007 · posted 2026-07-07
+- Citi - Banking - Investment Banking, Summer Analyst, Boston Technology Software - US, 2028 (Boston Massachusetts United States) https://citi.wd5.myworkdayjobs.com/2/job/Boston-Massachusetts-United-States/Banking---Investment-Banking--Summer-Analyst--Boston-Technology-Software---US--2028_261012368 · posted 2026-12-01
