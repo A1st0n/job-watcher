@@ -5696,3 +5696,11 @@
 - Avanade - Data Engineering Intern (Ottawa, ON, Canada) https://accenture.wd103.myworkdayjobs.com/AvanadeCareers/job/Toronto-40-King-St-W-Corp/Winter-Internship---Canada-2027_R00371984 · posted 2026-11-13
 - Wayve - Intern, Spatial AI (Vancouver, Canada) https://jobs.ashbyhq.com/wayve/4647155f-9251-4dd8-90e7-66acf43da25d · posted 2026-12-01
 - State Street - Software Engineer Internship - Full-time (Jan - June 2027) (Quincy, Massachusetts) https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineer-Internship---Full-time--Jan---June-2027-_R-801732 · posted 2026-12-01
+- CACI - Junior Systems Engineer (Sarasota, FL, US) https://caci.wd1.myworkdayjobs.com/External/job/Sarasota-FL-US/Junior-Systems-Engineer_335587 · posted 2026-12-01
+- Bandwidth - Data Platform Engineer Intern (Raleigh, NC) https://job-boards.greenhouse.io/bandwidth/jobs/8432223 · posted 2026-12-01
+- Wayve - Spatial AI Intern (Sunnyvale, CA, Vancouver, BC, Canada) https://jobs.ashbyhq.com/wayve/4647155f-9251-4dd8-90e7-66acf43da25d/application?embed=true · posted 2026-12-01
+- West Bend Insurance - IT Intern - IT Software Engineer (Madison, WI, West Bend, WI) https://careers-thesilverlining.icims.com/jobs/3752/job?mobile=true&needsRedirect=false · posted 2026-12-01
+- TD Bank - Associate Software Engineer (Montreal, QC, Canada, Toronto, ON, Canada) https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Associate-Software-Engineer-15_R_1502648 · posted 2026-09-16
+- The University of Edinburgh - Junior Web Developer (Edinburgh, UK) https://elxw.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/15173 · posted 2026-12-01
+- Infleqtion - Associate Machine Learning Engineer (Chicago, IL) https://apply.workable.com/coldquanta/j/F1497F18F3/apply · posted 2026-12-01
+- Booz Allen - Data Scientist Junior (Quantico, VA, Stafford, VA) https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Stafford-VA/Data-Scientist--Junior_R0249560 · posted 2026-12-01
