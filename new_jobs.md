@@ -5715,3 +5715,8 @@
 - Gruve - Junior Full Stack Developer (Remote in USA) https://gruve.ai/careers/?gh_jid=5496553008 · posted 2026-12-01
 - Amentum - Flight Software Engineer Intern - Software Engineering (Houston, TX) https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-TX-Houston/DOD-SkillBridge-Intern---Software-Engineering_R0176161 · posted 2026-12-01
 - Coco Robotics - System Software Engineer (Palo Alto, CA, SF, LA, United States) https://jobs.ashbyhq.com/cocodelivery/c7f03bf4-2a9a-4b34-acd4-e770ad326f64/application?embed=true · posted 2026-12-01
+- Labelbox - Cyber Security Intern (San Francisco Bay Area) https://job-boards.greenhouse.io/labelbox/jobs/5181482007 · posted 2026-12-01
+- University of Virginia - Undergraduate / Graduate Research Assistant Intern - VR/AR Developer (Charlottesville, VA) https://uva.wd1.myworkdayjobs.com/uvastudentjobs/job/Charlottesville-VA/Undergraduate---Graduate-Research-Assistant---VR-AR-Developer--Staff-Wage-Student-Wage-_R0089451 · posted 2026-12-01
+- CTDI - 2nd Shift System Test Engineer (Charlestown, IN) https://recruiting.ultipro.com/COM1019CTDI1/JobBoard/ab728dae-48cf-43af-8869-6b591e5d9495/OpportunityDetail?opportunityId=c4fe2e76-0f6c-4380-9828-4db0f4e15e32 · posted 2026-12-01
+- Radius Telematics - Graduate C# Developer (Crewe, UK) https://jobs.smartrecruiters.com/RadiusLimited/744000164532465 · posted 2026-12-01
+- Data Intellect - Graduate STEM Developer (Belfast, UK) https://jobs.smartrecruiters.com/DataIntellect/744000164585440 · posted 2026-12-01
