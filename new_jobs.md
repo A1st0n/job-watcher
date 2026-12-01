@@ -5659,3 +5659,4 @@
 - Meyer Distributing - Junior Full Stack Developer (Indianapolis, IN) https://recruiting.paylocity.com/Recruiting/Jobs/Details/4699129 · posted 2026-12-01
 - Snorkel AI - Research Internship - Human AI Systems (SF, NYC) https://job-boards.greenhouse.io/snorkelai/jobs/6275141004 · posted 2026-12-01
 - Bosch - Hardware Internship for High Perform Computing Platform (6-month Internship) (Ho Chi Minh) https://jobs.smartrecruiters.com/BoschGroup/744000164464049 · posted 2026-12-01
+- Bosch - [SX/BSV-VN] Embedded Android Intern (Ho Chi Minh) https://jobs.smartrecruiters.com/BoschGroup/744000164466959 · posted 2026-12-01
