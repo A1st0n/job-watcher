@@ -5743,3 +5743,24 @@
 - Centene - 2027 Security Engineering Intern – AI & Automation (Undergraduate) (Remote-MO) https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/XMLNAME-2027-Security-Engineering-Intern---AI---Automation--Undergraduate-_1667743 · posted 2026-12-01
 - T-Mobile - Summer 2027 AI Platform Engineering Internship (2 Locations) https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-AI-Platform-Engineering-Internship_REQ383829 · posted 2026-12-01
 - Centene - 2027 AI Security & Security Architecture Intern (Undergraduate) (Remote-MO) https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/AI-Security---Security-Architecture-Intern_1667750-1 · posted 2026-12-01
+- Centene - Cloud Machine Learning Engineer Intern (Master's - Summer 2027) (Remote-MO) https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Cloud-Machine-Learning-Engineer-Intern--Master-s---Summer-2027-_1667725-1 · posted 2026-12-01
+- ZS - Advanced Data Science Associate Intern - University Students (South SF, Chicago, IL, Princeton, NJ, Bellevue, WA) https://jobs.zs.com/jobs/63368?icims=1 · posted 2026-09-01
+- Enact Mortgage Insurance - Software Engineer Intern (Raleigh, NC) https://gnw.wd1.myworkdayjobs.com/enact_mi/job/Raleigh-North-Carolina/Software-Engineering-Intern_REQ-260367 · posted 2026-09-14
+- W.W. Grainger - Applied Machine Learning Intern - Applied Machine Learning (Chicago, IL) https://jobs.grainger.com/job/CHICAGO-GTG-Intern-Applied-Machine-Learning,-Summer-2027-IL-60661-4555/1454927600/?ats=successfactors · posted 2026-12-01
+- Moloco - Machine Learning Engineer Intern (Seattle, WA, Menlo Park, CA) https://job-boards.greenhouse.io/moloco/jobs/8220103003 · posted 2026-12-01
+- W.W. Grainger - Data Science Intern (Lake Forest, IL) https://jobs.grainger.com/job/LAKE-FOREST-Data-Science-Intern-(Summer-2027)-IL-60045-5202/1454939400/?ats=successfactors · posted 2026-12-01
+- Moloco - Software Engineer Intern (Seattle, WA, Menlo Park, CA) https://job-boards.greenhouse.io/moloco/jobs/8220100003 · posted 2026-12-01
+- Intuitive Surgical - Product Analytics & Data Science Intern (Sunnyvale, CA) https://jobs.smartrecruiters.com/Intuitive/744000164650119 · posted 2026-12-01
+- Direct Agents - AI Development Intern (NYC) https://directagents.applytojob.com/apply/K9hKFnDITa/AI-Development-Intern · posted 2026-12-01
+- Keysight Technologies - Software Engineer Intern (Santa Rosa, CA) https://jobs.keysight.com/jobs/58488?icims=1&lang=en-us · posted 2026-12-01
+- ASML - Firmware Engineer Intern (San Jose, CA) https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Firmware-Engineer_J-00357390 · posted 2026-12-01
+- Waste Management - Data Science Intern (Franklin, TN) https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356471 · posted 2026-12-01
+- State of Wisconsin Investment Board - Data Scientist Intern (Madison, WI) https://swib.wd12.myworkdayjobs.com/en-US/ext/job/Madison-Wisconsin/Data-Scientist-Intern_R-001331 · posted 2026-12-01
+- By Light Professional IT Services - AI Intern (Orlando, FL) https://jobs-vincir.icims.com/jobs/11365/job?mobile=true&needsRedirect=false · posted 2026-12-01
+- Texas Instruments - Machine Learning Research Engineer Intern - Kilby Labs (Dallas, TX) https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020328 · posted 2026-12-01
+- Formlabs - Business Systems Engineer Intern (Somerville, MA) https://careers.formlabs.com/job/8434896/apply/?gh_jid=8434896 · posted 2026-12-01
+- Proofpoint - Software Engineer Intern (Pittsburgh, PA) https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Pittsburgh-PA/Software-Engineer-Intern_R15069 · posted 2026-12-01
+- Centene - Machine Learning Engineer Intern (Missouri) https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/XMLNAME-2027-Machine-Learning-Engineer-Intern--Graduate-_1667724 · posted 2026-12-01
+- Crane Co. - Data Analytics Intern - IT programs (Lynnwood, WA) https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Intern-Data-Analytics---IT-programs_JR102977 · posted 2026-12-01
+- Centene - Software Engineer Intern - Undergraduate (Missouri) https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/XMLNAME-2027-Software-Engineer-Intern--Undergraduate-_1667716-1 · posted 2026-12-01
+- PricewaterhouseCoopers (PwC) - State and Local Tax Intern - Salt - Data Engineering (Houston, TX, Washington, DC, Dallas, TX, Rosemont, IL, Chicago, IL, NYC) https://pwc.wd3.myworkdayjobs.com/en-US/US_Entry_Level_Careers/job/IL-Rosemont/State-and-Local-Tax--SALT----Data-Engineering---Intern---Summer-2027_756411WD · posted 2026-12-01
