@@ -5704,3 +5704,14 @@
 - The University of Edinburgh - Junior Web Developer (Edinburgh, UK) https://elxw.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/15173 · posted 2026-12-01
 - Infleqtion - Associate Machine Learning Engineer (Chicago, IL) https://apply.workable.com/coldquanta/j/F1497F18F3/apply · posted 2026-12-01
 - Booz Allen - Data Scientist Junior (Quantico, VA, Stafford, VA) https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Stafford-VA/Data-Scientist--Junior_R0249560 · posted 2026-12-01
+- Verizon - Verizon Consumer Group: AI Transformation - Retail Ops & Customer Care Summer 2027 Internship (Basking Ridge, New Jersey) https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Basking-Ridge-New-Jersey/Verizon-Consumer-Group--AI-Transformation---Retail-Ops---Customer-Care-Summer-2027-Internship_R-1104280 · posted 2026-12-01
+- ASML - Software Engineer Intern (San Diego, CA) https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Software-Engineer_J-00359214 · posted 2026-12-01
+- QTS - Software Engineering & DevOps Intern (Ashburn, VA) https://qtsdatacenters.wd5.myworkdayjobs.com/qts/job/US-VA-Ashburn-3-DC2/Summer-2027-Internship--Software-Engineering---DevOps_R2026-2591 · posted 2026-12-01
+- Tokio Marine North America Services - Information Technology Intern (Bala Cynwyd, PA) https://tmnas.wd5.myworkdayjobs.com/externalcareerstmnas/job/Bala-Cynwyd-PA/Information-Technology-Internship--Summer--Full-Time---Hybrid--Bala-Cynwyd--PA_10001209 · posted 2026-12-01
+- Persimmons.ai - Silicon Design Engineer New Grad - AI-Driven (San Jose, CA) https://apply.workable.com/persimmons-ai/j/36B8626D97/apply · posted 2026-08-11
+- Morgan Stanley - Frontend Software Engineer (NYC) https://ms.wd5.myworkdayjobs.com/private/job/New-York-New-York-United-States-of-America/Consultant-Conversion---P2--Software-Eng-II---Job-Level---Associate_PT-JR047262 · posted 2026-12-01
+- Sparksoft - Junior Software Engineer (Columbia, MD) https://job-boards.greenhouse.io/sparksoftcorporation/jobs/5310840007 · posted 2026-12-01
+- Dell Technologies - AI Performance Engineer (Austin, TX) https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/300879 · posted 2026-12-01
+- Gruve - Junior Full Stack Developer (Remote in USA) https://gruve.ai/careers/?gh_jid=5496553008 · posted 2026-12-01
+- Amentum - Flight Software Engineer Intern - Software Engineering (Houston, TX) https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-TX-Houston/DOD-SkillBridge-Intern---Software-Engineering_R0176161 · posted 2026-12-01
+- Coco Robotics - System Software Engineer (Palo Alto, CA, SF, LA, United States) https://jobs.ashbyhq.com/cocodelivery/c7f03bf4-2a9a-4b34-acd4-e770ad326f64/application?embed=true · posted 2026-12-01
