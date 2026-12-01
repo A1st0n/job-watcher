@@ -5658,3 +5658,4 @@
 - Marvell - Software/Firmware Engineer – Early Career (Santa Clara, CA) https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Software-Firmware-Engineer---Early-Career_2604933-2 · posted 2026-11-30
 - Meyer Distributing - Junior Full Stack Developer (Indianapolis, IN) https://recruiting.paylocity.com/Recruiting/Jobs/Details/4699129 · posted 2026-12-01
 - Snorkel AI - Research Internship - Human AI Systems (SF, NYC) https://job-boards.greenhouse.io/snorkelai/jobs/6275141004 · posted 2026-12-01
+- Bosch - Hardware Internship for High Perform Computing Platform (6-month Internship) (Ho Chi Minh) https://jobs.smartrecruiters.com/BoschGroup/744000164464049 · posted 2026-12-01
