@@ -5673,3 +5673,12 @@
 - TikTok - Data Scientist Graduate - Product (San Jose, CA) https://lifeattiktok.com/search/7714180602812221701 · posted 2026-12-01
 - Lockheed Martin - Test Engineering Summer Intern (Chelmsford, MA) https://lockheedmartin.eightfold.ai/careers/job/996478242324 · posted 2026-11-30
 - Nvidia - Deep Learning Software Engineer, Inference and Model Optimization - New College Grad 2027 (2 Locations) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928 · posted 2026-11-30
+- Accenture - AI Engineer Apprentice (Manchester, UK) https://accenture.pinpointhq.com/en/postings/5ccdc16c-a443-441c-9728-ec68d0735724?ats=pinpointhq · posted 2026-11-26
+- Robinhood - Software Engineer Intern - iOS (Menlo Park, CA) https://boards.greenhouse.io/robinhood/jobs/8417735 · posted 2026-12-01
+- ByteDance - Software Engineer Graduate Intern (San Jose, CA) https://jobs.bytedance.com/en/position/7714218114375764277/detail · posted 2026-12-01
+- Lightmatter - Firmware Intern (Boston, MA) https://boards.greenhouse.io/lightmatter/jobs/5492829008 · posted 2026-11-25
+- Texas Instruments - Career Accelerator Program - Software Engineer (Toronto, ON, Canada) https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25011161 · posted 2026-06-19
+- Appen - Data Collection Moderator - AI Projects (Kirkland, WA) https://job-boards.anz.greenhouse.io/appen/jobs/4010025201 · posted 2026-11-26
+- By Light Professional IT Services - Test Engineer - Hardware (Orlando, FL, Remote in USA) https://jobs-bylight.icims.com/jobs/11801/job?mobile=true&needsRedirect=false · posted 2026-11-05
+- Simpson Strong-Tie - Associate Equipment Software Engineer New Grad (Fulton, MO) https://strongtie.wd1.myworkdayjobs.com/en-US/External/job/US---Fulton-MO-3100-Site-1/Equipment-Software-Engineer_R8127 · posted 2026-10-08
+- DRW - Software Engineer - Commodities Data Team (London, UK) https://job-boards.greenhouse.io/drweng/jobs/8124601 · posted 2026-08-14
