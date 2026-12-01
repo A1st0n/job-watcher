@@ -5735,3 +5735,5 @@
 - Hartford - Intern, Model & AI Risk Management (Hartford, CT) https://thehartford.wd5.myworkdayjobs.com/Careers_External/job/Hartford-CT/Intern--Model---AI-Risk-Management_R2627969 · posted 2026-12-01
 - Intuitive Surgical - Product Analytics & Data Science Intern (Sunnyvale, CA) https://jobs.smartrecruiters.com/Intuitive/744000164650119 · posted 2026-12-01
 - Scout AI - Software Engineer, Agent Harnessing (New Grad, 2027) (Sunnyvale, CA) https://jobs.ashbyhq.com/scout-ai/1646dcb9-ed6d-468f-a2a6-c088fe92e48e · posted 2026-12-01
+- Centene - 2027 Software Engineer Intern (Undergraduate) (Remote-MO) https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/XMLNAME-2027-Software-Engineer-Intern--Undergraduate-_1667716-1 · posted 2026-12-01
+- IMC - 2027 Launchpad Software Engineer Program (Chicago, United States) https://job-boards.eu.greenhouse.io/imc/jobs/5039502101 · posted 2026-12-01
