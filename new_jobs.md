@@ -5657,3 +5657,4 @@
 - NVIDIA - Deep Learning Software Engineer New Grad - Inference and Model Optimization (Remote in USA, United States) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928 · posted 2026-11-30
 - Marvell - Software/Firmware Engineer – Early Career (Santa Clara, CA) https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Software-Firmware-Engineer---Early-Career_2604933-2 · posted 2026-11-30
 - Meyer Distributing - Junior Full Stack Developer (Indianapolis, IN) https://recruiting.paylocity.com/Recruiting/Jobs/Details/4699129 · posted 2026-12-01
+- Snorkel AI - Research Internship - Human AI Systems (SF, NYC) https://job-boards.greenhouse.io/snorkelai/jobs/6275141004 · posted 2026-12-01
