@@ -5663,3 +5663,7 @@
 - Bosch - [Internship Program Q1 2027] Embedded Software Engineer Intern (C/C++/Linux) (Ho Chi Minh) https://jobs.smartrecruiters.com/BoschGroup/744000164490295 · posted 2026-12-01
 - ByteDance - Software Engineer Intern - CIS (San Jose, CA) https://jobs.bytedance.com/en/position/7713877957139810613/detail · posted 2026-12-01
 - By Light Professional IT Services - Test Engineer - Hardware (Orlando, FL, Remote in USA) https://jobs-vincir.icims.com/jobs/11801/job?mobile=true&needsRedirect=false · posted 2026-10-09
+- Honeywell - Intern Bachelors Software Eng (Bengaluru, Karnataka, India) https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/163224 · posted 2026-12-01
+- Robinhood - Software Engineering Intern, iOS (Summer 2027) (Menlo Park, CA) https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735 · posted 2026-12-01
+- RaceTrac - Software Developer Intern (Atlanta, GA) https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Software-Development-Intern_R10021044 · posted 2026-11-30
+- NVIDIA - Optical Package Test Engineer New Grad (Santa Clara, CA, United States) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Optical-Package-Test-Engineer---New-College-Grad-2027_JR2029525 · posted 2026-11-30
