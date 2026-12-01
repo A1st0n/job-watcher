@@ -5694,3 +5694,5 @@
 - Booz Allen - Artificial Intelligence Solutions Architect (Chantilly, VA, McLean, VA) https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/Artificial-Intelligence-Solutions-Architect_R0248949 · posted 2026-09-08
 - Nvidia - Applied AI Engineer - New College Grad 2027 (China, Shanghai) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Applied-AI-Engineer---New-College-Grad-2027_JR2030657 · posted 2026-12-01
 - Avanade - Data Engineering Intern (Ottawa, ON, Canada) https://accenture.wd103.myworkdayjobs.com/AvanadeCareers/job/Toronto-40-King-St-W-Corp/Winter-Internship---Canada-2027_R00371984 · posted 2026-11-13
+- Wayve - Intern, Spatial AI (Vancouver, Canada) https://jobs.ashbyhq.com/wayve/4647155f-9251-4dd8-90e7-66acf43da25d · posted 2026-12-01
+- State Street - Software Engineer Internship - Full-time (Jan - June 2027) (Quincy, Massachusetts) https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineer-Internship---Full-time--Jan---June-2027-_R-801732 · posted 2026-12-01
