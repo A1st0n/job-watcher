@@ -5730,3 +5730,6 @@
 - Medtronic - Quality Engineer I - Software (Surgical) (Lafayette, Colorado, United States of America) https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Lafayette-Colorado-United-States-of-America/Quality-Engineer-I---Software--Surgical-_R82359-1 · posted 2026-12-01
 - Lucid - Intern, IT Infrastructure, Summer 2027 (Newark, CA) https://lucidmotors.com/careers/search/5290758007?gh_jid=5290758007 · posted 2026-12-01
 - Texas Instruments - Machine Learning Research Engineering Intern - Kilby Labs (Dallas, TX, United States) https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020328 · posted 2026-12-01
+- T-Mobile - Summer 2027 Site Reliability Engineering, Supply Chain Technology Internship (Atlanta, Georgia) https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Site-Reliability-Engineering--Supply-Chain-Technology-Internship_REQ384368 · posted 2026-12-01
+- Toast - Software Engineer I (Boston, MA) https://careers.toasttab.com/jobs?gh_jid=8396511 · posted 2026-12-01
+- Hartford - Intern, Model & AI Risk Management (Hartford, CT) https://thehartford.wd5.myworkdayjobs.com/Careers_External/job/Hartford-CT/Intern--Model---AI-Risk-Management_R2627969 · posted 2026-12-01
