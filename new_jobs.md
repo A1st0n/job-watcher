@@ -5823,3 +5823,13 @@
 - Northrop Grumman - Associate Software Engineer (United States-Maryland-Hollywood) https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Hollywood/Associate-Software-Engineer_R10262654 · posted 2026-12-02
 - RTX - Systems Engineer I – Air Combat Test & Training (ONSITE) (US-IA-CEDAR RAPIDS-130 ~ 5350 C Ave NE ~ BLDG 130) https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-IA-CEDAR-RAPIDS-130--5350-C-Ave-NE--BLDG-130/Systems-Engineer-I---Air-Combat-Test---Training--ONSITE-_01892479 · posted 2026-12-02
 - Affirm - Software Engineer I, Fullstack (Disputes Platform) (Remote US) https://job-boards.greenhouse.io/affirm/jobs/8221921003 · posted 2026-12-01
+- Cisco - Software Developer QA I (Co-op) - Canada (3 Locations) https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Montreal-Quebec-Canada/Software-Developer-QA-I--Co-op----Canada_2023986 · posted 2026-12-02
+- Intuitive Surgical - Software Engineer Intern (Sunnyvale, CA) https://jobs.smartrecruiters.com/Intuitive/744000164668929 · posted 2026-12-02
+- Intuitive Surgical - Data Science & Analytics Engineering Intern (Sunnyvale, CA) https://jobs.smartrecruiters.com/Intuitive/744000164668224 · posted 2026-12-02
+- Intuitive Surgical - Embedded Software Engineer Intern (Sunnyvale, CA) https://jobs.smartrecruiters.com/Intuitive/744000164668489 · posted 2026-12-02
+- Intuitive Surgical - AI Solutions Engineer Intern - Global Operations (Sunnyvale, CA) https://jobs.smartrecruiters.com/Intuitive/744000164668000 · posted 2026-12-02
+- Proofpoint - Software Engineer Intern - Agentic Security (Sunnyvale, CA) https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/Software-Engineering-Intern--Agentic-Security_R15072 · posted 2026-12-01
+- Microsoft - Research Intern - AI-Assisted Hardware Design and Security (Redmond, WA) https://apply.careers.microsoft.com/careers/job/1970393557113289 · posted 2026-12-02
+- L3Harris Technologies - Software Engineering Associate (Melbourne, FL) https://jobs.l3harris.com/job/Melbourne-Associate,-Software-Engineering-FL-32904/1410865700/?ats=successfactors · posted 2026-07-21
+- L3Harris Technologies - Associate Software Engineer (Palm Bay, FL) https://jobs.l3harris.com/job/Palm-Bay-Associate,-Software-Engineer-FL-32905/1455029600/?ats=successfactors · posted 2026-12-02
+- Affirm - Software Engineer 1 - Fullstack - Disputes Platform (Remote in USA) https://job-boards.greenhouse.io/affirm/jobs/8221921003 · posted 2026-12-02
