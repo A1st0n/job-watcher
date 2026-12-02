@@ -5840,3 +5840,5 @@
 - RTX - Systems Engineer 1 - Air Combat Test & Training (Cedar Rapids, IA) https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-130--5350-C-Ave-NE--BLDG-130/Systems-Engineer-I---Air-Combat-Test---Training--ONSITE-_01892479 · posted 2026-12-01
 - ByteDance - Software Engineer Graduate - Infrastructure Distributed Storage (San Jose, CA) https://jobs.bytedance.com/en/position/7714132455716948277/detail · posted 2026-12-02
 - Qualcomm - Software Engineer - Software Engineering (Santa Clara, CA) https://qualcomm.eightfold.ai/careers/job/446722449905 · posted 2026-12-02
+- AMD - Software Engineer, AI & GPU – University Programs (Tokyo, Japan) https://global-external-amd.icims.com/jobs/103653/login · posted 2026-12-02
+- Bosch - [Internship] IT Operations & Low-code Developer Intern (Thành phố Hồ Chí Minh) https://jobs.smartrecruiters.com/BoschGroup/744000164721839 · posted 2026-12-02
