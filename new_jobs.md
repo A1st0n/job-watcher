@@ -5872,3 +5872,9 @@
 - First PREMIER Bank - Software Development Intern (Sioux Falls, SD) https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Software-Development-Internship_R-557-1 · posted 2026-12-02
 - The Hartford - Model & AI Risk Management Intern (Hartford, CT) https://thehartford.wd5.myworkdayjobs.com/Careers_External/job/Hartford-CT/Intern--Model---AI-Risk-Management_R2627969 · posted 2026-12-01
 - Cotiviti - Associate Software Engineer (Remote in USA) https://careers-cotiviti.icims.com/jobs/20757/job?mobile=true&needsRedirect=false · posted 2026-12-02
+- L3Harris Technologies - Software Engineer Intern (Clifton, NJ) https://jobs.l3harris.com/job/Clifton-Intern,-Software-Engineer-NJ-07014/1428513900/?ats=successfactors · posted 2026-09-10
+- General Dynamics Mission Systems - Enterprise Software Asset Management Data Quality Intern (McLeansville, NC, Chantilly, VA, Pittsfield, MA, Scottsdale, AZ) https://careers-gdms.icims.com/jobs/76212/job?mobile=true&needsRedirect=false · posted 2026-12-02
+- Riverside Research - Junior Software Engineer (Beavercreek, OH) https://careers-riversideresearch.icims.com/jobs/4727/job?mobile=true&needsRedirect=false · posted 2026-12-02
+- General Dynamics Mission Systems - Software Engineer Entry Level (Huntsville, AL) https://careers-gdms.icims.com/jobs/84313/job?mobile=true&needsRedirect=false · posted 2026-12-02
+- Gruve - AI Vibe Coder (Remote in USA) https://gruve.ai/careers/?gh_jid=5496454008 · posted 2026-12-02
+- Parsons - Software Developer (Fort Meade, MD) https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---MD-Field-Location/Software-Developer_R189210 · posted 2026-12-02
