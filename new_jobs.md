@@ -5866,3 +5866,9 @@
 - Nooks - Software Engineer Intern (Seattle, WA, SF) https://jobs.ashbyhq.com/nooks/ae2fb7a5-d854-48a3-9948-9585143602eb/application?embed=true · posted 2026-11-05
 - Ollama - Software Engineer - Customer Success (Palo Alto, CA) https://jobs.ashbyhq.com/ollama/ccc3a04f-e173-41e3-9d31-29789ece0c68/application?embed=true · posted 2026-09-17
 - RTX - Software Engineer I (IE-CO-CORK-001 ~ Penrose Wharf ~ PENROSE) https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/IE-CO-CORK-001--Penrose-Wharf--PENROSE/Software-Engineer-I_01892335 · posted 2026-12-02
+- RTX - Systems Engineering Summer 2027 Intern (Onsite) (US-MD-ANNAPOLIS-905 ~ 2551 Riva Rd ~ BLDG 905) https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-MD-ANNAPOLIS-905--2551-Riva-Rd--BLDG-905/Systems-Engineering-Summer-2027-Intern--Onsite-_01892451 · posted 2026-12-02
+- Arista - Software Engineer Graduate 2026/2027 (Dublin, County Dublin) https://jobs.smartrecruiters.com/AristaNetworks/744000164814840 · posted 2026-12-02
+- TMEIC Corporation Americas - Applications Intern - AI and Machine Learning (Roanoke, VA) https://apply.workable.com/tmeic-corporation-americas/j/6FDBF2FD32/apply · posted 2026-08-12
+- First PREMIER Bank - Software Development Intern (Sioux Falls, SD) https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Software-Development-Internship_R-557-1 · posted 2026-12-02
+- The Hartford - Model & AI Risk Management Intern (Hartford, CT) https://thehartford.wd5.myworkdayjobs.com/Careers_External/job/Hartford-CT/Intern--Model---AI-Risk-Management_R2627969 · posted 2026-12-01
+- Cotiviti - Associate Software Engineer (Remote in USA) https://careers-cotiviti.icims.com/jobs/20757/job?mobile=true&needsRedirect=false · posted 2026-12-02
