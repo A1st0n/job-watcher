@@ -5887,3 +5887,5 @@
 - Nvidia - Backend Compiler Engineer - New College Grad 2026 (US, CA, Santa Clara) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Backend-Compiler-Engineer---New-College-Grad-2026_JR2021242 · posted 2026-12-02
 - Texas Instruments - Systems Engineering Intern -MEMS (Dallas, TX, United States) https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016337 · posted 2026-12-02
 - T-Mobile - Summer 2027 Software Engineering Internship (Overland Park, Kansas) https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-Software-Engineering-Internship_REQ383981 · posted 2026-12-02
+- Microsoft - Research Intern - AI-Assisted Hardware Design and Security (United States, Washington, Redmond) https://apply.careers.microsoft.com/careers/job/1970393557113289 · posted 2026-12-02
+- Northrop Grumman - 2027 Software Engineering Intern - Chandler AZ (United States-Arizona-Chandler) https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Arizona-Chandler/XMLNAME-2027-Software-Engineering-Intern---Chandler-AZ_R10262806-1 · posted 2026-12-02
