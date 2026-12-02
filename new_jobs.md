@@ -5889,3 +5889,4 @@
 - T-Mobile - Summer 2027 Software Engineering Internship (Overland Park, Kansas) https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-Software-Engineering-Internship_REQ383981 · posted 2026-12-02
 - Microsoft - Research Intern - AI-Assisted Hardware Design and Security (United States, Washington, Redmond) https://apply.careers.microsoft.com/careers/job/1970393557113289 · posted 2026-12-02
 - Northrop Grumman - 2027 Software Engineering Intern - Chandler AZ (United States-Arizona-Chandler) https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Arizona-Chandler/XMLNAME-2027-Software-Engineering-Intern---Chandler-AZ_R10262806-1 · posted 2026-12-02
+- RTX - Software Engineer I (Onsite) (US-VA-STERLING-291 ~ 22640 Davis Dr ~ DAVIS) https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-VA-STERLING-291--22640-Davis-Dr--DAVIS/Software-Engineer-I--Onsite-_01892376 · posted 2026-12-02
