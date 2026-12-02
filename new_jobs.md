@@ -5898,3 +5898,8 @@
 - Capital One - Associate, Software Engineer, New Grad Card Expansion (Toronto, ON) https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Associate--Software-Engineer--New-Grad-Card-Expansion_R1006041 · posted 2026-12-02
 - Boeing - Entry-Level Software Test Engineer (2 Locations) https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Maryland-Heights-MO/Entry-Level-Software-Test-Engineer_JR2026526326-1 · posted 2026-12-02
 - RTX - Engineering Intern Summer 2027 – Agile Software Development - Onsite (US-CT-EAST HARTFORD-ETC ~ 400 Main St ~ BLDG ETC) https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Engineering-Intern-Summer-2027---Agile-Software-Development---Onsite_01885359 · posted 2026-12-02
+- Adobe - 2027 University Graduate - Machine Learning Engineer (San Jose) https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173575 · posted 2026-12-02
+- Lockheed Martin - Systems Engineer-Intern (King of Prussia, PA) https://lockheedmartin.eightfold.ai/careers/job/996477972876 · posted 2026-12-02
+- Northrop Grumman - 2027 Associate Software Engineer (United States-California-Palmdale) https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Palmdale/XMLNAME-2027-Associate-Software-Engineer_R10262843 · posted 2026-12-02
+- DataVisor - Data Scientist Entry Level - LLMs for Fraud Detection (Mountain View, CA) https://apply.workable.com/datavisor-jobs/j/26662D53C4/apply · posted 2026-12-02
+- Diversified Services Network - Generative AI Engineer (Chillicothe, IL) https://apply.workable.com/dsn/j/3DCC791FCE/apply · posted 2026-12-02
