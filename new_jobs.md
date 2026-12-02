@@ -5806,3 +5806,16 @@
 - Pfizer - Data Science Associate - Global Commercial Analytics (NYC) https://pfizer.wd1.myworkdayjobs.com/internaljobs/job/United-States---New-York---New-York-City/Data-Science-Associate--Global-Commercial-Analytics_4968708 · posted 2026-12-01
 - Scout AI - Software Engineer New Grad - Agent Harnessing (Sunnyvale, CA) https://jobs.ashbyhq.com/scout-ai/1646dcb9-ed6d-468f-a2a6-c088fe92e48e/application?embed=true · posted 2026-12-01
 - Transamerica - Software Engineer - AI Assisted Engineering (Philadelphia, PA, Denver, CO, Cedar Rapids, IA) https://transamerica.wd5.myworkdayjobs.com/US/job/Denver-Colorado/Software-Engineer---AI-Assisted-Engineering_R20063381 · posted 2026-12-01
+- Northrop Grumman - 2027 Network Engineer Intern - Melbourne FL (United States-Florida-Melbourne) https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Florida-Melbourne/XMLNAME-2027-Network-Engineer-Intern---Melbourne-FL_R10262633 · posted 2026-12-02
+- Northrop Grumman - 2027 Network Engineer Intern (3 Locations) https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Falls-Church/XMLNAME-2027-Network-Engineer-Intern_R10262636 · posted 2026-12-02
+- Intuitive Surgical - Data Science & Analytics Engineering Intern (Sunnyvale, CA) https://jobs.smartrecruiters.com/Intuitive/744000164668224 · posted 2026-12-02
+- Intuitive Surgical - AI Solutions Engineering Intern, Global Operations (Sunnyvale, CA) https://jobs.smartrecruiters.com/Intuitive/744000164668000 · posted 2026-12-02
+- Intuitive Surgical - Software Engineering Intern (Sunnyvale, CA) https://jobs.smartrecruiters.com/Intuitive/744000164668929 · posted 2026-12-02
+- Intuitive Surgical - Embedded Software Engineering Intern (Sunnyvale, CA) https://jobs.smartrecruiters.com/Intuitive/744000164668489 · posted 2026-12-02
+- Trane Technologies - AI Intern - AI Product Management - AI Controls Integration (Montreal, QC, Canada) https://careers.tranetechnologies.com/global/en/job/JR-7608 · posted 2026-09-01
+- Genworth Financial - Software Engineer Intern (Raleigh, NC) https://gnw.wd1.myworkdayjobs.com/GNW/job/Raleigh-North-Carolina/Software-Engineering-Intern_REQ-260367-1 · posted 2026-09-14
+- Apple - Machine Learning Research Intern - Science of Training (Cambridge, UK) https://jobs.apple.com/en-us/details/200697050 · posted 2026-12-01
+- PPL - AI Governance & Automation Intern (Louisville, KY, Providence, RI, Allentown, PA) https://careers.pplweb.com/jobs/15403?icims=1&lang=en-us · posted 2026-11-05
+- Pfizer - Data Science Associate - Global Commercial Analytics (NYC) https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-States---New-York---New-York-City/Data-Science-Associate--Global-Commercial-Analytics_4968708-1 · posted 2026-12-01
+- NewsBreak - Data Infrastructure Engineer New Grad (Mountain View, CA) https://job-boards.greenhouse.io/newsbreak/jobs/4728809006 · posted 2026-12-01
+- ATA Engineering - Engineering Software Programmer (Lakewood, CO, Huntsville, AL, San Diego, CA) https://ataengineering.applytojob.com/apply/EvvzVh9qKF/Engineering-Software-Programmer · posted 2026-12-01
