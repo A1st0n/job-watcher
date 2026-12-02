@@ -5842,3 +5842,5 @@
 - Qualcomm - Software Engineer - Software Engineering (Santa Clara, CA) https://qualcomm.eightfold.ai/careers/job/446722449905 · posted 2026-12-02
 - AMD - Software Engineer, AI & GPU – University Programs (Tokyo, Japan) https://global-external-amd.icims.com/jobs/103653/login · posted 2026-12-02
 - Bosch - [Internship] IT Operations & Low-code Developer Intern (Thành phố Hồ Chí Minh) https://jobs.smartrecruiters.com/BoschGroup/744000164721839 · posted 2026-12-02
+- Caterpillar - Software Intern (Wuxi, Jiangsu) https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Wuxi-Jiangsu/Software-Intern_R0000407583 · posted 2026-12-02
+- SpaceX - AI Tutor - Oromo (Remote in USA, Remote in UK, Remote in Australia, Remote in Canada) https://boards.greenhouse.io/spacex/jobs/8946176002 · posted 2026-12-02
