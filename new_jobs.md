@@ -5903,3 +5903,4 @@
 - Northrop Grumman - 2027 Associate Software Engineer (United States-California-Palmdale) https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Palmdale/XMLNAME-2027-Associate-Software-Engineer_R10262843 · posted 2026-12-02
 - DataVisor - Data Scientist Entry Level - LLMs for Fraud Detection (Mountain View, CA) https://apply.workable.com/datavisor-jobs/j/26662D53C4/apply · posted 2026-12-02
 - Diversified Services Network - Generative AI Engineer (Chillicothe, IL) https://apply.workable.com/dsn/j/3DCC791FCE/apply · posted 2026-12-02
+- Northrop Grumman - 2027 Intern Software Engineer (United States-Florida-Melbourne) https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Florida-Melbourne/XMLNAME-2027-Intern-Software-Engineer_R10245255 · posted 2026-12-02
