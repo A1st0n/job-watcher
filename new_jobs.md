@@ -5852,3 +5852,8 @@
 - SpaceX - AI Tutor – Math (Remote in India, Remote in USA, Remote in UK, Remote in Australia, Remote in Canada) https://job-boards.greenhouse.io/spacexglobal/jobs/8966555002 · posted 2026-12-02
 - Emerson Electric - Firmware Engineer (Shakopee, MN) https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014383 · posted 2026-12-02
 - Apple - Intern for Channel Partner, Ad Platforms (Beijing) https://jobs.apple.com/en-us/details/200696580/intern-for-channel-partner-ad-platforms · posted 2026-11-24
+- Nvidia - Deep Learning Software Engineering Intern - Summer 2027 (2 Locations) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1 · posted 2026-12-01
+- Bosch - [BSV] Embedded Test Engineer Intern (Matlab/Simulink) (Ho Chi Minh) https://jobs.smartrecruiters.com/BoschGroup/744000164739050 · posted 2026-12-02
+- Calico Labs - Machine Learning for Molecule Design Intern (South SF) https://www.calicolabs.com/careers/?gh_jid=8967962002 · posted 2026-12-02
+- Calico Labs - Machine Learning for Medical Imaging and Genetics in Human Cohorts Intern (South SF) https://www.calicolabs.com/careers/?gh_jid=8967959002 · posted 2026-12-02
+- Calico Labs - Machine Learning and Genomics Intern (South SF) https://www.calicolabs.com/careers/?gh_jid=8967953002 · posted 2026-12-02
