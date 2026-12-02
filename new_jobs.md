@@ -5851,3 +5851,4 @@
 - SpaceX - AI Tutor (Remote in USA, Remote in UK, Remote in Australia, Remote in Canada) https://job-boards.greenhouse.io/spacexglobal/jobs/8966645002 · posted 2026-12-02
 - SpaceX - AI Tutor – Math (Remote in India, Remote in USA, Remote in UK, Remote in Australia, Remote in Canada) https://job-boards.greenhouse.io/spacexglobal/jobs/8966555002 · posted 2026-12-02
 - Emerson Electric - Firmware Engineer (Shakopee, MN) https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014383 · posted 2026-12-02
+- Apple - Intern for Channel Partner, Ad Platforms (Beijing) https://jobs.apple.com/en-us/details/200696580/intern-for-channel-partner-ad-platforms · posted 2026-11-24
