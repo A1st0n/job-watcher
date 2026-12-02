@@ -5844,3 +5844,10 @@
 - Bosch - [Internship] IT Operations & Low-code Developer Intern (Thành phố Hồ Chí Minh) https://jobs.smartrecruiters.com/BoschGroup/744000164721839 · posted 2026-12-02
 - Caterpillar - Software Intern (Wuxi, Jiangsu) https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Wuxi-Jiangsu/Software-Intern_R0000407583 · posted 2026-12-02
 - SpaceX - AI Tutor - Oromo (Remote in USA, Remote in UK, Remote in Australia, Remote in Canada) https://boards.greenhouse.io/spacex/jobs/8946176002 · posted 2026-12-02
+- Bosch - Data Engineer Intern  (Šimanovci, Vojvodina) https://jobs.smartrecruiters.com/BoschGroup/744000164734959 · posted 2026-12-02
+- Johnson Controls - IT Intern (Pune-Maharashtra-India) https://jci.wd5.myworkdayjobs.com/Jci/job/Pune-Maharashtra-India/IT-Intern_WD30286598 · posted 2026-12-02
+- NVIDIA - Deep Learning Software Engineer Intern (Toronto, ON, Canada, Canada, Remote in Canada) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1 · posted 2026-12-01
+- Microsoft - Software Engineer (Redmond, WA) https://apply.careers.microsoft.com/careers/job/1970393556972217 · posted 2026-12-02
+- SpaceX - AI Tutor (Remote in USA, Remote in UK, Remote in Australia, Remote in Canada) https://job-boards.greenhouse.io/spacexglobal/jobs/8966645002 · posted 2026-12-02
+- SpaceX - AI Tutor – Math (Remote in India, Remote in USA, Remote in UK, Remote in Australia, Remote in Canada) https://job-boards.greenhouse.io/spacexglobal/jobs/8966555002 · posted 2026-12-02
+- Emerson Electric - Firmware Engineer (Shakopee, MN) https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014383 · posted 2026-12-02
