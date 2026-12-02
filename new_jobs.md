@@ -5878,3 +5878,5 @@
 - General Dynamics Mission Systems - Software Engineer Entry Level (Huntsville, AL) https://careers-gdms.icims.com/jobs/84313/job?mobile=true&needsRedirect=false · posted 2026-12-02
 - Gruve - AI Vibe Coder (Remote in USA) https://gruve.ai/careers/?gh_jid=5496454008 · posted 2026-12-02
 - Parsons - Software Developer (Fort Meade, MD) https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---MD-Field-Location/Software-Developer_R189210 · posted 2026-12-02
+- HP - AI Transformation & Automation Intern (Sofia, Sofia, Bulgaria) https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sofia-Sofia-Bulgaria/AI-Transformation---Automation-Intern_UNI4363-1 · posted 2026-12-02
+- RTX - Associate Software Engineer I – CDS / Engine System Software - Onsite (US-CT-EAST HARTFORD-ETC ~ 400 Main St ~ BLDG ETC) https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Associate-Software-Engineer-I---CDS---Engine-System-Software---Onsite_01884098 · posted 2026-12-02
