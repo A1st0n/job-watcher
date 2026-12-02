@@ -5859,3 +5859,4 @@
 - Calico Labs - Machine Learning and Genomics Intern (South SF) https://www.calicolabs.com/careers/?gh_jid=8967953002 · posted 2026-12-02
 - Amazon - Data Center Engineering Operations Intern, AWS Infrastructure Operations (Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, MYS) https://www.amazon.jobs/en/jobs/10618734/data-center-engineering-operations-intern-aws-infrastructure-operations · posted 2026-12-02
 - RTX - Graduate Software Engineer (Malvern, Worcestershire) https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/Malvern-Worcestershire/Graduate-Software-Engineer_01889729 · posted 2026-12-02
+- Mastercard - Software Engineer I (Pune, India) https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Software-Engineer-I_R-293577-1 · posted 2026-12-02
