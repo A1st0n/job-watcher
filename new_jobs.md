@@ -5883,3 +5883,4 @@
 - Lockheed Martin - Systems Engineer Intern (Huntsville, AL) https://lockheedmartin.eightfold.ai/careers/job/996477761097 · posted 2026-12-01
 - Bosch - AI Research Intern (Pittsburgh, PA) https://jobs.smartrecruiters.com/BoschGroup/744000164843655 · posted 2026-12-02
 - Procter & Gamble - IT Commercial Analytics Intern (Semester 2027) - P&G Management Internship Program (SINGAPORE GENERAL OFFICE) https://pg.wd5.myworkdayjobs.com/1000/job/SINGAPORE-GENERAL-OFFICE/IT-Commercial-Analytics-Intern--Semester-2026----P-G-Management-Internship-Program_R000157426 · posted 2026-11-23
+- RTX - Software Engineer I (Onsite) (US-UT-WEST VALLEY CITY-338 ~ 1127 & 1128 w 2400 S ~ BLDG 338) https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-UT-WEST-VALLEY-CITY-338--1127--1128-w-2400-S--BLDG-338/Software-Engineer-I--Onsite-_01875568 · posted 2026-12-02
