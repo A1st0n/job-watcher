@@ -5819,3 +5819,5 @@
 - Pfizer - Data Science Associate - Global Commercial Analytics (NYC) https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-States---New-York---New-York-City/Data-Science-Associate--Global-Commercial-Analytics_4968708-1 · posted 2026-12-01
 - NewsBreak - Data Infrastructure Engineer New Grad (Mountain View, CA) https://job-boards.greenhouse.io/newsbreak/jobs/4728809006 · posted 2026-12-01
 - ATA Engineering - Engineering Software Programmer (Lakewood, CO, Huntsville, AL, San Diego, CA) https://ataengineering.applytojob.com/apply/EvvzVh9qKF/Engineering-Software-Programmer · posted 2026-12-01
+- Capital One - Current Master's, AI Engineering Internship Program - Summer 2027 (3 Locations) https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Current-Master-s--AI-Engineering-Internship-Program---Summer-2027_R249109-1 · posted 30+ days ago
+- Northrop Grumman - Associate Software Engineer (United States-Maryland-Hollywood) https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Hollywood/Associate-Software-Engineer_R10262654 · posted 2026-12-02
