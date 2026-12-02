@@ -5864,3 +5864,4 @@
 - Mendix - Enterprise AI Engineer - Americas - Intelligence Center X (United States) https://jobs.lever.co/mendix/cd55ab39-b30a-4b90-8881-52b8811c9dcf/apply · posted 2026-10-20
 - RTX - Graduate Software Engineer (Malvern, UK) https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/Malvern-Worcestershire/Graduate-Software-Engineer_01889729 · posted 2026-12-02
 - Nooks - Software Engineer Intern (Seattle, WA, SF) https://jobs.ashbyhq.com/nooks/ae2fb7a5-d854-48a3-9948-9585143602eb/application?embed=true · posted 2026-11-05
+- Ollama - Software Engineer - Customer Success (Palo Alto, CA) https://jobs.ashbyhq.com/ollama/ccc3a04f-e173-41e3-9d31-29789ece0c68/application?embed=true · posted 2026-09-17
