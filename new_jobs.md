@@ -5833,3 +5833,9 @@
 - L3Harris Technologies - Software Engineering Associate (Melbourne, FL) https://jobs.l3harris.com/job/Melbourne-Associate,-Software-Engineering-FL-32904/1410865700/?ats=successfactors · posted 2026-07-21
 - L3Harris Technologies - Associate Software Engineer (Palm Bay, FL) https://jobs.l3harris.com/job/Palm-Bay-Associate,-Software-Engineer-FL-32905/1455029600/?ats=successfactors · posted 2026-12-02
 - Affirm - Software Engineer 1 - Fullstack - Disputes Platform (Remote in USA) https://job-boards.greenhouse.io/affirm/jobs/8221921003 · posted 2026-12-02
+- Lockheed Martin - Systems Engineer (Integration & Test) - Intern (Moorestown, NJ) https://lockheedmartin.eightfold.ai/careers/job/996478257280 · posted 2026-12-01
+- Lockheed Martin - Systems Engineer (Modeling & Simulation) - Intern (Moorestown, NJ) https://lockheedmartin.eightfold.ai/careers/job/996478257710 · posted 2026-12-01
+- Lockheed Martin - Systems Engineer (Design) - Intern (Moorestown, NJ) https://lockheedmartin.eightfold.ai/careers/job/996478247197 · posted 2026-12-01
+- Tesla - Test Engineer Intern - Vehicle Engineering (Palo Alto, CA, Fremont, CA, California) https://www.tesla.com/careers/search/job/291555 · posted 2026-12-02
+- RTX - Systems Engineer 1 - Air Combat Test & Training (Cedar Rapids, IA) https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-130--5350-C-Ave-NE--BLDG-130/Systems-Engineer-I---Air-Combat-Test---Training--ONSITE-_01892479 · posted 2026-12-01
+- ByteDance - Software Engineer Graduate - Infrastructure Distributed Storage (San Jose, CA) https://jobs.bytedance.com/en/position/7714132455716948277/detail · posted 2026-12-02
