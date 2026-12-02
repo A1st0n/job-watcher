@@ -5862,3 +5862,5 @@
 - Mastercard - Software Engineer I (Pune, India) https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Software-Engineer-I_R-293577-1 · posted 2026-12-02
 - Rivet Industries - Software Engineer New Grad - XR Team (Bellevue, WA) https://jobs.ashbyhq.com/rivet/e596c753-ddba-473e-8109-3fd4f02750df/application?embed=true · posted 2026-11-29
 - Mendix - Enterprise AI Engineer - Americas - Intelligence Center X (United States) https://jobs.lever.co/mendix/cd55ab39-b30a-4b90-8881-52b8811c9dcf/apply · posted 2026-10-20
+- RTX - Graduate Software Engineer (Malvern, UK) https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/Malvern-Worcestershire/Graduate-Software-Engineer_01889729 · posted 2026-12-02
+- Nooks - Software Engineer Intern (Seattle, WA, SF) https://jobs.ashbyhq.com/nooks/ae2fb7a5-d854-48a3-9948-9585143602eb/application?embed=true · posted 2026-11-05
