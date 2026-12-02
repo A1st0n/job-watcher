@@ -5764,3 +5764,45 @@
 - Crane Co. - Data Analytics Intern - IT programs (Lynnwood, WA) https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Intern-Data-Analytics---IT-programs_JR102977 · posted 2026-12-01
 - Centene - Software Engineer Intern - Undergraduate (Missouri) https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/XMLNAME-2027-Software-Engineer-Intern--Undergraduate-_1667716-1 · posted 2026-12-01
 - PricewaterhouseCoopers (PwC) - State and Local Tax Intern - Salt - Data Engineering (Houston, TX, Washington, DC, Dallas, TX, Rosemont, IL, Chicago, IL, NYC) https://pwc.wd3.myworkdayjobs.com/en-US/US_Entry_Level_Careers/job/IL-Rosemont/State-and-Local-Tax--SALT----Data-Engineering---Intern---Summer-2027_756411WD · posted 2026-12-01
+- Merck - Associate Scientist Postdoctoral Fellow - AI/ML and Agentic AI for Drug Discovery (South SF) https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---California---South-San-Francisco-Grand-Ave/Associate-Scientist--Postdoctoral-Fellow---AI-ML-and-Agentic-AI-for-Drug-Discovery_R420647-1 · posted 2026-10-08
+- Tencent - Data Science Intern (Palo Alto, CA) https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/Data-Science-Intern_R108213 · posted 2026-10-11
+- Magna - AI Vision & Machine Learning Co-op (Brampton, ON, Canada) https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Brampton-Ontario-CA/AI-Vision---Machine-Learning-Co-op-Student_R00272147 · posted 2026-12-01
+- RaceTrac - Data Science Intern (Atlanta, GA) https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Data-Science-Intern_R10021041-1 · posted 2026-12-01
+- Simons Foundation - Software Engineer Intern (NYC) https://simonsfoundation.wd1.myworkdayjobs.com/en-US/simonsfoundationcareers/job/162-Fifth-Avenue-New-York-NY/Software-Engineer-Intern_R0002210 · posted 2026-12-01
+- RaceTrac - Fuels and Energy Data and AI Intern (Atlanta, GA) https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Fuels-and-Energy-Data-and-AI-Intern_R10021038 · posted 2026-12-01
+- Ralliant - Software Architecture Intern (Beaverton, OR) https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11150 · posted 2026-12-01
+- Leidos - Aviation Software Engineer Intern (Huntsville, AL) https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Aviation-Software-Engineer-Intern_R-00197802-1 · posted 2026-12-01
+- Curtiss-Wright - Systems Engineer Intern (Idaho Falls, ID) https://curtisswright.wd1.myworkdayjobs.com/cw_external_career_site/job/US-ID-Idaho-Falls-Nuclear/Systems-Engineering-Intern_JR14355 · posted 2026-12-01
+- Vertiv - Software Engineering Placement Student Intern (Londonderry, UK) https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20284865 · posted 2026-12-01
+- Engelhart - Data Engineer Intern (London, UK) https://job-boards.greenhouse.io/engelhart/jobs/8430171 · posted 2026-12-01
+- Substrate Bio - Science Intern - AI and Engineering (London, UK) https://jobs.ashbyhq.com/ai-bio/e85f3854-4244-4de3-a8a1-8c8ef553f767/application?embed=true · posted 2026-12-01
+- Zynga - Machine Learning Engineer Intern (Toronto, ON, Canada) https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6210506004 · posted 2026-12-01
+- Engelhart - AI & Agentic Platform Intern (London, UK) https://job-boards.greenhouse.io/engelhart/jobs/8429849 · posted 2026-12-01
+- Sundt - Data Engineering Intern (Tempe, AZ) https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12007 · posted 2026-12-01
+- Breeze Airways - Data Science Intern (Cottonwood Heights, UT) https://flybreeze.wd503.myworkdayjobs.com/breeze_airways/job/Cottonwood-Heights-UT-Corporate-Headquarters/Data-Science-Intern_JR100483 · posted 2026-12-01
+- Tesla - Manufacturing Test and Engineering Software Intern - Manufacturing Test Engineering - Software (Palo Alto, CA, Houston, TX, Fremont, CA, Austin, TX, Reno, NV, Buffalo, NY) https://www.tesla.com/careers/search/job/291706 · posted 2026-12-01
+- SharkNinja - HR Operations & AI Intern (Needham, MA, NYC, Bay Harbor Islands, FL) https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731594006 · posted 2026-12-01
+- Tensordyne - System Software / Embedded Intern (Sunnyvale, CA) https://job-boards.greenhouse.io/tensordyne/jobs/8967812002 · posted 2026-12-01
+- Tesla - Manufacturing Test Engineering Intern (Houston, TX, Fremont, CA, Reno, NV) https://www.tesla.com/careers/search/job/291709 · posted 2026-12-01
+- SharkNinja - Applied AI and Analytics Intern (Miami, FL, Needham, MA) https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4730382006 · posted 2026-12-01
+- Netflix - Machine Learning/Artificial Intelligence Scientist Intern (LA, Los Gatos, CA, NYC) https://explore.jobs.netflix.net/careers/job/790319819645 · posted 2026-12-01
+- Netflix - Machine Learning Engineer Intern (LA, Los Gatos, CA, NYC) https://explore.jobs.netflix.net/careers/job/790319819644 · posted 2026-12-01
+- Shield AI - Perception Software Engineering Intern - Hardware Test - Software Engineering (Seattle, WA) https://jobs.ashbyhq.com/shield/35c4e10c-ec77-46dd-b587-e847c9618a29/application?embed=true · posted 2026-11-06
+- CAE - Avionics Software Engineer (Arlington, TX) https://cae.wd3.myworkdayjobs.com/career/job/Arlington-TX/Avionics-Software-Engineer_124677 · posted 2026-12-01
+- ASML - Software Design Engineer (Wilton, CT) https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Software-Design-Engineer_J-00357114 · posted 2026-12-01
+- Toyota - Engineer – Software Development Engineering (Plano, TX) https://toyota.wd503.myworkdayjobs.com/tmna/job/Plano-Texas/Engineer---Software-Development-Engineering_10340953 · posted 2026-12-01
+- Relativity - Advanced AI Engineer (Illinois) https://kcura.wd1.myworkdayjobs.com/en-US/External_Career_Site/job/Illinois/Advanced-AI-Engineer_26-0536 · posted 2026-12-01
+- Intuit - Software Engineer 1 Mobile Developer - Native iOS (Toronto, ON, Canada) https://jobs.intuit.com/job/toronto/swe-1-mobile-developer-native-ios/27595/104048618704 · posted 2026-12-01
+- Applied Materials - Optical Test Engineer (Santa Clara, CA) https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Optical-Test-Engineer_R2634579 · posted 2026-12-01
+- Northrop Grumman - Associate Embedded Software Engineer (Beavercreek, OH) https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Ohio-Beavercreek/XMLNAME-2027-Associate-Embedded-Software-Engineer-Beavercreek-Ohio_R10256623 · posted 2026-12-01
+- Resultant - Junior Data Engineer - Databricks (Indianapolis, IN) https://jobs.smartrecruiters.com/Resultant/744000164646320 · posted 2026-12-01
+- Beamery - Data Scientist (London, UK) https://jobs.ashbyhq.com/beamery/5ce07b84-9eff-40a1-98c9-19bec35dd95e/application?embed=true · posted 2026-12-01
+- Intuitive Research and Technology Corporation - Entry Level Software Engineer (Huntsville, AL) https://intuitive.wd1.myworkdayjobs.com/irtc_careers/job/Huntsville-AL/Entry-Level-Software-Engineer_2627-168 · posted 2026-12-01
+- PowerSchool Group - Associate Software Engineer (Plano, TX) https://careers-powerschool.icims.com/jobs/53182/job?mobile=true&needsRedirect=false · posted 2026-12-01
+- Vertiv - Sales Data Science & AI Enablement Analyst (Westerville, OH) https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20284970 · posted 2026-12-01
+- FullStory - Data Engineer (Atlanta, GA) https://jobs.ashbyhq.com/fullstory/90e5e445-c726-4a0a-95eb-6787ca809ce0/application?embed=true · posted 2026-12-01
+- Rolls-Royce - Test and Measurement Software Engineer (Indianapolis, IN) https://rollsroyce.wd3.myworkdayjobs.com/professional/job/Indianapolis/Test-and-Measurement-Software-Engineer_JR6163350 · posted 2026-12-01
+- Verkada - Embedded Software Engineer New Grad (San Mateo, CA) https://job-boards.greenhouse.io/verkada/jobs/5298961007 · posted 2026-12-01
+- Pfizer - Data Science Associate - Global Commercial Analytics (NYC) https://pfizer.wd1.myworkdayjobs.com/internaljobs/job/United-States---New-York---New-York-City/Data-Science-Associate--Global-Commercial-Analytics_4968708 · posted 2026-12-01
+- Scout AI - Software Engineer New Grad - Agent Harnessing (Sunnyvale, CA) https://jobs.ashbyhq.com/scout-ai/1646dcb9-ed6d-468f-a2a6-c088fe92e48e/application?embed=true · posted 2026-12-01
+- Transamerica - Software Engineer - AI Assisted Engineering (Philadelphia, PA, Denver, CO, Cedar Rapids, IA) https://transamerica.wd5.myworkdayjobs.com/US/job/Denver-Colorado/Software-Engineer---AI-Assisted-Engineering_R20063381 · posted 2026-12-01
