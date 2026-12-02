@@ -5880,3 +5880,6 @@
 - Parsons - Software Developer (Fort Meade, MD) https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---MD-Field-Location/Software-Developer_R189210 · posted 2026-12-02
 - HP - AI Transformation & Automation Intern (Sofia, Sofia, Bulgaria) https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sofia-Sofia-Bulgaria/AI-Transformation---Automation-Intern_UNI4363-1 · posted 2026-12-02
 - RTX - Associate Software Engineer I – CDS / Engine System Software - Onsite (US-CT-EAST HARTFORD-ETC ~ 400 Main St ~ BLDG ETC) https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Associate-Software-Engineer-I---CDS---Engine-System-Software---Onsite_01884098 · posted 2026-12-02
+- Lockheed Martin - Systems Engineer Intern (Huntsville, AL) https://lockheedmartin.eightfold.ai/careers/job/996477761097 · posted 2026-12-01
+- Bosch - AI Research Intern (Pittsburgh, PA) https://jobs.smartrecruiters.com/BoschGroup/744000164843655 · posted 2026-12-02
+- Procter & Gamble - IT Commercial Analytics Intern (Semester 2027) - P&G Management Internship Program (SINGAPORE GENERAL OFFICE) https://pg.wd5.myworkdayjobs.com/1000/job/SINGAPORE-GENERAL-OFFICE/IT-Commercial-Analytics-Intern--Semester-2026----P-G-Management-Internship-Program_R000157426 · posted 2026-11-23
