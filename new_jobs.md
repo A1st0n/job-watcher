@@ -6039,3 +6039,6 @@
 - Podium Automation - Software Engineer Intern - Summer 2027 (NYC) https://jobs.ashbyhq.com/podium-automation/6dc6b245-29ff-4ba5-97b9-c7c535426aa8/application?embed=true · posted 2026-12-03
 - PayPal - Machine Learning Engineer (San Jose, CA) https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Machine-Learning-Engineer_R0139483 · posted 2026-12-03
 - Schwab - 2027 Third Party Platform Intern (Graduate Degree Only) () https://career-schwab.icims.com/jobs/130247/2027-third-party-platform-intern-%28graduate-degree-only%29/job
+- Oracle - OCI Intern Conversion - Undergrad Software Engineer Full-Time  - Nashville, TN - Summer 2027 (Nashville, TN, United States) https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352642 · posted 2026-12-03
+- Intel - Software Solutions Eng Intern (Ireland, Leixlip) https://intel.wd1.myworkdayjobs.com/External/job/Ireland-Leixlip/Software-Solutions-Eng-Intern_JR0289528-1 · posted 2026-12-03
+- Accenture - Data & AI Internship Program (She/He/They) () https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/Data---AI-Internship-Program--She-He-They-_R00377934 · posted 2026-12-03
