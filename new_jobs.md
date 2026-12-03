@@ -6038,3 +6038,4 @@
 - Coca-Cola - Data Engineer I (US - GA - Atlanta) https://coke.wd1.myworkdayjobs.com/coca-cola-careers/job/US---GA---Atlanta/Data-Engineer-I_R-149380 · posted 2026-12-03
 - Podium Automation - Software Engineer Intern - Summer 2027 (NYC) https://jobs.ashbyhq.com/podium-automation/6dc6b245-29ff-4ba5-97b9-c7c535426aa8/application?embed=true · posted 2026-12-03
 - PayPal - Machine Learning Engineer (San Jose, CA) https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Machine-Learning-Engineer_R0139483 · posted 2026-12-03
+- Schwab - 2027 Third Party Platform Intern (Graduate Degree Only) () https://career-schwab.icims.com/jobs/130247/2027-third-party-platform-intern-%28graduate-degree-only%29/job
