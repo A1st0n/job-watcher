@@ -5983,3 +5983,5 @@
 - Samsung Research America - AI Wireless Research Intern (Berkeley Heights, NJ) https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8969975002 · posted 2026-12-02
 - Rivian and Volkswagen Group Technologies - Software Engineer Intern - Connected Systems (Palo Alto, CA, Irvine, CA) https://jobs.ashbyhq.com/rivianvw.tech/220a440e-5298-4450-a00d-a4fb6391c1d6/application?embed=true · posted 2026-12-03
 - Microsoft - Software Engineer - Red Team (Redmond, WA) https://apply.careers.microsoft.com/careers/job/1970393557045558 · posted 2026-12-03
+- Lockheed Martin - Systems Engineer Intern (Huntsville, AL) https://lockheedmartin.eightfold.ai/careers/job/996477409440 · posted 2026-12-02
+- Lockheed Martin - Cyber Security Intern - Summer 2027 (Longmont, CO, Boulder, CO) https://lockheedmartin.eightfold.ai/careers/job/996478013947 · posted 2026-12-02
