@@ -6043,3 +6043,4 @@
 - Intel - Software Solutions Eng Intern (Ireland, Leixlip) https://intel.wd1.myworkdayjobs.com/External/job/Ireland-Leixlip/Software-Solutions-Eng-Intern_JR0289528-1 · posted 2026-12-03
 - Accenture - Data & AI Internship Program (She/He/They) () https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/Data---AI-Internship-Program--She-He-They-_R00377934 · posted 2026-12-03
 - Visa - Associate Cybersecurity Engineer, Intern - 2027 Ashburn VA (US - Ashburn, VA) https://visa.wd5.myworkdayjobs.com/Visa/job/US---Ashburn-VA/Associate-Cybersecurity-Engineer--Intern---2027-Ashburn-VA_REF091284W-1 · posted 2026-12-03
+- RTX - Part Time Co-op – Software Engineer  (Remote) (US-TX-RICHARDSON-C17 ~ 1717 Cityline Dr ~ CITYLINE C17) https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-TX-RICHARDSON-C17--1717-Cityline-Dr--CITYLINE-C17/Part-Time-Co-op---Software-Engineer---Remote-_01893003 · posted 2026-12-03
