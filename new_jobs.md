@@ -6012,3 +6012,5 @@
 - Amazon - Data Engineer Intern (Tel Aviv-Yafo, Tel Aviv, ISR) https://www.amazon.jobs/en/jobs/10619929/data-engineer-intern · posted 2026-12-03
 - KLA - Software Application Engineer Intern (Milpitas, CA, Austin, TX) https://kla.wd1.myworkdayjobs.com/Search/job/Austin-TX/Software-Application-Engineer-Intern_2643260-1 · posted 2026-12-03
 - General Dynamics Information Technology - Data Scientist (Hurlburt Field, FL) https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-FL-Hurlburt-Field---229-Cody-Ave-FLC017/Data-Scientist_RQ230485-1 · posted 2026-10-14
+- Lockheed Martin - Software Engineer - Early Career (King of Prussia, PA) https://lockheedmartin.eightfold.ai/careers/job/996478132136 · posted 2026-11-23
+- Thermo Fisher - Intern Software Engineer – AI Escalation Support (Eindhoven, Netherlands) https://thermofisher.wd5.myworkdayjobs.com/ThermofisherCareers/job/Eindhoven-Netherlands/Intern-Software-Engineer---AI-Escalation-Support_R-01374038 · posted 2026-12-03
