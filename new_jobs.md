@@ -6015,3 +6015,4 @@
 - Lockheed Martin - Software Engineer - Early Career (King of Prussia, PA) https://lockheedmartin.eightfold.ai/careers/job/996478132136 · posted 2026-11-23
 - Thermo Fisher - Intern Software Engineer – AI Escalation Support (Eindhoven, Netherlands) https://thermofisher.wd5.myworkdayjobs.com/ThermofisherCareers/job/Eindhoven-Netherlands/Intern-Software-Engineer---AI-Escalation-Support_R-01374038 · posted 2026-12-03
 - RTX - Software Engineering Intern (Summer 2027) (US-TX-RICHARDSON-C17 ~ 1717 Cityline Dr ~ CITYLINE C17) https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-TX-RICHARDSON-C17--1717-Cityline-Dr--CITYLINE-C17/Software-Engineering-Intern--Summer-2027-_01892435-1 · posted 2026-12-03
+- PTC - Associate Software Engineer (Suzhou, China) https://ptc.wd1.myworkdayjobs.com/Ptc/job/Suzhou-China/Associate-Software-Engineer_JR113197 · posted 2026-12-03
