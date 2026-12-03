@@ -5959,3 +5959,15 @@
 - Cencora - AI Engineer 1 - Applied/GenAI (Pennsylvania) https://myhrabc.wd5.myworkdayjobs.com/Global/job/Remote-Pennsylvania/Engineer-I--AI-Engineering--Applied-GenAI-_R2613668 · posted 2026-12-02
 - Axos Bank - AI Automation Developer (San Diego, CA) https://axos.wd5.myworkdayjobs.com/Axos/job/AI-Automation-Developer---JBATA_JR6053 · posted 2026-12-02
 - Leidos - Data Engineer (Remote in USA) https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Data-Engineer_R-00198147-1 · posted 2026-12-02
+- Northrop Grumman - 2027 Associate Software Engineer - San Diego CA (United States-California-San Diego) https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-San-Diego/XMLNAME-2027-Associate-Software-Engineer---San-Diego-CA_R10262862 · posted 2026-12-03
+- Northrop Grumman - 2027 Associate Software Engineer/Software Engineer (United States-Florida-Melbourne) https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Florida-Melbourne/XMLNAME-2027-Associate-Software-Engineer-Software-Engineer_R10245233 · posted 2026-12-03
+- Qualcomm - AI/ML Research Intern - Autonomous Agents (Markham, ON, Canada) https://qualcomm.eightfold.ai/careers/job/446722470696 · posted 2026-12-03
+- KLA - Computer Vision / Algorithm Engineering Intern (Milpitas, CA) https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Computer-Vision---Algorithm-Engineering-Intern_2643019 · posted 2026-12-02
+- T-Mobile - Software Engineer Intern (Overland Park, KS) https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-Software-Engineering-Internship_REQ383981 · posted 2026-12-02
+- PrizePicks - Data Science Intern (Atlanta, GA) https://prizepicks.com/position?gh_jid=8209421003 · posted 2026-12-02
+- T-Mobile - Software Engineering Intern (Atlanta, GA) https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Internship_REQ383974 · posted 2026-12-02
+- Blackberry - Open Source Software Developer Co-op (Ottawa, ON, Canada) https://bb.wd3.myworkdayjobs.com/Student/job/Ottawa-Ontario/Open-Source-Software-Developer-Student_20260369 · posted 2026-12-02
+- Advanced Energy - Firmware Engineer Intern (Eden Prairie, MN) https://jobs.advanced-energy.com/job/Eden-Prairie-Intern-Firmware-Engineer-Spring-2027-MN-55344/1455255600/?ats=successfactors · posted 2026-12-02
+- Podium - Software Engineer Intern (Lehi, UT) https://job-boards.greenhouse.io/podium81/jobs/8396524 · posted 2026-12-02
+- Mayo Clinic - Computational Pathology and AI Intern (Rochester, MN) https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/396828 · posted 2026-12-02
+- SOTI - Software Developer Intern - Full-Stack Development (Mississauga, ON, Canada) https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---Full-Stack-Development--May-2027---12-months-_R10748 · posted 2026-12-02
