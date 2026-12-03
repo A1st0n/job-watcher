@@ -6049,3 +6049,25 @@
 - HP - Product Marketing / Portfolio Strategy Intern : Insight & Strategy (Agentic AI Focus) (Spring, Texas, United States of America) https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Spring-Texas-United-States-of-America/Quality-Engineering-Intern_UNI4756-1 · posted 2026-12-03
 - Motorola Solutions - Data Scientist Intern (Summer 2027 Internship Program) (Schaumburg, IL) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist-Intern--Summer-2027-Internship-Program-_R71024 · posted 2026-12-03
 - Amazon - Robotics - System Admin Engineer Intern 2027 (Austin, Texas, USA) https://www.amazon.jobs/en/jobs/10620592/robotics-system-admin-engineer-intern-2027 · posted 2026-12-03
+- Nvidia - C++ Software Engineer, Chip Design Tools - New College Grad 2027 (US, CA, Santa Clara) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/C---Software-Engineer--Chip-Design-Tools---New-College-Grad-2027_JR2027661 · posted 2026-12-03
+- Nvidia - AI and Quant DevTech Engineer - New College Grad 2027 (3 Locations) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-and-Quant-DevTech-Engineer---New-College-Grad-2027_JR2030894 · posted 2026-12-03
+- Nvidia - Applied AI Engineer, Hardware Infrastructure - New College Grad 2027 (US, CA, Santa Clara) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-AI-Engineer--Hardware-Infrastructure---New-College-Grad-2027_JR2030766 · posted 2026-12-03
+- Northrop Grumman - 2027 Test Engineering Intern - Promontory UT (United States-Utah-Corinne) https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Utah-Corinne/XMLNAME-2027-Test-Engineering-Intern---Promontory-UT_R10263029 · posted 2026-12-03
+- 4AG Robotics - Robotics Software Co-op (Salmon Arm, BC, Canada) https://ats.rippling.com/4ag/jobs/216e770d-264b-49bf-a67f-e87130de2077 · posted 2026-12-03
+- KLA - Machine Learning / AI Intern: Physics-Informed Modeling of Wafer Shape and (Ann Arbor, MI) https://kla.wd1.myworkdayjobs.com/AnnArbor/job/Ann-Arbor-MI/Internship--Machine-Learning---AI-Intern--Physics-Informed-Modeling-of-Wafer-Shape-and-Bonding-Induced-Overlay_2642804-1 · posted 2026-12-03
+- Meta - Research Scientist Intern - Robotics Sim-to-Real Learning (Redmond, WA) https://www.metacareers.com/jobs/2080894872740181 · posted 2026-12-03
+- T-Mobile - Data Science Intern (Frisco, TX, Overland Park, KS) https://tmobile.wd1.myworkdayjobs.com/External/job/Frisco-Texas/Summer-2027-Data-Science-Internship_REQ384028 · posted 2026-12-03
+- Zebra Technologies - Machine Learning Engineer Intern - WLAN Engineer - Mobile Computing (Holtsville, NY) https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----WLAN-Engineer--Mobile-Computing_JR103933 · posted 2026-12-03
+- Reyes Coca-Cola - Data Science Intern (Niles, IL) https://jobportal.reyescocacola.com/jobs/42962?icims=1&lang=en-us · posted 2026-12-03
+- Blackberry - Open Source Software Developer Co-op (Ottawa, ON, Canada) https://bb.wd3.myworkdayjobs.com/Student/job/Ottawa-Ontario/Open-Source-Software-Developer-Student_20260370 · posted 2026-12-03
+- CARIAD - Data Engineer Intern (Mountain View, CA) https://job-boards.greenhouse.io/cariadinc/jobs/5500380008 · posted 2026-12-03
+- CARIAD - Intern Engineer Intern - VLA Triage & Infrastructure Optimization (Mountain View, CA) https://job-boards.greenhouse.io/cariadinc/jobs/5500796008 · posted 2026-12-03
+- Mill - Data Infrastructure Intern - Spring 2027 (San Bruno, CA) https://job-boards.greenhouse.io/mill/jobs/4760480005 · posted 2026-12-03
+- Texas Instruments - Product/Test Engineer Intern - Atd (Dallas, TX) https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016016 · posted 2026-12-03
+- Vertiv - Software Engineering Intern - Summer 2027 (Austin, TX) https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20290087 · posted 2026-12-03
+- Draper - Systems Engineer Intern (Cambridge, MA) https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Systems-Engineering-Intern--Summer-2027-_JR003202-1 · posted 2026-12-03
+- Hyundai Motor Company - ADAS Software Engineer Intern (Superior Township, MI) https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-ADAS-Software-Engineering-Intern-(Internship-Summer-2027)-MI-48198/1455680500/?ats=successfactors · posted 2026-12-03
+- AMD - Software Development Engineer 2 (Cambridge, UK) https://careers.amd.com/jobs/97327?icims=1&lang=en-us · posted 2026-12-03
+- Western Governors University - Associate Software Engineer (Salt Lake City, UT) https://wgu.wd5.myworkdayjobs.com/External/job/Salt-Lake-City-UT/Associate-Software-Engineer_JR-026780 · posted 2026-12-03
+- Keysight Technologies - R&D Software Engineer (Calabasas, CA) https://jobs.keysight.com/jobs/60963?icims=1&lang=en-us · posted 2026-12-03
+- TTM Technologies - Test Engineer 1 (Syracuse, NY) https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Syracuse-NY/Test-Engineer-I_R19470 · posted 2026-12-03
