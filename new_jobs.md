@@ -5993,3 +5993,5 @@
 - SpaceX - AI Tutor – Applied Math (Remote in India, Remote in USA, Remote in UK, Remote in Australia, Remote in Canada) https://job-boards.greenhouse.io/spacexglobal/jobs/8968065002 · posted 2026-12-03
 - Motional - Machine Learning Intern, Perception (End-to-end) (Singapore, Central, Singapore) https://motional.com/open-positions/?gh_jid=8223062003#/8223062003 · posted 2026-12-03
 - Nike - Software Engineer 1 - CP&I (Beaverton, OR) https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-97300 · posted 2026-12-02
+- Lockheed Martin - AI Research Engineer Intern (Virtual Three, MI) https://lockheedmartin.eightfold.ai/careers/job/996477477483 · posted 2026-12-02
+- Bosch - [BSV] Embedded Test Engineer Intern (Matlab/Simulink) (Ho Chi Minh) https://jobs.smartrecruiters.com/BoschGroup/744000164983569 · posted 2026-12-03
