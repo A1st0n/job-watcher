@@ -5971,3 +5971,4 @@
 - Podium - Software Engineer Intern (Lehi, UT) https://job-boards.greenhouse.io/podium81/jobs/8396524 · posted 2026-12-02
 - Mayo Clinic - Computational Pathology and AI Intern (Rochester, MN) https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/396828 · posted 2026-12-02
 - SOTI - Software Developer Intern - Full-Stack Development (Mississauga, ON, Canada) https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---Full-Stack-Development--May-2027---12-months-_R10748 · posted 2026-12-02
+- Northrop Grumman - 2027 Test Engineer Intern - Sykesville MD (United States-Maryland-Sykesville) https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Sykesville/XMLNAME-2027-Test-Engineer-Intern---Sykesville-MD_R10262868 · posted 2026-12-03
