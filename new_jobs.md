@@ -5987,3 +5987,4 @@
 - Lockheed Martin - Cyber Security Intern - Summer 2027 (Longmont, CO, Boulder, CO) https://lockheedmartin.eightfold.ai/careers/job/996478013947 · posted 2026-12-02
 - Nike - Software Engineer I (Beaverton, Oregon) https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-97300 · posted 2026-12-03
 - PayPal - PaaS AI Infrastructure & Agents Intern (Beijing, China) https://paypal.wd1.myworkdayjobs.com/jobs/job/Beijing-China/PaaS-AI-Infrastructure---Agents-Intern_R0138820 · posted 2026-12-03
+- Bosch - [SO] IT Security Governance Intern (Thành phố Hồ Chí Minh, Hồ Chí Minh) https://jobs.smartrecruiters.com/BoschGroup/744000164965819 · posted 2026-12-03
