@@ -6017,3 +6017,9 @@
 - RTX - Software Engineering Intern (Summer 2027) (US-TX-RICHARDSON-C17 ~ 1717 Cityline Dr ~ CITYLINE C17) https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-TX-RICHARDSON-C17--1717-Cityline-Dr--CITYLINE-C17/Software-Engineering-Intern--Summer-2027-_01892435-1 · posted 2026-12-03
 - PTC - Associate Software Engineer (Suzhou, China) https://ptc.wd1.myworkdayjobs.com/Ptc/job/Suzhou-China/Associate-Software-Engineer_JR113197 · posted 2026-12-03
 - KLA - Software Application Engineer Intern (Milpitas, CA, Austin, TX) https://kla.wd1.myworkdayjobs.com/UR/job/Austin-TX/Software-Application-Engineer-Intern_2643260 · posted 2026-12-03
+- Texas Instruments - Product/Test Engineer Intern - ATD (Dallas, TX, United States) https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016016 · posted 2026-12-03
+- Schwab - 2027 Model Risk Software Engineering Intern (Southlake Only) () https://career-schwab.icims.com/jobs/126262/2027-model-risk-software-engineering-intern-%28southlake-only%29/job
+- Hottinger Brüel & Kjaer - Real-Time Software Engineer (Pompano Beach, FL) https://spectris.wd3.myworkdayjobs.com/en-US/HBK_Careers/job/Pompano-Beach/RedHawk-Software-Engineer_19123 · posted 2026-12-03
+- Honeywell Aerospace - Software Engineer 1 (Tewkesbury, UK) https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/130219 · posted 2026-12-03
+- BCBST - Associate Data Engineer 1 (Remote in USA) https://bcbst.wd1.myworkdayjobs.com/External/job/USA-TN-Chattanooga-Remote/Associate-Data-Engineer-I_R-52187 · posted 2026-12-03
+- Parsons - Software Developer (Fort Meade, MD) https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---MD-Field-Location/Software-Developer_R189257 · posted 2026-12-03
