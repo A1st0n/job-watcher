@@ -6005,3 +6005,6 @@
 - Rivian and Volkswagen Group Technologies - Software Engineer Intern - Applications - Infotainment & Mobile (Palo Alto, CA, Irvine, CA) https://jobs.ashbyhq.com/rivianvw.tech/046d2458-3f89-4745-ab71-1f9936788fd4/application?embed=true · posted 2026-12-02
 - Rivian and Volkswagen Group Technologies - Software Engineer Intern - Applications - Infotainment & Mobile (Palo Alto, CA, Irvine, CA) https://jobs.ashbyhq.com/rivianvw.tech/7cc3dd48-631f-45ec-ae95-46c7cf05b160/application?embed=true · posted 2026-10-23
 - Computershare - Software Engineer (Edinburgh, UK) https://fa-evdq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/13619 · posted 2026-12-03
+- RTX - Part time Software Engineer Co-op (Remote) (Closed) (US-TX-RICHARDSON-C17 ~ 1717 Cityline Dr ~ CITYLINE C17) https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-TX-RICHARDSON-C17--1717-Cityline-Dr--CITYLINE-C17/Part-time-Software-Engineer-Co-op--Remote---Closed-_01892812 · posted 2026-12-03
+- Bosch - [BST] Embedded Software Intern (Hanoi) https://jobs.smartrecruiters.com/BoschGroup/744000165018169 · posted 2026-12-03
+- Bosch - Data Engineer Intern (Hanoi) https://jobs.smartrecruiters.com/BoschGroup/744000165018059 · posted 2026-12-03
