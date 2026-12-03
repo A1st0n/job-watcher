@@ -5979,3 +5979,7 @@
 - SpaceX - Software Engineer - Starlink Aviation (Redmond, WA) https://boards.greenhouse.io/spacex/jobs/8968043002 · posted 2026-12-03
 - SpaceX - Software Engineer - Starlink Enterprise Products (Redmond, WA) https://boards.greenhouse.io/spacex/jobs/8968037002 · posted 2026-12-03
 - Monarch Quantum - Robotics Software Engineer (San Diego, CA) https://apply.workable.com/monarch-quantum/j/A4277C493D/apply · posted 2026-12-03
+- L3Harris Technologies - Embedded Software Engineer Intern (Ottawa, ON, Canada) https://jobs.l3harris.com/job/Ottawa-Embedded-Software-Engineering-Intern-ON-K2H-9N6/1394577100/?ats=successfactors · posted 2026-05-28
+- Samsung Research America - AI Wireless Research Intern (Berkeley Heights, NJ) https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8969975002 · posted 2026-12-02
+- Rivian and Volkswagen Group Technologies - Software Engineer Intern - Connected Systems (Palo Alto, CA, Irvine, CA) https://jobs.ashbyhq.com/rivianvw.tech/220a440e-5298-4450-a00d-a4fb6391c1d6/application?embed=true · posted 2026-12-03
+- Microsoft - Software Engineer - Red Team (Redmond, WA) https://apply.careers.microsoft.com/careers/job/1970393557045558 · posted 2026-12-03
