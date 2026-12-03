@@ -6023,3 +6023,14 @@
 - Honeywell Aerospace - Software Engineer 1 (Tewkesbury, UK) https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/130219 · posted 2026-12-03
 - BCBST - Associate Data Engineer 1 (Remote in USA) https://bcbst.wd1.myworkdayjobs.com/External/job/USA-TN-Chattanooga-Remote/Associate-Data-Engineer-I_R-52187 · posted 2026-12-03
 - Parsons - Software Developer (Fort Meade, MD) https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---MD-Field-Location/Software-Developer_R189257 · posted 2026-12-03
+- Pfizer - AI Application Developer Undergraduate (United Kingdom - Walton Oaks) https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/United-Kingdom---Walton-Oaks/AI-Application-Developer-Undergraduate_4968972 · posted 2026-12-03
+- SOCOTEC UK & Ireland - AI Intern (London, UK, Altrincham, UK, Bretby, Burton-on-Trent, UK) https://jobs.smartrecruiters.com/SOCOTECUKIreland/744000165009689 · posted 2026-12-03
+- AJ Bell - Software Development Apprentice (Manchester, UK) https://jobs.smartrecruiters.com/AJBell1/744000165075561 · posted 2026-12-03
+- Pfizer - AI Application Developer Undergraduate Intern (Tadworth, UK) https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-Kingdom---Walton-Oaks/AI-Application-Developer-Undergraduate_4968972 · posted 2026-12-03
+- L3Harris Technologies - Embedded Software Engineering Intern (Ottawa, ON, Canada) https://jobs.l3harris.com/job/Ottawa-Embedded-Software-Engineering-Intern-ON-K2H-9N6/1455570900/?ats=successfactors · posted 2026-12-03
+- General Dynamics Information Technology - Software Development Intern (Falls Church, VA) https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Falls-Church/Summer-2027-Software-Development-Internship--_RQ225215-1 · posted 2026-12-03
+- Huawei - Researcher Intern - Physical AI (Montreal, QC, Canada) https://huaweicanada.recruitee.com/o/intern-researcher-physical-ai-1 · posted 2026-12-03
+- Space Dynamics Laboratory - Applied Scientific AI and Machine Learning Intern (Albuquerque, NM) https://spacedynamicslaboratory.applytojob.com/apply/12Ad71yAJ9/Applied-Scientific-AI-Machine-Learning-Internship · posted 2026-12-03
+- Expedia Group - Data Scientist 1 - Competitive Intelligence (London, UK) https://expedia.wd108.myworkdayjobs.com/search/job/UK---London/Data-Scientist-I--Competitive-Intelligence_R-110175-1 · posted 2026-10-19
+- Anton Paar - Hardware Test Engineer (Ashland, VA) https://jobs.smartrecruiters.com/AntonPaar1/744000165061080 · posted 2026-12-03
+- Zebra Technologies - Software Developer 1 (Montreal, QC, Canada) https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Montreal-Canada/Dveloppeur-de-logiciels--professionnel-I--Software-Engineer--Professional-I_JR104225 · posted 2026-12-03
