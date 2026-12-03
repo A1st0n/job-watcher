@@ -5998,3 +5998,5 @@
 - Bosch - AI Engineer Intern (Ho Chi Minh) https://jobs.smartrecruiters.com/BoschGroup/744000164986785 · posted 2026-12-03
 - Bosch - DevOps Engineer Intern (Ho Chi Minh) https://jobs.smartrecruiters.com/BoschGroup/744000164987409 · posted 2026-12-03
 - Bosch - Embedded Software Engineer Intern (Ho Chi Minh) https://jobs.smartrecruiters.com/BoschGroup/744000164987199 · posted 2026-12-03
+- Rivian and Volkswagen Group Technologies - Software Engineer Intern - Embedded Platforms (Palo Alto, CA, Champaign, IL, Irvine, CA) https://jobs.ashbyhq.com/rivianvw.tech/30c3af69-2dfc-4224-9abc-b2d9c0c41048/application?embed=true · posted 2026-10-23
+- ElevenLabs - Forward Deployed Engineer - Software Engineer (London, UK, Remote in UK) https://jobs.ashbyhq.com/elevenlabs/2d0016e0-3cc2-4ec7-b164-bc2b83990fb6/application?embed=true · posted 2026-10-04
