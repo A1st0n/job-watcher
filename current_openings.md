@@ -1768,3 +1768,7 @@
 # Added 2026-11-05: open roles at newly watched companies
 - [US Military Skillbridge Internship (Software Engineer)_Arlington, VA](https://blackcape.applytojob.com/apply/7o6mmAYryt/US-Military-Skillbridge-Internship-Software-EngineerArlington-VA) — Black Cape, Arlington, VA
 - [Junior Software Developer](https://vivsofttechnologiesfa.applytojob.com/apply/LGybK13SLM/Junior-Software-Developer) — VivSoft, Remote
+
+# Added 2026-12-03: open roles at newly watched companies
+- [Software Engineer (FDE / Platform) - Intern](https://jobs.ashbyhq.com/chartahealth/0c76d54d-0ca8-4ab6-b360-c2dbae7b17cf) — Charta Health, San Francisco · posted 2026-08-27
+- [SkillBridge Intern - Platform Engineer](https://job-boards.greenhouse.io/defenseunicorns/jobs/4661526007) — Defense Unicorns, Remote, United States · posted 2025-02-25
