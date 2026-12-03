@@ -6009,3 +6009,6 @@
 - Bosch - [BST] Embedded Software Intern (Hanoi) https://jobs.smartrecruiters.com/BoschGroup/744000165018169 · posted 2026-12-03
 - Bosch - Data Engineer Intern (Hanoi) https://jobs.smartrecruiters.com/BoschGroup/744000165018059 · posted 2026-12-03
 - Accenture - KMP Developer Internship Program (She/He/They) () https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/KMP-Developer-Internship-Program--She-He-They-_R00377714 · posted 2026-12-03
+- Amazon - Data Engineer Intern (Tel Aviv-Yafo, Tel Aviv, ISR) https://www.amazon.jobs/en/jobs/10619929/data-engineer-intern · posted 2026-12-03
+- KLA - Software Application Engineer Intern (Milpitas, CA, Austin, TX) https://kla.wd1.myworkdayjobs.com/Search/job/Austin-TX/Software-Application-Engineer-Intern_2643260-1 · posted 2026-12-03
+- General Dynamics Information Technology - Data Scientist (Hurlburt Field, FL) https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-FL-Hurlburt-Field---229-Cody-Ave-FLC017/Data-Scientist_RQ230485-1 · posted 2026-10-14
