@@ -6003,3 +6003,4 @@
 - DXC - ServiceNow Developer Intern (SGP - SINGAPORE) https://dxctechnology.wd1.myworkdayjobs.com/dxcjobs/job/SGP---SINGAPORE/ServiceNow-Developer-Intern_51594416 · posted 2026-12-03
 - Rivian and Volkswagen Group Technologies - Software Engineer Intern - Connected Systems (Vancouver, BC, Canada) https://jobs.ashbyhq.com/rivianvw.tech/eebfb0d2-b4d7-407b-941e-51f53f5412ec/application?embed=true · posted 2026-10-23
 - Rivian and Volkswagen Group Technologies - Software Engineer Intern - Applications - Infotainment & Mobile (Palo Alto, CA, Irvine, CA) https://jobs.ashbyhq.com/rivianvw.tech/046d2458-3f89-4745-ab71-1f9936788fd4/application?embed=true · posted 2026-12-02
+- Rivian and Volkswagen Group Technologies - Software Engineer Intern - Applications - Infotainment & Mobile (Palo Alto, CA, Irvine, CA) https://jobs.ashbyhq.com/rivianvw.tech/7cc3dd48-631f-45ec-ae95-46c7cf05b160/application?embed=true · posted 2026-10-23
