@@ -5991,3 +5991,5 @@
 - General Dynamics Mission Systems - Data Engineering and Analytics Intern (Scottsdale, AZ) https://careers-gdms.icims.com/jobs/78113/job?mobile=true&needsRedirect=false · posted 2026-12-03
 - Genentech - Summer Intern - AI for Drug Discovery (NYC) https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/New-York-City/XMLNAME-2027-Summer-Intern---AI-for-Drug-Discovery--AIDD-_202611-130703-1 · posted 2026-12-02
 - SpaceX - AI Tutor – Applied Math (Remote in India, Remote in USA, Remote in UK, Remote in Australia, Remote in Canada) https://job-boards.greenhouse.io/spacexglobal/jobs/8968065002 · posted 2026-12-03
+- Motional - Machine Learning Intern, Perception (End-to-end) (Singapore, Central, Singapore) https://motional.com/open-positions/?gh_jid=8223062003#/8223062003 · posted 2026-12-03
+- Nike - Software Engineer 1 - CP&I (Beaverton, OR) https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-97300 · posted 2026-12-02
