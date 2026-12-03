@@ -6034,3 +6034,7 @@
 - Expedia Group - Data Scientist 1 - Competitive Intelligence (London, UK) https://expedia.wd108.myworkdayjobs.com/search/job/UK---London/Data-Scientist-I--Competitive-Intelligence_R-110175-1 · posted 2026-10-19
 - Anton Paar - Hardware Test Engineer (Ashland, VA) https://jobs.smartrecruiters.com/AntonPaar1/744000165061080 · posted 2026-12-03
 - Zebra Technologies - Software Developer 1 (Montreal, QC, Canada) https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Montreal-Canada/Dveloppeur-de-logiciels--professionnel-I--Software-Engineer--Professional-I_JR104225 · posted 2026-12-03
+- Lockheed Martin - Software Engineer - Early Career (Huntsville, AL) https://lockheedmartin.eightfold.ai/careers/job/996476521448 · posted 2026-12-03
+- Coca-Cola - Data Engineer I (US - GA - Atlanta) https://coke.wd1.myworkdayjobs.com/coca-cola-careers/job/US---GA---Atlanta/Data-Engineer-I_R-149380 · posted 2026-12-03
+- Podium Automation - Software Engineer Intern - Summer 2027 (NYC) https://jobs.ashbyhq.com/podium-automation/6dc6b245-29ff-4ba5-97b9-c7c535426aa8/application?embed=true · posted 2026-12-03
+- PayPal - Machine Learning Engineer (San Jose, CA) https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Machine-Learning-Engineer_R0139483 · posted 2026-12-03
