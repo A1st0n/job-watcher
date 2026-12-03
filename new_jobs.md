@@ -6000,3 +6000,6 @@
 - Bosch - Embedded Software Engineer Intern (Ho Chi Minh) https://jobs.smartrecruiters.com/BoschGroup/744000164987199 · posted 2026-12-03
 - Rivian and Volkswagen Group Technologies - Software Engineer Intern - Embedded Platforms (Palo Alto, CA, Champaign, IL, Irvine, CA) https://jobs.ashbyhq.com/rivianvw.tech/30c3af69-2dfc-4224-9abc-b2d9c0c41048/application?embed=true · posted 2026-10-23
 - ElevenLabs - Forward Deployed Engineer - Software Engineer (London, UK, Remote in UK) https://jobs.ashbyhq.com/elevenlabs/2d0016e0-3cc2-4ec7-b164-bc2b83990fb6/application?embed=true · posted 2026-10-04
+- DXC - ServiceNow Developer Intern (SGP - SINGAPORE) https://dxctechnology.wd1.myworkdayjobs.com/dxcjobs/job/SGP---SINGAPORE/ServiceNow-Developer-Intern_51594416 · posted 2026-12-03
+- Rivian and Volkswagen Group Technologies - Software Engineer Intern - Connected Systems (Vancouver, BC, Canada) https://jobs.ashbyhq.com/rivianvw.tech/eebfb0d2-b4d7-407b-941e-51f53f5412ec/application?embed=true · posted 2026-10-23
+- Rivian and Volkswagen Group Technologies - Software Engineer Intern - Applications - Infotainment & Mobile (Palo Alto, CA, Irvine, CA) https://jobs.ashbyhq.com/rivianvw.tech/046d2458-3f89-4745-ab71-1f9936788fd4/application?embed=true · posted 2026-12-02
