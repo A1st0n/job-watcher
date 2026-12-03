@@ -5973,3 +5973,9 @@
 - SOTI - Software Developer Intern - Full-Stack Development (Mississauga, ON, Canada) https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---Full-Stack-Development--May-2027---12-months-_R10748 · posted 2026-12-02
 - Northrop Grumman - 2027 Test Engineer Intern - Sykesville MD (United States-Maryland-Sykesville) https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Sykesville/XMLNAME-2027-Test-Engineer-Intern---Sykesville-MD_R10262868 · posted 2026-12-03
 - Bosch - [EBS] Embedded Engineer Intern (Matlab/Simulink) (Ho Chi Minh) https://jobs.smartrecruiters.com/BoschGroup/744000164942159 · posted 2026-12-03
+- Keysight Technologies - R&D Software Engineer Intern (Santa Clara, CA, Calabasas, CA) https://jobs.keysight.com/jobs/53652?icims=1&lang=en-us · posted 2026-07-27
+- Analysis Group - Data Science Intern (Boston, MA) https://datasciencecareers-analysisgroup.icims.com/jobs/3287/job?mobile=true&needsRedirect=false · posted 2026-12-03
+- GoFundMe - Software Engineer Intern (SF) https://job-boards.greenhouse.io/gofundme/jobs/8380406 · posted 2026-12-03
+- SpaceX - Software Engineer - Starlink Aviation (Redmond, WA) https://boards.greenhouse.io/spacex/jobs/8968043002 · posted 2026-12-03
+- SpaceX - Software Engineer - Starlink Enterprise Products (Redmond, WA) https://boards.greenhouse.io/spacex/jobs/8968037002 · posted 2026-12-03
+- Monarch Quantum - Robotics Software Engineer (San Diego, CA) https://apply.workable.com/monarch-quantum/j/A4277C493D/apply · posted 2026-12-03
