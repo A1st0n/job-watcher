@@ -5995,3 +5995,6 @@
 - Nike - Software Engineer 1 - CP&I (Beaverton, OR) https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-97300 · posted 2026-12-02
 - Lockheed Martin - AI Research Engineer Intern (Virtual Three, MI) https://lockheedmartin.eightfold.ai/careers/job/996477477483 · posted 2026-12-02
 - Bosch - [BSV] Embedded Test Engineer Intern (Matlab/Simulink) (Ho Chi Minh) https://jobs.smartrecruiters.com/BoschGroup/744000164983569 · posted 2026-12-03
+- Bosch - AI Engineer Intern (Ho Chi Minh) https://jobs.smartrecruiters.com/BoschGroup/744000164986785 · posted 2026-12-03
+- Bosch - DevOps Engineer Intern (Ho Chi Minh) https://jobs.smartrecruiters.com/BoschGroup/744000164987409 · posted 2026-12-03
+- Bosch - Embedded Software Engineer Intern (Ho Chi Minh) https://jobs.smartrecruiters.com/BoschGroup/744000164987199 · posted 2026-12-03
