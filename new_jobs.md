@@ -6173,3 +6173,20 @@
 - CACI - Early Career NASA Spacecraft Flight Software Development Engineer (Houston, TX, US) https://caci.wd1.myworkdayjobs.com/External/job/Houston-TX-US/Early-Career-NASA-Spacecraft-Flight-Software-Development-Engineer_335800 · posted 2026-12-04
 - Texas Instruments - Magnetics Systems Engineering Intern (Santa Clara, CA, United States) https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016327 · posted 2026-12-04
 - Parsons - Data Science Intern (Summer 2027) () https://parsons.wd5.myworkdayjobs.com/Search/job/US---AL-Huntsville/Data-Science-Intern--Summer-2027-_R189304
+- DLH - AI & Technology Support Intern (Remote in USA) https://job-boards.greenhouse.io/dlhcorporation/jobs/5316431007 · posted 2026-12-04
+- McKinstry - AI Software Development Intern (Seattle, WA) https://jobs.jobvite.com/mckinstry/job/oVobBfwP?nl=1&nl=1&fr=false · posted 2026-12-04
+- McKinstry - AI Intern (Seattle, WA) https://jobs.jobvite.com/mckinstry/job/olobBfwf?nl=1&nl=1&fr=false · posted 2026-12-04
+- Integration Innovation (i3) - Software Engineering Intern (Huntsville, AL) https://i3-corps.jibeapply.com/jobs/5819?icims=1&lang=en-us · posted 2026-12-04
+- Microsoft - Research Intern - AI System Architecture Modeling and Performance (Redmond, WA, Hillsboro, OR) https://apply.careers.microsoft.com/careers/job/1970393557115280 · posted 2026-12-04
+- US Foods - Application Developer Intern (Rosemont, IL) https://usfoods.wd1.myworkdayjobs.com/usfoodscareersExternal/job/Rosemont-IL/Intern---Application-Developer--Hybrid--Onsite---Remote-_R284447 · posted 2026-12-04
+- Amazon - Software Engineer Intern (SF) https://amazon.jobs/en/jobs/10621263/software-engineering-intern · posted 2026-12-04
+- KLA - Systems Engineering Intern (Milpitas, CA) https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Systems-Engineering-Intern_2643782-2 · posted 2026-12-04
+- Global Lending Services - Data Developer (Greenville, SC) https://jobs.lever.co/glsllc/29f103bb-e60d-44dc-905d-d08b64b931a0/apply · posted 2026-12-04
+- Microsoft - Software Engineer (Annapolis Junction, MD) https://apply.careers.microsoft.com/careers/job/1970393557113844 · posted 2026-12-04
+- Cybernetic Labs - Software Engineer (SF, NYC) https://jobs.ashbyhq.com/netic/4d3b7dba-bfca-45f1-867b-0b1a14e805a9/application?embed=true · posted 2026-12-04
+- Booz Allen - Software Developer (Arlington County, Arlington, VA) https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Arlington-VA/Software-Developer_R0254804 · posted 2026-12-04
+- H-E-B - Software Engineer 1 (Austin, TX, San Antonio, TX) https://recruiting-gateway-heb.icims.com/jobs/238089/job?mobile=true&needsRedirect=false · posted 2026-12-04
+- CACI - Early Career NASA Spacecraft Flight Software Development Engineer (Houston, TX) https://caci.wd1.myworkdayjobs.com/external/job/Houston-TX-US/Early-Career-NASA-Spacecraft-Flight-Software-Development-Engineer_335800 · posted 2026-12-04
+- CACI - Systems/Software Engineer - Interface Development (Remote in USA) https://caci.wd1.myworkdayjobs.com/external/job/Remote-Any-State/Systems-Software-Engineer---Interface-Development_335775 · posted 2026-12-04
+- Amazon - Software Development Engineer - AWS Neuron Graph Compiler (Cupertino, CA) https://amazon.jobs/en/jobs/10621439/software-development-engineer-aws-neuron-graph-compiler · posted 2026-12-04
+- Johns Hopkins Applied Physics Laboratory - AI Engineer (Laurel, MD) https://careers.jhuapl.edu/jobs/61276?icims=1&lang=en-us · posted 2026-12-04
