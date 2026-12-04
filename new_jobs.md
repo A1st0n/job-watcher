@@ -6172,3 +6172,4 @@
 - Leidos - Missile Systems Engineer Intern (Huntsville, AL) https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Missile-Systems-Engineer-Intern_R-00198482 · posted 2026-12-04
 - CACI - Early Career NASA Spacecraft Flight Software Development Engineer (Houston, TX, US) https://caci.wd1.myworkdayjobs.com/External/job/Houston-TX-US/Early-Career-NASA-Spacecraft-Flight-Software-Development-Engineer_335800 · posted 2026-12-04
 - Texas Instruments - Magnetics Systems Engineering Intern (Santa Clara, CA, United States) https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016327 · posted 2026-12-04
+- Parsons - Data Science Intern (Summer 2027) () https://parsons.wd5.myworkdayjobs.com/Search/job/US---AL-Huntsville/Data-Science-Intern--Summer-2027-_R189304
