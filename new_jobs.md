@@ -6148,3 +6148,6 @@
 - CoStar Group - Data Science Intern (Richmond, VA) https://costar.wd1.myworkdayjobs.com/confidential/job/US-VA-Richmond/Data-Science-Intern---Richmond--VA--Summer-2027-_R40140-1 · posted 2026-12-04
 - University of Chicago - Data Science Associate (Chicago, IL) https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Data-Science-Associate--Climate-Institute_JR35901 · posted 2026-12-04
 - SimVentions - Software Developer 1 (Dahlgren, VA) https://simventions.jibeapply.com/jobs/1769?icims=1&lang=en-us · posted 2026-12-04
+- Texas Instruments - Software Engineering Intern (Ra'anana, Israel) https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25014494 · posted 2026-12-04
+- Thermo Fisher - AI intern autonomous diagnostics (Eindhoven, Netherlands) https://thermofisher.wd5.myworkdayjobs.com/ThermofisherCareers/job/Eindhoven-Netherlands/AI-intern-autonomous-diagnostics_R-01374111 · posted 2026-12-04
+- WPP Media - Data Engineer - Global Client Solutions (London, UK) https://job-boards.greenhouse.io/wppmedia/jobs/5498864008 · posted 2026-12-04
