@@ -6103,3 +6103,5 @@
 - NVIDIA - Applied AI Engineer New Grad - Hardware Infrastructure (United States) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-AI-Engineer--Hardware-Infrastructure---New-College-Grad-2027_JR2030766 · posted 2026-12-03
 - NVIDIA - C++ Software Engineer New Grad - Chip Design Tools (United States) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/C---Software-Engineer--Chip-Design-Tools---New-College-Grad-2027_JR2027661 · posted 2026-12-03
 - NVIDIA - AI and Quant Devtech Engineer New Grad (California, NYC) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-and-Quant-DevTech-Engineer---New-College-Grad-2027_JR2030894 · posted 2026-12-03
+- The Andersons - AI Development Intern - Information Services (Maumee, OH) https://andersonsinc.wd1.myworkdayjobs.com/TheAndersonsCareers/job/Maumee-OH/AI-Development-Intern---Information-Services--Summer-2027-_R12472 · posted 2026-12-03
+- Dexcom - Software Development Engineer 1 (Oregon) https://dexcom.wd1.myworkdayjobs.com/Dexcom/job/Remote-Oregon/SW-Development-Engineer-1_JR121399 · posted 2026-10-16
