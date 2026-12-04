@@ -6129,3 +6129,4 @@
 - Microsoft - Research Intern - AI for Digital Fabrication: Models, Materials and Machines (United States, Washington, Redmond) https://apply.careers.microsoft.com/careers/job/1970393557114605 · posted 2026-12-03
 - Amazon - Software Engineer Intern (SF) https://amazon.jobs/en/jobs/10619681/software-engineering-intern · posted 2026-12-04
 - Weekday AI - Chip Design Engineer - AI Expert (Remote in USA) https://apply.workable.com/weekday-1/j/F55868EBDA/apply · posted 2026-12-04
+- Danaher - Intern PLC developer thesis worker (Uppsala, Sweden) https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Uppsala-Sweden/Intern-PLC-developer-thesis-worker_R1321568 · posted 2026-12-04
