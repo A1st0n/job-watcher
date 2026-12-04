@@ -6071,3 +6071,35 @@
 - Western Governors University - Associate Software Engineer (Salt Lake City, UT) https://wgu.wd5.myworkdayjobs.com/External/job/Salt-Lake-City-UT/Associate-Software-Engineer_JR-026780 · posted 2026-12-03
 - Keysight Technologies - R&D Software Engineer (Calabasas, CA) https://jobs.keysight.com/jobs/60963?icims=1&lang=en-us · posted 2026-12-03
 - TTM Technologies - Test Engineer 1 (Syracuse, NY) https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Syracuse-NY/Test-Engineer-I_R19470 · posted 2026-12-03
+- Lazard - AI Engineer Intern (NYC) https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6606 · posted 2026-09-21
+- Fidelity Investments - Quantitative Development & Data Science Intern (Boston, MA, Jersey City, NJ, Merrimack, NH) https://fmr.wd1.myworkdayjobs.com/targeted/job/200-Seaport-Blvd-Boston-MA/Quantitative-Development---Data-Science-Internship_2134404 · posted 2026-09-21
+- General Dynamics Information Technology - AI and Estimation Intern (Falls Church, VA) https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Falls-Church/Technical-Intern---AI-and-Estimation_RQ230646 · posted 2026-10-21
+- Life Time - Machine Learning Intern (United States) https://lifetime.wd1.myworkdayjobs.com/lifetime/job/Corporate-Office/AI-Software-Engineer---Internship_R-178181 · posted 2026-12-03
+- Waters - IT Intern - AI Center of Excellence (Milford, MA) https://uscareers-waters.icims.com/jobs/30398/job?mobile=true&needsRedirect=false · posted 2026-12-03
+- Microsoft - Research Intern - AI for Digital Fabrication: Models, Materials and Machines (Redmond, WA) https://apply.careers.microsoft.com/careers/job/1970393557114605 · posted 2026-12-03
+- Jabil - Software Engineer Intern - Power Electronics (St. Petersburg, FL) https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/St-PetersburgTampa-FL/Software-Engineer-Intern--Power-Electronics-_J2470637 · posted 2026-12-03
+- RTX - Software Engineer Co-op (Remote in USA) https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-TX-RICHARDSON-C17--1717-Cityline-Dr--CITYLINE-C17/Part-Time-Co-op---Software-Engineer---Remote-_01893003 · posted 2026-12-03
+- Toyota Research Institute - Postdoctoral Researcher Intern - Trustworthy Learning under Uncertainty - Robotics (Los Altos, CA) https://jobs.lever.co/tri/9bab5af0-4687-44ec-892f-ccfe3a7e68e4/apply · posted 2026-12-03
+- Toyota Research Institute - Robotics Intern - Tactile Sensing (Cambridge, MA) https://jobs.lever.co/tri/11f5b186-4016-43b8-b180-12ec70f95149/apply · posted 2026-12-03
+- Starkey - Systems Engineering Intern – Data Analytics (Eden Prairie, MN) https://recruiting2.ultipro.com/sta1003stark/JobBoard/aa9d7813-93e5-4731-9f45-8ccb56bea5fd/OpportunityDetail?opportunityId=00064537-7097-40b8-99bd-7e2aac58b816 · posted 2026-12-03
+- WSP - Web Developer Intern (Vancouver, BC, Canada) https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100625 · posted 2026-12-03
+- Arkansas Blue Cross - Data Engineer Intern (Little Rock, AR) https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Little-Rock-AR/Data-Engineer-Intern_R0013896 · posted 2026-12-03
+- Intact Insurance Specialty Solutions - Software Developer Intern (Quincy, MA) https://recruiting.ultipro.com/ONE1004ONEB/JobBoard/72fdae0d-0544-4d81-ae26-562ccfcb8266/OpportunityDetail?opportunityId=bc026cd3-5093-4037-b912-3e21fda2728a · posted 2026-12-03
+- Cambridge Associates - Data Science & AI Engineer Intern (Boston, MA) https://cambridgeassociates.wd5.myworkdayjobs.com/Handshake/job/Boston/Data-Science---AI-Engineer-Internship-Program_JR0000493 · posted 2026-12-03
+- GE Appliances - AI Lab Co-op: Synthetic Crowds & AI for Insights (Louisville, KY) https://haier.wd3.myworkdayjobs.com/ge_appliances/job/USA-Louisville-KY/AI-Lab-Co-op-Synthetic-Crowds---AI-for-Insights_REQ-27474 · posted 2026-12-03
+- KLA - Machine Learning / AI Intern: Physics-Informed Modeling of Wafer Shape and (Ann Arbor, MI) https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Internship--Machine-Learning---AI-Intern--Physics-Informed-Modeling-of-Wafer-Shape-and-Bonding-Induced-Overlay_2642804 · posted 2026-12-03
+- Pacific Defense - Software Engineer Intern (Mukilteo, WA) https://apply.workable.com/pacific-defense/j/C5EDC22A89/apply · posted 2026-12-03
+- Solidigm - AI Software Engineer Intern (Longmont, CO) https://jobs.smartrecruiters.com/Solidigm/744000165085689 · posted 2026-12-03
+- Sonatype - Software Engineer Intern (Atlanta, GA) https://jobs.lever.co/sonatype/304ed253-5aa5-446d-b644-491cf80d28eb/apply · posted 2026-12-03
+- Motorola Solutions - Data Scientist Intern (Schaumburg, IL) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist-Intern--Summer-2027-Internship-Program-_R71024 · posted 2026-12-03
+- Relativity Space - Software Engineer 1 (Long Beach, CA) https://boards.greenhouse.io/relativity/jobs/8969954002 · posted 2026-12-03
+- Oshkosh - Engineer Data Science (Hagerstown, MD) https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/US-MD-Hagerstown-Fountainhead/Engineer---Data-Science_R50362 · posted 2026-12-03
+- Aurora Innovation - Software Engineer - Customer Experience (Dallas, TX) https://jobs.ashbyhq.com/aurora-operations-inc/dff3de6a-d620-46ce-88b6-347f433f370e/application?embed=true · posted 2026-12-03
+- FedEx Freight - Full Stack Developer 1 (Remote in USA) https://freight.wd108.myworkdayjobs.com/FXF_External_Career_Site/job/FXF-USUSAFXFGOCorporate-Headquarters/Full-Stack-Developer-I_RC6650 · posted 2026-12-03
+- Visionist - Applied AI Engineer (Columbia, MD) https://jobs.jobvite.com/visionist/job/ozWbBfw1?nl=1&nl=1&fr=false · posted 2026-12-03
+- Loblaw Companies - Data Engineer 1 (Brampton, ON, Canada) https://myview.wd3.myworkdayjobs.com/paradox_careers/job/1-Presidents-Choice-Circle-Brampton-ON/Data-Engineer-I_R2000738179 · posted 2026-12-03
+- PayPal - Machine Learning Engineer - Machine Learning Engineering (San Jose, CA) https://paypal.eightfold.ai/careers/job/274923791064 · posted 2026-12-03
+- Oracle - Software Engineer New Grad Intern - Undergrad - Full-Time (Nashville, TN) https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352642 · posted 2026-12-03
+- NVIDIA - Applied AI Engineer New Grad - Hardware Infrastructure (United States) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-AI-Engineer--Hardware-Infrastructure---New-College-Grad-2027_JR2030766 · posted 2026-12-03
+- NVIDIA - C++ Software Engineer New Grad - Chip Design Tools (United States) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/C---Software-Engineer--Chip-Design-Tools---New-College-Grad-2027_JR2027661 · posted 2026-12-03
+- NVIDIA - AI and Quant Devtech Engineer New Grad (California, NYC) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-and-Quant-DevTech-Engineer---New-College-Grad-2027_JR2030894 · posted 2026-12-03
