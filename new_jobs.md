@@ -6128,3 +6128,4 @@
 - AbbVie - Associate Data Engineer 1 (Mettawa, IL) https://jobs.smartrecruiters.com/AbbVie/3743990017239256 · posted 2026-12-04
 - Microsoft - Research Intern - AI for Digital Fabrication: Models, Materials and Machines (United States, Washington, Redmond) https://apply.careers.microsoft.com/careers/job/1970393557114605 · posted 2026-12-03
 - Amazon - Software Engineer Intern (SF) https://amazon.jobs/en/jobs/10619681/software-engineering-intern · posted 2026-12-04
+- Weekday AI - Chip Design Engineer - AI Expert (Remote in USA) https://apply.workable.com/weekday-1/j/F55868EBDA/apply · posted 2026-12-04
