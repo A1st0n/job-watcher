@@ -6130,3 +6130,5 @@
 - Amazon - Software Engineer Intern (SF) https://amazon.jobs/en/jobs/10619681/software-engineering-intern · posted 2026-12-04
 - Weekday AI - Chip Design Engineer - AI Expert (Remote in USA) https://apply.workable.com/weekday-1/j/F55868EBDA/apply · posted 2026-12-04
 - Danaher - Intern PLC developer thesis worker (Uppsala, Sweden) https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Uppsala-Sweden/Intern-PLC-developer-thesis-worker_R1321568 · posted 2026-12-04
+- Emerson - Internship: AI-based Test & Measurement Workflows (DRESDEN, SACHSEN, Germany) https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015036 · posted 2026-12-04
+- Johnson & Johnson - Summer Intern - AI/ML (Tempo Maidenhead, Berkshire, United Kingdom) https://jj.wd5.myworkdayjobs.com/Jj/job/Tempo-Maidenhead-Berkshire-United-Kingdom/Summer-Intern---AI-ML_R-113002 · posted 2026-12-04
