@@ -6162,3 +6162,6 @@
 - GM - 2027 Summer Intern - AI Acceleration Engineering (Warren, Michigan, United States of America) https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-Acceleration-Engineering_JR-202625048 · posted 2026-12-04
 - Twitch - Software Engineer I, Ads (San Francisco, CA) https://job-boards.greenhouse.io/twitch/jobs/8971865002 · posted 2026-12-04
 - Affirm - Software Engineer I, Backend (Remote US) https://job-boards.greenhouse.io/affirm/jobs/8222697003 · posted 2026-12-04
+- Nike - Software Engineer I (Beaverton, Oregon) https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-98392 · posted 2026-12-04
+- Cadence - Physical Security Engineer - internship (CESSON SEVIGNE 01) https://cadence.wd1.myworkdayjobs.com/External_Careers/job/CESSON-SEVIGNE-01/Physical-Security-Engineer---internship_R57298 · posted 2026-12-04
+- Stryker - Software Test Engineer, Co-op (Burnaby, Canada) https://stryker.wd1.myworkdayjobs.com/strykercareers/job/Burnaby-Canada/Software-Test-Engineer--Co-op_R576931 · posted 2026-12-04
