@@ -6134,3 +6134,4 @@
 - Johnson & Johnson - Summer Intern - AI/ML (Tempo Maidenhead, Berkshire, United Kingdom) https://jj.wd5.myworkdayjobs.com/Jj/job/Tempo-Maidenhead-Berkshire-United-Kingdom/Summer-Intern---AI-ML_R-113002 · posted 2026-12-04
 - General Dynamics Mission Systems - Entry-Level Electrical Hardware Engineer - FPGA - Networking & Cybersecurity (Pittsfield, MA) https://careers-gdms.icims.com/jobs/74925/job?mobile=true&needsRedirect=false · posted 2026-11-05
 - Boeing - Simulation Software Engineer (Entry level) (GBR - Crawley, UK) https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/GBR---Crawley-UK/Simulation-Software-Engineer--Entry-level-_JR2026531140-3 · posted 2026-12-04
+- Motorola Solutions - Software Engineer Intern (Brazil Remote Work) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Brazil-Remote-Work/Software-Engineer-Intern_R68483 · posted 2026-12-04
