@@ -6141,3 +6141,4 @@
 - Nvidia - AI Computing Development Intern, TensorRT-LLM - 2027 (China, Shanghai) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/AI-Computing-Development-Intern--TensorRT-LLM---2027_JR2026160 · posted 30+ days ago
 - Johnson & Johnson - AI/ML Intern (Maidenhead, UK) https://jj.wd5.myworkdayjobs.com/JJ/job/Tempo-Maidenhead-Berkshire-United-Kingdom/Summer-Intern---AI-ML_R-113002 · posted 2026-12-04
 - Boeing - Simulation Software Engineer (Crawley, UK) https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/GBR---Crawley-UK/Simulation-Software-Engineer--Entry-level-_JR2026531140-2 · posted 2026-12-04
+- Lockheed Martin - Systems Engineer Intern (Huntsville, AL) https://lockheedmartin.eightfold.ai/careers/job/996477477677 · posted 2026-12-03
