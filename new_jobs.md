@@ -6158,3 +6158,6 @@
 - Oracle - Intern Software Engineer (ZAPOPAN, JALISCO, Mexico) https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352861 · posted 2026-12-04
 - T-Mobile - Summer 2027 Software Engineering Intern (Atlanta, Georgia) https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Intern_REQ384169 · posted 2026-12-04
 - T-Mobile - Summer 2027 Software Engineering, AI & Data Intelligence Internship (Bellevue, Washington) https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineering--AI---Data-Intelligence-Internship_REQ384364 · posted 2026-12-04
+- Amazon - Software Engineering Intern (San Francisco, California, USA) https://www.amazon.jobs/en/jobs/10621267/software-engineering-intern · posted 2026-12-04
+- GM - 2027 Summer Intern - AI Acceleration Engineering (Warren, Michigan, United States of America) https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-Acceleration-Engineering_JR-202625048 · posted 2026-12-04
+- Twitch - Software Engineer I, Ads (San Francisco, CA) https://job-boards.greenhouse.io/twitch/jobs/8971865002 · posted 2026-12-04
