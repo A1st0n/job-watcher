@@ -6108,3 +6108,8 @@
 - RTX - Vision Systems - Test Engineer I (US-CA-GOLETA-B01 ~ 6825 Cortona Dr ~ BLDG B01) https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-CA-GOLETA-B01--6825-Cortona-Dr--BLDG-B01/Vision-Systems---Test-Engineer-I_01877795 · posted 2026-12-04
 - Lockheed Martin - Systems Engineering Intern (Sunnyvale, CA) https://lockheedmartin.eightfold.ai/careers/job/996478306288 · posted 2026-12-03
 - Lockheed Martin - Systems Engineer Intern (Huntsville, AL) https://lockheedmartin.eightfold.ai/careers/job/996477477979 · posted 2026-12-03
+- Leidos - SharePoint & Systems Engineering Intern (6314 Remote/Teleworker US) https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/SharePoint---Systems-Engineering-Intern_R-00198201 · posted 2026-12-04
+- Tesla - Software Engineer Intern - Robotaxi (Austin, TX) https://www.tesla.com/careers/search/job/291830 · posted 2026-12-04
+- CHIRP Robotics - Hardware Intern - Electrical - Embedded Systems (Torrance, CA) https://jobs.lever.co/chirprobotics/28bb278a-a1f9-4a90-899c-d46c13feff09/apply · posted 2026-12-04
+- Keysight Technologies - Machine Learning Engineer Intern (Santa Rosa, CA) https://jobs.keysight.com/jobs/60404?icims=1&lang=en-us · posted 2026-12-04
+- Sunday Robotics - Robotics Systems Engineer Intern (Redwood City, CA) https://jobs.ashbyhq.com/sunday/438e399c-2976-4897-b796-1f1daba2be50/application?embed=true · posted 2026-12-04
