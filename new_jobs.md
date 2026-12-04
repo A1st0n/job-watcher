@@ -6169,3 +6169,4 @@
 - Northrop Grumman - 2027 Test Engineer Intern - Rolling Meadows IL (United States-Illinois-Rolling Meadows) https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Illinois-Rolling-Meadows/XMLNAME-2027-Test-Engineer-Intern---Rolling-Meadows-IL_R10262872 · posted 2026-12-04
 - KLA - Systems Engineering Intern (Milpitas, CA) https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Systems-Engineering-Intern_2643782-2 · posted 2026-12-04
 - GM - Software Engineer AV HIL Platform and Services (Early Career) (Sunnyvale, California, United States of America) https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/Software-Engineer-AV-HIL-Platform-and-Services--Early-Career-_JR-202625139 · posted 2026-12-04
+- Leidos - Missile Systems Engineer Intern (Huntsville, AL) https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Missile-Systems-Engineer-Intern_R-00198482 · posted 2026-12-04
