@@ -6170,3 +6170,4 @@
 - KLA - Systems Engineering Intern (Milpitas, CA) https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Systems-Engineering-Intern_2643782-2 · posted 2026-12-04
 - GM - Software Engineer AV HIL Platform and Services (Early Career) (Sunnyvale, California, United States of America) https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/Software-Engineer-AV-HIL-Platform-and-Services--Early-Career-_JR-202625139 · posted 2026-12-04
 - Leidos - Missile Systems Engineer Intern (Huntsville, AL) https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Missile-Systems-Engineer-Intern_R-00198482 · posted 2026-12-04
+- CACI - Early Career NASA Spacecraft Flight Software Development Engineer (Houston, TX, US) https://caci.wd1.myworkdayjobs.com/External/job/Houston-TX-US/Early-Career-NASA-Spacecraft-Flight-Software-Development-Engineer_335800 · posted 2026-12-04
