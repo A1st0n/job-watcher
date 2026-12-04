@@ -6138,3 +6138,6 @@
 - Lockheed Martin - Systems Engineer Intern (Huntsville, AL) https://lockheedmartin.eightfold.ai/careers/job/996477477862 · posted 2026-12-02
 - Johnson & Johnson - Summer Intern - AI/ML (Leiden, South Holland, Netherlands) https://jj.wd5.myworkdayjobs.com/Jj/job/Leiden-South-Holland-Netherlands/Summer-Intern---AI-ML_R-114731 · posted 2026-12-04
 - Boeing - Simulation Software Engineer (Crawley, UK) https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/GBR---Crawley-UK/Simulation-Software-Engineer--Entry-level-_JR2026531140-3 · posted 2026-12-04
+- Nvidia - AI Computing Development Intern, TensorRT-LLM - 2027 (China, Shanghai) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/AI-Computing-Development-Intern--TensorRT-LLM---2027_JR2026160 · posted 30+ days ago
+- Johnson & Johnson - AI/ML Intern (Maidenhead, UK) https://jj.wd5.myworkdayjobs.com/JJ/job/Tempo-Maidenhead-Berkshire-United-Kingdom/Summer-Intern---AI-ML_R-113002 · posted 2026-12-04
+- Boeing - Simulation Software Engineer (Crawley, UK) https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/GBR---Crawley-UK/Simulation-Software-Engineer--Entry-level-_JR2026531140-2 · posted 2026-12-04
