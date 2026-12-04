@@ -6151,3 +6151,6 @@
 - Texas Instruments - Software Engineering Intern (Ra'anana, Israel) https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25014494 · posted 2026-12-04
 - Thermo Fisher - AI intern autonomous diagnostics (Eindhoven, Netherlands) https://thermofisher.wd5.myworkdayjobs.com/ThermofisherCareers/job/Eindhoven-Netherlands/AI-intern-autonomous-diagnostics_R-01374111 · posted 2026-12-04
 - WPP Media - Data Engineer - Global Client Solutions (London, UK) https://job-boards.greenhouse.io/wppmedia/jobs/5498864008 · posted 2026-12-04
+- Boeing - Associate Software Engineer–Embedded (USA - Kent, WA) https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Kent-WA/Associate-Software-Engineer-Embedded_JR2026531176-1 · posted 2026-12-04
+- Ralliant - Software Engineer Intern (Beaverton, OR) https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11383 · posted 2026-12-04
+- Advanced Energy - Firmware Engineer Intern (Fort Collins, CO) https://jobs.advanced-energy.com/job/Fort-Collins-Intern-Firmware-Engineer-Spring-2027-CO-80525/1455962400/?ats=successfactors · posted 2026-12-04
