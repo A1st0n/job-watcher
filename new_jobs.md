@@ -6114,3 +6114,5 @@
 - Keysight Technologies - Machine Learning Engineer Intern (Santa Rosa, CA) https://jobs.keysight.com/jobs/60404?icims=1&lang=en-us · posted 2026-12-04
 - Sunday Robotics - Robotics Systems Engineer Intern (Redwood City, CA) https://jobs.ashbyhq.com/sunday/438e399c-2976-4897-b796-1f1daba2be50/application?embed=true · posted 2026-12-04
 - KLA - Machine Learning / AI Intern: Physics-Informed Modeling of Wafer Shape and (Ann Arbor, MI) https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Internship--Machine-Learning---AI-Intern--Physics-Informed-Modeling-of-Wafer-Shape-and-Bonding-Induced-Overlay_2642804-2 · posted 2026-12-03
+- Toyota Research Institute - Robotics Intern - Research Transfer and Operations (Los Altos, CA) https://jobs.lever.co/tri/16ca9377-715c-44e2-a0de-494e3d2bb5a3/apply · posted 2026-12-04
+- Visa - Software Engineer - Oracle ERP - Junior level (Austin, TX) https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/SW-Engineer--Oracle-ERP_REF089448W · posted 2026-12-04
