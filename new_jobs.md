@@ -6113,3 +6113,4 @@
 - CHIRP Robotics - Hardware Intern - Electrical - Embedded Systems (Torrance, CA) https://jobs.lever.co/chirprobotics/28bb278a-a1f9-4a90-899c-d46c13feff09/apply · posted 2026-12-04
 - Keysight Technologies - Machine Learning Engineer Intern (Santa Rosa, CA) https://jobs.keysight.com/jobs/60404?icims=1&lang=en-us · posted 2026-12-04
 - Sunday Robotics - Robotics Systems Engineer Intern (Redwood City, CA) https://jobs.ashbyhq.com/sunday/438e399c-2976-4897-b796-1f1daba2be50/application?embed=true · posted 2026-12-04
+- KLA - Machine Learning / AI Intern: Physics-Informed Modeling of Wafer Shape and (Ann Arbor, MI) https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Internship--Machine-Learning---AI-Intern--Physics-Informed-Modeling-of-Wafer-Shape-and-Bonding-Induced-Overlay_2642804-2 · posted 2026-12-03
