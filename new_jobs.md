@@ -6106,3 +6106,5 @@
 - The Andersons - AI Development Intern - Information Services (Maumee, OH) https://andersonsinc.wd1.myworkdayjobs.com/TheAndersonsCareers/job/Maumee-OH/AI-Development-Intern---Information-Services--Summer-2027-_R12472 · posted 2026-12-03
 - Dexcom - Software Development Engineer 1 (Oregon) https://dexcom.wd1.myworkdayjobs.com/Dexcom/job/Remote-Oregon/SW-Development-Engineer-1_JR121399 · posted 2026-10-16
 - RTX - Vision Systems - Test Engineer I (US-CA-GOLETA-B01 ~ 6825 Cortona Dr ~ BLDG B01) https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-CA-GOLETA-B01--6825-Cortona-Dr--BLDG-B01/Vision-Systems---Test-Engineer-I_01877795 · posted 2026-12-04
+- Lockheed Martin - Systems Engineering Intern (Sunnyvale, CA) https://lockheedmartin.eightfold.ai/careers/job/996478306288 · posted 2026-12-03
+- Lockheed Martin - Systems Engineer Intern (Huntsville, AL) https://lockheedmartin.eightfold.ai/careers/job/996477477979 · posted 2026-12-03
