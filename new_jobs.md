@@ -6154,3 +6154,7 @@
 - Boeing - Associate Software Engineer–Embedded (USA - Kent, WA) https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Kent-WA/Associate-Software-Engineer-Embedded_JR2026531176-1 · posted 2026-12-04
 - Ralliant - Software Engineer Intern (Beaverton, OR) https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11383 · posted 2026-12-04
 - Advanced Energy - Firmware Engineer Intern (Fort Collins, CO) https://jobs.advanced-energy.com/job/Fort-Collins-Intern-Firmware-Engineer-Spring-2027-CO-80525/1455962400/?ats=successfactors · posted 2026-12-04
+- Apple -  Internship -  Machine Learning Research (recurrent models | generative models |  interpretability) (Barcelona) https://jobs.apple.com/en-us/details/200697956/internship-machine-learning-research-recurrent-models-generative-models-interpretability · posted 2026-12-04
+- Oracle - Intern Software Engineer (ZAPOPAN, JALISCO, Mexico) https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352861 · posted 2026-12-04
+- T-Mobile - Summer 2027 Software Engineering Intern (Atlanta, Georgia) https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Intern_REQ384169 · posted 2026-12-04
+- T-Mobile - Summer 2027 Software Engineering, AI & Data Intelligence Internship (Bellevue, Washington) https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineering--AI---Data-Intelligence-Internship_REQ384364 · posted 2026-12-04
