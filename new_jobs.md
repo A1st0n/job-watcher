@@ -6121,3 +6121,8 @@
 - DXC - Cybersecurity Internship - 2027 Intake (MYS - PETALING JAYA) https://dxctechnology.wd1.myworkdayjobs.com/dxcjobs/job/MYS---PETALING-JAYA/Cybersecurity-Internship---2027-Intake_51591000 · posted 2026-12-04
 - Amazon - Software Engineering Intern (San Francisco, California, USA) https://www.amazon.jobs/en/jobs/10619681/software-engineering-intern · posted 2026-12-04
 - Synopsys - Software Engineering Intern - Year in Industry (Horsham, UK) https://synopsys.avature.net/careers/JobDetail/19805 · posted 2026-12-04
+- Proofpoint - AI GTM Engineer Intern - Marketing Intelligence (Sunnyvale, CA) https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/AI-GTM-Engineer-Intern---Marketing-Intelligence_R15080 · posted 2026-12-03
+- Veolia - Manufacturing Software Engineer Intern (Boulder, CO) https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165163229 · posted 2026-12-04
+- Flagship Pioneering - AI Research Scientist (Cambridge, MA) https://boards.greenhouse.io/flagshippioneeringinc/jobs/8968702002 · posted 2026-12-04
+- NVIDIA - Developer Technology Engineer - Compute Compression and Data Processing (Canada, Santa Clara, CA, United States) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--Compute-Compression-and-Data-Processing---New-College-Grad-2027_JR2030999 · posted 2026-12-03
+- AbbVie - Associate Data Engineer 1 (Mettawa, IL) https://jobs.smartrecruiters.com/AbbVie/3743990017239256 · posted 2026-12-04
