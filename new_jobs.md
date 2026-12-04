@@ -6161,3 +6161,4 @@
 - Amazon - Software Engineering Intern (San Francisco, California, USA) https://www.amazon.jobs/en/jobs/10621267/software-engineering-intern · posted 2026-12-04
 - GM - 2027 Summer Intern - AI Acceleration Engineering (Warren, Michigan, United States of America) https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-Acceleration-Engineering_JR-202625048 · posted 2026-12-04
 - Twitch - Software Engineer I, Ads (San Francisco, CA) https://job-boards.greenhouse.io/twitch/jobs/8971865002 · posted 2026-12-04
+- Affirm - Software Engineer I, Backend (Remote US) https://job-boards.greenhouse.io/affirm/jobs/8222697003 · posted 2026-12-04
