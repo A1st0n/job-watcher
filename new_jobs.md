@@ -6105,3 +6105,4 @@
 - NVIDIA - AI and Quant Devtech Engineer New Grad (California, NYC) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-and-Quant-DevTech-Engineer---New-College-Grad-2027_JR2030894 · posted 2026-12-03
 - The Andersons - AI Development Intern - Information Services (Maumee, OH) https://andersonsinc.wd1.myworkdayjobs.com/TheAndersonsCareers/job/Maumee-OH/AI-Development-Intern---Information-Services--Summer-2027-_R12472 · posted 2026-12-03
 - Dexcom - Software Development Engineer 1 (Oregon) https://dexcom.wd1.myworkdayjobs.com/Dexcom/job/Remote-Oregon/SW-Development-Engineer-1_JR121399 · posted 2026-10-16
+- RTX - Vision Systems - Test Engineer I (US-CA-GOLETA-B01 ~ 6825 Cortona Dr ~ BLDG B01) https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-CA-GOLETA-B01--6825-Cortona-Dr--BLDG-B01/Vision-Systems---Test-Engineer-I_01877795 · posted 2026-12-04
