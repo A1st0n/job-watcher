@@ -6142,3 +6142,9 @@
 - Johnson & Johnson - AI/ML Intern (Maidenhead, UK) https://jj.wd5.myworkdayjobs.com/JJ/job/Tempo-Maidenhead-Berkshire-United-Kingdom/Summer-Intern---AI-ML_R-113002 · posted 2026-12-04
 - Boeing - Simulation Software Engineer (Crawley, UK) https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/GBR---Crawley-UK/Simulation-Software-Engineer--Entry-level-_JR2026531140-2 · posted 2026-12-04
 - Lockheed Martin - Systems Engineer Intern (Huntsville, AL) https://lockheedmartin.eightfold.ai/careers/job/996477477677 · posted 2026-12-03
+- RTX - Flight Controls Systems Engineer I (Onsite) (US-IA-CEDAR RAPIDS-193 ~ 1120 Collins Rd NE ~ BLDG193) https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-IA-CEDAR-RAPIDS-193--1120-Collins-Rd-NE--BLDG193/Flight-Controls-Systems-Engineer-I--Onsite-_01887896 · posted 2026-12-04
+- Chick-fil-A - Digital Transformation and Technology Software Engineer Intern - Summer 2027 (Atlanta, GA) https://careers.chick-fil-a.com/jobs/20561?icims=1&lang=en-us · posted 2026-12-04
+- Ekimetrics - Data Science & Marketing Effectiveness Intern - 6 Months (London, UK) https://jobs.lever.co/ekimetrics/f7aff57b-db01-4101-8c13-354cb17def1b/apply · posted 2026-12-04
+- CoStar Group - Data Science Intern (Richmond, VA) https://costar.wd1.myworkdayjobs.com/confidential/job/US-VA-Richmond/Data-Science-Intern---Richmond--VA--Summer-2027-_R40140-1 · posted 2026-12-04
+- University of Chicago - Data Science Associate (Chicago, IL) https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Data-Science-Associate--Climate-Institute_JR35901 · posted 2026-12-04
+- SimVentions - Software Developer 1 (Dahlgren, VA) https://simventions.jibeapply.com/jobs/1769?icims=1&lang=en-us · posted 2026-12-04
