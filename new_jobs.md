@@ -6234,3 +6234,4 @@
 - Invesco - Early Career Analyst - Real Estate - Data Science (Dallas, TX) https://invesco.wd1.myworkdayjobs.com/en-US/IVZ/job/Dallas-Texas/Early-Career-Analyst---Real-Estate--Data-Science-_R-15938-2 · posted 2026-12-04
 - Microsoft - Research Intern - AI System Architecture Modeling and Performance (United States, Washington, Redmond, United States, Oregon, Hillsboro) https://apply.careers.microsoft.com/careers/job/1970393557115280 · posted 2026-12-04
 - Spade - Data QA Specialist (Remote in USA) https://jobs.ashbyhq.com/spade/e8b20c19-e6c5-458f-a6a7-1d40878768cf/application?embed=true · posted 2026-12-03
+- Amentum - C/C++ GUI Developer (Houston, TX) https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-TX-Houston/Part-time-C-C---GUI-Developer_R0174735-3 · posted 2026-12-05
