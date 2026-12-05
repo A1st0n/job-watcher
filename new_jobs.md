@@ -6225,3 +6225,4 @@
 - Honeywell - Full Stack Data Engineer Co-op (Atlanta, GA) https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159301 · posted 2026-12-04
 - TerraPower - Digital Twin Developer Intern (Bellevue, WA) https://job-boards.greenhouse.io/terrapowerllc/jobs/4535321009 · posted 2026-12-04
 - Lockheed Martin - Systems Engineer Intern (Huntsville, AL) https://lockheedmartin.eightfold.ai/careers/job/996477477400 · posted 2026-12-03
+- Nvidia - Agentic AI Engineer Intern - Summer 2027 (US, CA, Santa Clara) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Agentic-AI-Engineer-Intern---Summer-2027_JR2028524 · posted 2026-12-05
