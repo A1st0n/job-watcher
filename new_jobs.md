@@ -6229,3 +6229,6 @@
 - Starfish Space - Software Engineer Intern (Tukwila, WA) https://jobs.ashbyhq.com/starfish-space-inc/f45f0297-e21f-4c74-bf22-d8c30e72db9e/application?embed=true · posted 2026-12-05
 - Snap - Embedded Software Engineer - Camera - Level 3 (San Diego, CA) https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/San-Diego-California/Embedded-Software-Engineer--Camera--Level-3_R0047694-1 · posted 2026-12-04
 - Abaka AI - Researcher - AI for Science (Mountain View, CA) https://jobs.ashbyhq.com/abaka.ai/b98c5e70-8dc8-4879-8400-08f629b107c5/application?embed=true · posted 2026-12-05
+- NVIDIA - Agentic AI Engineer Intern - Summer 2027 (Canada, Santa Clara, CA, United States) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Agentic-AI-Engineer-Intern---Summer-2027_JR2028524 · posted 2026-12-04
+- Advanced Energy - Test Engineer 1 (Milpitas, CA) https://jobs.advanced-energy.com/job/Milpitas-Test-Engineer-I-CA-95035-7439/1456184200/?ats=successfactors · posted 2026-12-05
+- Invesco - Early Career Analyst - Real Estate - Data Science (Dallas, TX) https://invesco.wd1.myworkdayjobs.com/en-US/IVZ/job/Dallas-Texas/Early-Career-Analyst---Real-Estate--Data-Science-_R-15938-2 · posted 2026-12-04
