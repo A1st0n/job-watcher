@@ -6237,3 +6237,4 @@
 - Amentum - C/C++ GUI Developer (Houston, TX) https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-TX-Houston/Part-time-C-C---GUI-Developer_R0174735-3 · posted 2026-12-05
 - Booz Allen - AI DevOps Analyst (McLean, VA) https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/AI-DevOps-Analyst_R0248174 · posted 2026-08-28
 - Seven Research - Machine Learning Engineer Intern (NYC) https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008 · posted 2026-12-05
+- KLA - Software Engineer Intern (Milpitas, CA) https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Engineering-Intern_2643462 · posted 2026-12-05
