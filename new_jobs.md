@@ -6190,3 +6190,30 @@
 - CACI - Systems/Software Engineer - Interface Development (Remote in USA) https://caci.wd1.myworkdayjobs.com/external/job/Remote-Any-State/Systems-Software-Engineer---Interface-Development_335775 · posted 2026-12-04
 - Amazon - Software Development Engineer - AWS Neuron Graph Compiler (Cupertino, CA) https://amazon.jobs/en/jobs/10621439/software-development-engineer-aws-neuron-graph-compiler · posted 2026-12-04
 - Johns Hopkins Applied Physics Laboratory - AI Engineer (Laurel, MD) https://careers.jhuapl.edu/jobs/61276?icims=1&lang=en-us · posted 2026-12-04
+- Baxter International - Associate Data Scientist Co-op (Skaneateles, NY) https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Skaneateles-NY/Associate-Software-Engineer-Co-op_JR-207560-1 · posted 2026-09-15
+- Parsons - Data Science Intern (Huntsville, AL) https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---AL-Huntsville/Data-Science-Intern--Summer-2027-_R189304 · posted 2026-12-04
+- Texas Instruments - Magnetics Systems Engineer Intern (Santa Clara, CA) https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016327 · posted 2026-12-04
+- Hammond Power Solutions - Simulation Platform Developer Co-op (Guelph, ON, Canada) https://recruiting.ultipro.ca/HAM5000HAMM/JobBoard/d886e470-2a21-498f-9532-54d7b09cb302/OpportunityDetail?opportunityId=9c46ab82-0c7f-409b-82df-c1360984d7d5 · posted 2026-12-04
+- Hammond Power Solutions - Software Developer – AI Co-op (Guelph, ON, Canada) https://recruiting.ultipro.ca/HAM5000HAMM/JobBoard/d886e470-2a21-498f-9532-54d7b09cb302/OpportunityDetail?opportunityId=2c69a2b5-1c1a-42cf-8ade-e9c1e0822ab6 · posted 2026-12-04
+- OCLC - Test Engineer Intern (Dublin, OH) https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Test-Engineer-Intern_R0003980 · posted 2026-12-04
+- Spotify - Research Scientist Intern - Content Platform (NYC) https://jobs.lever.co/spotify/c71bde83-3569-4602-95ef-8bd438f24e56/apply · posted 2026-12-04
+- OCLC - Software Engineer Intern (Dublin, OH) https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Summer-Intern_R0003982 · posted 2026-12-04
+- NCR Voyix - Software Engineer Intern (Atlanta, GA) https://ncr.wd1.myworkdayjobs.com/ext_us/job/ATLANTA-GA-USA/Software-Engineer-Intern--_R0158553-3 · posted 2026-12-04
+- Bloom Energy - MLOps Software Engineer Intern (San Jose, CA) https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/MLOps-Software-Engineering-Intern--MS-PhD-_JR-25612 · posted 2026-12-04
+- Applied Materials - Systems Engineering Intern - Optics (Santa Clara, CA) https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Systems-Engineering-Intern---Optics_R2634526 · posted 2026-12-04
+- General Motors - AI Acceleration Engineering Intern (Warren, MI) https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-Acceleration-Engineering_JR-202625048 · posted 2026-12-04
+- Tactile Medical - Digital Firmware Engineer Intern (Minneapolis, MN) https://job-boards.greenhouse.io/tactilemedical/jobs/4533268009 · posted 2026-12-04
+- Tactile Medical - Salesforce Software Engineer Intern (Minneapolis, MN) https://job-boards.greenhouse.io/tactilemedical/jobs/4530529009 · posted 2026-12-04
+- KLA - Systems Engineering Intern (Milpitas, CA) https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Systems-Engineering-Intern_2643782-1 · posted 2026-12-04
+- Rescale - Agentic AI Solutions Intern (Remote in USA) https://jobs.ashbyhq.com/rescale/c89075b5-eee3-4fbd-b104-ac25ae26e4d3/application?embed=true · posted 2026-12-04
+- Rescale - Software Engineer Intern - AI (Remote in USA) https://jobs.ashbyhq.com/rescale/bd05ed91-5452-4e83-8698-f1445aa50912/application?embed=true · posted 2026-12-04
+- Crane Co. - Software Engineer Intern (Lynnwood, WA) https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Software-Engineering-Intern_JR103036 · posted 2026-12-04
+- Saab - Systems Engineering Co-op (East Syracuse, NY) https://saabusa.wd1.myworkdayjobs.com/saab_careers/job/East-Syracuse-NY-Collamer/Systems-Engineering-Co-Op--Spring---Summer-2027-_R-03230-1 · posted 2026-12-04
+- RTX - Hardware In the Loop Software Engineer 1 (Tucson, AZ) https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AZ-TUCSON-805--1151-E-Hermans-Rd--BLDG-805/HWIL-Software-Engineer-I_01874565 · posted 2026-09-14
+- Leidos - Software Developer - EO/IR System Algorithm Development (Huntsville, AL) https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Software-Developer---EO-IR-System-Algorithm-Development_R-00198228 · posted 2026-12-04
+- Applied Materials - Software Engineer New Grad - BS/MS Degree (Santa Clara, CA) https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Software-Engineer-New-College-Grad---BS-MS-Degree--Santa-Clara--CA-_R2635328-1 · posted 2026-12-04
+- General Motors - Software Engineer AV HIL Platform and Services – Early Career (Sunnyvale, CA) https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/Software-Engineer-AV-HIL-Platform-and-Services--Early-Career-_JR-202625139 · posted 2026-12-04
+- Nike - Software Engineer 1 - CP&I (Beaverton, OR) https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-98392 · posted 2026-12-04
+- Dexcom - Software Development Engineer 1 (California) https://dexcom.wd1.myworkdayjobs.com/Dexcom/job/Remote-California/SW-Development-Engineer-1_JR122210 · posted 2026-12-04
+- Mead & Hunt - Junior Automation & AI Solutions Developer (Milwaukee, WI) https://careers.meadhunt.com/jobs/7475?icims=1&lang=en-us · posted 2026-12-04
+- Affirm - Software Engineer 1 - Backend (Remote in USA) https://job-boards.greenhouse.io/affirm/jobs/8222697003 · posted 2026-12-04
