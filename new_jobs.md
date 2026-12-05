@@ -6217,3 +6217,10 @@
 - Dexcom - Software Development Engineer 1 (California) https://dexcom.wd1.myworkdayjobs.com/Dexcom/job/Remote-California/SW-Development-Engineer-1_JR122210 · posted 2026-12-04
 - Mead & Hunt - Junior Automation & AI Solutions Developer (Milwaukee, WI) https://careers.meadhunt.com/jobs/7475?icims=1&lang=en-us · posted 2026-12-04
 - Affirm - Software Engineer 1 - Backend (Remote in USA) https://job-boards.greenhouse.io/affirm/jobs/8222697003 · posted 2026-12-04
+- T-Mobile - Software Engineering AI & Data Intelligence Intern (Bellevue, WA) https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineering--AI---Data-Intelligence-Internship_REQ384364 · posted 2026-12-04
+- T-Mobile - Software Engineer Intern (Atlanta, GA) https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Intern_REQ384169 · posted 2026-12-04
+- TerraPower - AI Developer Intern - HR Technology & Workforce Intelligence (Bellevue, WA) https://job-boards.greenhouse.io/terrapowerllc/jobs/4535157009 · posted 2026-12-04
+- Honeywell - Data Engineer Intern - Data Engineering (Atlanta, GA) https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159289 · posted 2026-12-04
+- TerraPower - AI Developer Intern - Finance (Bellevue, WA) https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009 · posted 2026-12-04
+- Honeywell - Full Stack Data Engineer Co-op (Atlanta, GA) https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159301 · posted 2026-12-04
+- TerraPower - Digital Twin Developer Intern (Bellevue, WA) https://job-boards.greenhouse.io/terrapowerllc/jobs/4535321009 · posted 2026-12-04
