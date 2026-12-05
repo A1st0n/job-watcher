@@ -6236,3 +6236,4 @@
 - Spade - Data QA Specialist (Remote in USA) https://jobs.ashbyhq.com/spade/e8b20c19-e6c5-458f-a6a7-1d40878768cf/application?embed=true · posted 2026-12-03
 - Amentum - C/C++ GUI Developer (Houston, TX) https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-TX-Houston/Part-time-C-C---GUI-Developer_R0174735-3 · posted 2026-12-05
 - Booz Allen - AI DevOps Analyst (McLean, VA) https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/AI-DevOps-Analyst_R0248174 · posted 2026-08-28
+- Seven Research - Machine Learning Engineer Intern (NYC) https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008 · posted 2026-12-05
