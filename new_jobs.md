@@ -6232,3 +6232,5 @@
 - NVIDIA - Agentic AI Engineer Intern - Summer 2027 (Canada, Santa Clara, CA, United States) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Agentic-AI-Engineer-Intern---Summer-2027_JR2028524 · posted 2026-12-04
 - Advanced Energy - Test Engineer 1 (Milpitas, CA) https://jobs.advanced-energy.com/job/Milpitas-Test-Engineer-I-CA-95035-7439/1456184200/?ats=successfactors · posted 2026-12-05
 - Invesco - Early Career Analyst - Real Estate - Data Science (Dallas, TX) https://invesco.wd1.myworkdayjobs.com/en-US/IVZ/job/Dallas-Texas/Early-Career-Analyst---Real-Estate--Data-Science-_R-15938-2 · posted 2026-12-04
+- Microsoft - Research Intern - AI System Architecture Modeling and Performance (United States, Washington, Redmond, United States, Oregon, Hillsboro) https://apply.careers.microsoft.com/careers/job/1970393557115280 · posted 2026-12-04
+- Spade - Data QA Specialist (Remote in USA) https://jobs.ashbyhq.com/spade/e8b20c19-e6c5-458f-a6a7-1d40878768cf/application?embed=true · posted 2026-12-03
