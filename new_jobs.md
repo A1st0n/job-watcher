@@ -6257,3 +6257,4 @@
 - Skyworks - Data Engineering Co-op (United States) https://careers.skyworksinc.com/job/Irvine-Data-Engineering-SummerFall-Co-Op-(June-Dec-'27)-CA-92617/1424302600/?ats=successfactors · posted 2026-08-28
 - Skyworks - Product Test Engineer Intern (United States) https://careers.skyworksinc.com/job/Austin-Intern-TX-78702/1449344500/?ats=successfactors · posted 2026-11-10
 - Skyworks - Audio AI Engineer Intern (Hillsboro, OR) https://careers.skyworksinc.com/job/Hillsboro-Audio-AI-Engineering-Intern-Summer-2027-OR-97006/1419829600/?ats=successfactors · posted 2026-08-15
+- NVIDIA - Research Scientist - Physical AI - Foundation Models (Canada, Santa Clara, CA, United States) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Generative-AI-for-Physical-AI---PhD-New-College-Grad-2026_JR2016032 · posted 2026-05-16
