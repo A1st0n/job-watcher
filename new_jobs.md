@@ -6240,3 +6240,9 @@
 - KLA - Software Engineer Intern (Milpitas, CA) https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Engineering-Intern_2643462 · posted 2026-12-05
 - Rockwell Automation - Co-op, Embedded Software Engineer (Jun - Dec 2027) (United States of America Mayfield Heights) https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/United-States-of-America-Mayfield-Heights/Spring-2027-Co-op--Embedded-Software-Engineer--January-2027---August-2027-_R26-3473-1 · posted 2026-12-06
 - Rockwell Automation - Embedded Software Engineer Co-op (Mayfield Heights, OH) https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Mayfield-Heights-Ohio-United-States/Spring-2027-Co-op--Embedded-Software-Engineer--January-2027---August-2027-_R26-3473-1 · posted 2026-08-10
+- Skyworks - Digital Systems Engineering Intern (United States) https://careers.skyworksinc.com/job/Greensboro-Digital-Systems-Engineering-Intern-NC-27409/1444656500/?ats=successfactors · posted 2026-10-28
+- Skyworks - Software Engineer Intern - Software R&D (United States) https://careers.skyworksinc.com/job/Greensboro-Software-Engineering-Intern,-SWR-NC-27409/1443852300/?ats=successfactors · posted 2026-10-26
+- Skyworks - Product Test Engineer Co-op (United States) https://careers.skyworksinc.com/job/Austin-Co-Op-TX-78702/1431937600/?ats=successfactors · posted 2026-09-21
+- Skyworks - Software Engineer Intern (United States) https://careers.skyworksinc.com/job/Austin-Intern-TX-78702/1431938900/?ats=successfactors · posted 2026-09-21
+- Skyworks - Firmware Co-op (United States) https://careers.skyworksinc.com/job/Hillsboro-Firmware-Co-Op-OR-97006/1453487200/?ats=successfactors · posted 2026-11-24
+- Skyworks - Product/Test Engineering Co-op (Milpitas, CA) https://careers.skyworksinc.com/job/Milpitas-ProductTest-Engineering-Co-Op-(Jan-June-2027)-CA-95035/1429765300/?ats=successfactors · posted 2026-09-14
