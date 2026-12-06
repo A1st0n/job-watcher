@@ -6239,3 +6239,4 @@
 - Seven Research - Machine Learning Engineer Intern (NYC) https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008 · posted 2026-12-05
 - KLA - Software Engineer Intern (Milpitas, CA) https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Engineering-Intern_2643462 · posted 2026-12-05
 - Rockwell Automation - Co-op, Embedded Software Engineer (Jun - Dec 2027) (United States of America Mayfield Heights) https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/United-States-of-America-Mayfield-Heights/Spring-2027-Co-op--Embedded-Software-Engineer--January-2027---August-2027-_R26-3473-1 · posted 2026-12-06
+- Rockwell Automation - Embedded Software Engineer Co-op (Mayfield Heights, OH) https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Mayfield-Heights-Ohio-United-States/Spring-2027-Co-op--Embedded-Software-Engineer--January-2027---August-2027-_R26-3473-1 · posted 2026-08-10
