@@ -6246,3 +6246,14 @@
 - Skyworks - Software Engineer Intern (United States) https://careers.skyworksinc.com/job/Austin-Intern-TX-78702/1431938900/?ats=successfactors · posted 2026-09-21
 - Skyworks - Firmware Co-op (United States) https://careers.skyworksinc.com/job/Hillsboro-Firmware-Co-Op-OR-97006/1453487200/?ats=successfactors · posted 2026-11-24
 - Skyworks - Product/Test Engineering Co-op (Milpitas, CA) https://careers.skyworksinc.com/job/Milpitas-ProductTest-Engineering-Co-Op-(Jan-June-2027)-CA-95035/1429765300/?ats=successfactors · posted 2026-09-14
+- Skyworks - Software Engineer Intern (United States) https://careers.skyworksinc.com/job/Greensboro-Software-Engineering-Intern-NC-27409/1444250500/?ats=successfactors · posted 2026-10-27
+- Skyworks - Test Engineer Intern (United States) https://careers.skyworksinc.com/job/Hillsboro-Test-Engineering-Summer-Intern-(May-Aug-'27)-OR-97006/1456189900/?ats=successfactors · posted 2026-12-05
+- Skyworks - Radio Frequency Test Engineering Co-op (Woburn, MA) https://careers.skyworksinc.com/job/Woburn-RF-Test-Engineering-Co-Op-(January-'27-June-'27)-MA-01801/1425856400/?ats=successfactors · posted 2026-09-03
+- Skyworks - Test Engineering Intern (United States) https://careers.skyworksinc.com/job/Chelmsford-Test-Engineering-Intern-MA-01824-2558/1444081600/?ats=successfactors · posted 2026-10-27
+- TE Connectivity - Software Engineer Intern (Webster, NY) https://careers.te.com/job/Webster-Software-Engineering-Intern-NY-14580-9709/1440124000/?ats=successfactors · posted 2026-10-14
+- Skyworks - AI/ML Intern (United States) https://careers.skyworksinc.com/job/Irvine-AIML-Intern-CA-92617/1433610500/?ats=successfactors · posted 2026-09-24
+- Skyworks - Test Engineering Co-op (Ottawa, ON, Canada) https://careers.skyworksinc.com/job/Ottawa-Test-Engineering-Co-op-ON-K2K-3G7/1428189300/?ats=successfactors · posted 2026-09-09
+- Skyworks - Agentic Mixed-Signal Verification Platform Co-op (United States) https://careers.skyworksinc.com/job/Irvine-Agentic-Mixed-Signal-Verification-Platform-WinterSpring-Co-Op-(Jan-June-'27)-CA-92617/1433417400/?ats=successfactors · posted 2026-09-24
+- Skyworks - Data Engineering Co-op (United States) https://careers.skyworksinc.com/job/Irvine-Data-Engineering-SummerFall-Co-Op-(June-Dec-'27)-CA-92617/1424302600/?ats=successfactors · posted 2026-08-28
+- Skyworks - Product Test Engineer Intern (United States) https://careers.skyworksinc.com/job/Austin-Intern-TX-78702/1449344500/?ats=successfactors · posted 2026-11-10
+- Skyworks - Audio AI Engineer Intern (Hillsboro, OR) https://careers.skyworksinc.com/job/Hillsboro-Audio-AI-Engineering-Intern-Summer-2027-OR-97006/1419829600/?ats=successfactors · posted 2026-08-15
