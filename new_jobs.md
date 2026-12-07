@@ -6270,3 +6270,4 @@
 - RTX - Engine Diagnostics Analytics and Data Engineer Intern (Connecticut, East Hartford, CT) https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Engine-Diagnostics-Analytics-and-Data-Engineer---Intern-Summer-2027---Onsite-Remote_01888654 · posted 2026-12-06
 - Apple - Applied ML Intern - Applied Machine Learning - Developer Publications Intelligence (London, UK) https://jobs.apple.com/en-us/details/200698078 · posted 2026-12-07
 - U.S. Bank - Mainframe Software Engineer Apprentice (Hopkins, MN, St Paul, MN) https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Hopkins-MN/Mainframe-Software-Engineer-Apprentice_2026-0037168 · posted 2026-12-07
+- Microsoft - Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA (United States, Washington, Redmond) https://apply.careers.microsoft.com/careers/job/1970393557114913 · posted 2026-12-07
