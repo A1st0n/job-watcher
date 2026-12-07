@@ -6317,3 +6317,6 @@
 - CodeRabbit - Software Engineer - Intern (San Francisco) https://jobs.ashbyhq.com/coderabbit/3e1860f2-46d9-4141-8618-ea8491e2723a · posted 2026-12-07
 - Boston Dynamics - Platform Electrical Engineer Co-Op (Waltham Office (POST)) https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Platform-Electrical-Engineer-Co-Op_R3465
 - Honeywell - Full Stack Data Engineer (Masters Coop) (Atlanta, GA, United States) https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159301 · posted 2026-12-04
+- Qualcomm - 2027 Intern(3 months)-Software & Multimedia Systems Intern (Guangdong, China) https://qualcomm.eightfold.ai/careers/job/446722529598 · posted 2026-12-07
+- GM - Software Engineer, AV Data Collection - Early Career (Sunnyvale, California, United States of America) https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/Software-Engineer--AV-Data-Collection_JR-202618529 · posted 2026-12-07
+- Motorola Solutions - Test Automation Engineer, Co-Op (Vancouver, Canada) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Vancouver-Canada/Test-Automation-Engineer--Co-Op_R71479 · posted 2026-12-07
