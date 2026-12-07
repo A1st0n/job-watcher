@@ -6304,3 +6304,6 @@
 - Pinterest - Software Engineer Intern, AI Enablement (USA) (San Francisco, CA, US; Seattle, WA, US) https://www.pinterestcareers.com/jobs/?gh_jid=8443043 · posted 2026-12-07
 - Ally - 2027 Early Talent – Technology – Software Engineering (2 Locations) https://ally.wd1.myworkdayjobs.com/Ally/job/Charlotte-NC/XMLNAME-2027-Early-Talent---Technology---Software-Engineering_R2600048 · posted 2026-12-07
 - Ally - Summer 2027 Internship – Technology – Software Engineering (2 Locations) https://ally.wd1.myworkdayjobs.com/Ally/job/Charlotte-NC/Summer-2027-Internship---Technology---Software-Engineering_R2600501 · posted 2026-12-07
+- Boeing - F-15 Mission Systems Associate Software Engineer (USA - Berkeley, MO) https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/F-15-Mission-Systems-Associate-Software-Engineer_JR2026529225-1 · posted 2026-12-07
+- KLA - AI/ML Engineering Intern – Model Evaluation, Scalability & Agentic AI (Milpitas, CA) https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/AI-ML-Engineering-Intern---Model-Evaluation--Scalability---Agentic-AI_2641389-1 · posted 2026-12-07
+- Third Wave Systems - Software Development Engineer (Eden Prairie, MN) https://apply.workable.com/third-wave-systems/j/CA3B53B825/apply · posted 2026-12-07
