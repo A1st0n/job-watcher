@@ -6266,3 +6266,5 @@
 - Amazon - Software Development Engineer Intern - 2027, Shanghai (Shanghai, CHN) https://www.amazon.jobs/en/jobs/10621714/software-development-engineer-intern-2027-shanghai · posted 2026-12-07
 - Amazon - Software Development Engineer Intern - 2027, Shenzhen (Shenzhen, CHN) https://www.amazon.jobs/en/jobs/10621716/software-development-engineer-intern-2027-shenzhen · posted 2026-12-07
 - Honeywell - Intern Bachelors Software Eng (Hyderabad, Telangana, India) https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159841 · posted 2026-12-07
+- Solventum - Data Science Intern (Eagan, MN) https://healthcare.wd1.myworkdayjobs.com/search/job/US-Minnesota-Eagan/Data-Science-Intern--Solventum---Summer-2027-_R01135929 · posted 2026-12-06
+- RTX - Engine Diagnostics Analytics and Data Engineer Intern (Connecticut, East Hartford, CT) https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Engine-Diagnostics-Analytics-and-Data-Engineer---Intern-Summer-2027---Onsite-Remote_01888654 · posted 2026-12-06
