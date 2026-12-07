@@ -6316,3 +6316,4 @@
 - HPE - Cloud Engineer Graduate (Sunnyvale, California, United States of America) https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Engineer-Graduate_1218395-2 · posted 2026-12-07
 - CodeRabbit - Software Engineer - Intern (San Francisco) https://jobs.ashbyhq.com/coderabbit/3e1860f2-46d9-4141-8618-ea8491e2723a · posted 2026-12-07
 - Boston Dynamics - Platform Electrical Engineer Co-Op (Waltham Office (POST)) https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Platform-Electrical-Engineer-Co-Op_R3465
+- Honeywell - Full Stack Data Engineer (Masters Coop) (Atlanta, GA, United States) https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159301 · posted 2026-12-04
