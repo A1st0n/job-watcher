@@ -6273,3 +6273,16 @@
 - Microsoft - Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA (United States, Washington, Redmond) https://apply.careers.microsoft.com/careers/job/1970393557114913 · posted 2026-12-07
 - AMD - AI Engineer Intern (Life Sciences) (Helsinki, Finland) https://globalcampus-amd.icims.com/jobs/105267/login · posted 2026-12-07
 - SS&C - Associate Software Engineer (Remote - Karnataka) https://ssctech.wd1.myworkdayjobs.com/SSCTechnologies/job/Remote---Karnataka/Associate-Software-Engineer_R46246 · posted 2026-12-07
+- AMD - Physical AI Research Intern (Helsinki, Finland) https://globalcampus-amd.icims.com/jobs/104838/login · posted 2026-12-07
+- SAIC - Junior Azure Cloud Administrator (Rockville, MD, United States) https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2619768 · posted 2026-12-07
+- Bosch - [EPC2] Embedded Software Engineer Intern (Ho Chi Minh) https://jobs.smartrecruiters.com/BoschGroup/744000165697419 · posted 2026-12-07
+- Bosch - [EPC1] Embedded Software Engineer Intern (Ho Chi Minh) https://jobs.smartrecruiters.com/BoschGroup/744000165694465 · posted 2026-12-07
+- Bosch - [ETA] Embedded Software Engineer Intern (Ho Chi Minh) https://jobs.smartrecruiters.com/BoschGroup/744000165695734 · posted 2026-12-07
+- Magna - Engineering Software Intern (Southfield, MI) https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Southfield-Michigan-US/Intern---Engineering-Software_R00260232 · posted 2026-09-10
+- Microsoft - Software Engineer Intern - CoreAI (SF, Redmond, WA, NYC) https://apply.careers.microsoft.com/careers/job/1970393557114913 · posted 2026-12-07
+- Honeywell Aerospace - Embedded Software Engineer Intern (Tewkesbury, UK) https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/99122790 · posted 2026-12-07
+- Analog Devices - Test Engineering Intern (San Jose, CA, United States) https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CA-San-Jose-Rio-Robles/Test-Engineering-Intern_R269868 · posted 2026-12-07
+- WOOD Consulting Services - Software Engineer 0 (Fort Meade, MD) https://jobs-woodcons.icims.com/jobs/15092/job?mobile=true&needsRedirect=false · posted 2026-12-04
+- Microsoft - Software Engineering - CoreAI (United States) https://apply.careers.microsoft.com/careers/job/1970393557114914 · posted 2026-12-07
+- L3Harris Technologies - Associate Integration & Test Engineer (Wilmington, MA) https://jobs.l3harris.com/job/Wilmington-Associate,-Integration-&-Test-Engineering-MA-01887/1456311600/?ats=successfactors · posted 2026-12-07
+- Merck - Software Engineering Specialist (West Point, PA, Rahway, NJ) https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---Pennsylvania---West-Point/Specialist--Software-Engineering_R428515-1 · posted 2026-12-07
