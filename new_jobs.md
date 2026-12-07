@@ -6258,3 +6258,5 @@
 - Skyworks - Product Test Engineer Intern (United States) https://careers.skyworksinc.com/job/Austin-Intern-TX-78702/1449344500/?ats=successfactors · posted 2026-11-10
 - Skyworks - Audio AI Engineer Intern (Hillsboro, OR) https://careers.skyworksinc.com/job/Hillsboro-Audio-AI-Engineering-Intern-Summer-2027-OR-97006/1419829600/?ats=successfactors · posted 2026-08-15
 - NVIDIA - Research Scientist - Physical AI - Foundation Models (Canada, Santa Clara, CA, United States) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Generative-AI-for-Physical-AI---PhD-New-College-Grad-2026_JR2016032 · posted 2026-05-16
+- Hewlett Packard Enterprise - Cloud Software Developer (Sunnyvale, CA) https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Sunnyvale-California-United-States-of-America/Cloud-Software-Developer_1216528 · posted 2026-12-06
+- GlobalFoundries - Systems Engineer (Richardson, TX) https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Richardson/Systems-Engineer--2027-New-College-Graduate-_JR-2604084 · posted 2026-12-06
