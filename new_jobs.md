@@ -6302,3 +6302,4 @@
 - HP - AI Transformation & Automation Intern (Sofia, Sofia, Bulgaria) https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sofia-Sofia-Bulgaria/AI-Transformation---Automation-Intern_UNI4365-2 · posted 2026-12-07
 - Honeywell - Intern, Master's, Energy & Utilities Software Product Design & AI Development (Raleigh, NC, United States) https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159367 · posted 2026-11-23
 - Pinterest - Software Engineer Intern, AI Enablement (USA) (San Francisco, CA, US; Seattle, WA, US) https://www.pinterestcareers.com/jobs/?gh_jid=8443043 · posted 2026-12-07
+- Ally - 2027 Early Talent – Technology – Software Engineering (2 Locations) https://ally.wd1.myworkdayjobs.com/Ally/job/Charlotte-NC/XMLNAME-2027-Early-Talent---Technology---Software-Engineering_R2600048 · posted 2026-12-07
