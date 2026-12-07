@@ -6271,3 +6271,5 @@
 - Apple - Applied ML Intern - Applied Machine Learning - Developer Publications Intelligence (London, UK) https://jobs.apple.com/en-us/details/200698078 · posted 2026-12-07
 - U.S. Bank - Mainframe Software Engineer Apprentice (Hopkins, MN, St Paul, MN) https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Hopkins-MN/Mainframe-Software-Engineer-Apprentice_2026-0037168 · posted 2026-12-07
 - Microsoft - Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA (United States, Washington, Redmond) https://apply.careers.microsoft.com/careers/job/1970393557114913 · posted 2026-12-07
+- AMD - AI Engineer Intern (Life Sciences) (Helsinki, Finland) https://globalcampus-amd.icims.com/jobs/105267/login · posted 2026-12-07
+- SS&C - Associate Software Engineer (Remote - Karnataka) https://ssctech.wd1.myworkdayjobs.com/SSCTechnologies/job/Remote---Karnataka/Associate-Software-Engineer_R46246 · posted 2026-12-07
