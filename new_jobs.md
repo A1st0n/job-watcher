@@ -6268,3 +6268,5 @@
 - Honeywell - Intern Bachelors Software Eng (Hyderabad, Telangana, India) https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159841 · posted 2026-12-07
 - Solventum - Data Science Intern (Eagan, MN) https://healthcare.wd1.myworkdayjobs.com/search/job/US-Minnesota-Eagan/Data-Science-Intern--Solventum---Summer-2027-_R01135929 · posted 2026-12-06
 - RTX - Engine Diagnostics Analytics and Data Engineer Intern (Connecticut, East Hartford, CT) https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Engine-Diagnostics-Analytics-and-Data-Engineer---Intern-Summer-2027---Onsite-Remote_01888654 · posted 2026-12-06
+- Apple - Applied ML Intern - Applied Machine Learning - Developer Publications Intelligence (London, UK) https://jobs.apple.com/en-us/details/200698078 · posted 2026-12-07
+- U.S. Bank - Mainframe Software Engineer Apprentice (Hopkins, MN, St Paul, MN) https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Hopkins-MN/Mainframe-Software-Engineer-Apprentice_2026-0037168 · posted 2026-12-07
