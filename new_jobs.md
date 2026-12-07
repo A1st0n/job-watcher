@@ -6303,3 +6303,4 @@
 - Honeywell - Intern, Master's, Energy & Utilities Software Product Design & AI Development (Raleigh, NC, United States) https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159367 · posted 2026-11-23
 - Pinterest - Software Engineer Intern, AI Enablement (USA) (San Francisco, CA, US; Seattle, WA, US) https://www.pinterestcareers.com/jobs/?gh_jid=8443043 · posted 2026-12-07
 - Ally - 2027 Early Talent – Technology – Software Engineering (2 Locations) https://ally.wd1.myworkdayjobs.com/Ally/job/Charlotte-NC/XMLNAME-2027-Early-Talent---Technology---Software-Engineering_R2600048 · posted 2026-12-07
+- Ally - Summer 2027 Internship – Technology – Software Engineering (2 Locations) https://ally.wd1.myworkdayjobs.com/Ally/job/Charlotte-NC/Summer-2027-Internship---Technology---Software-Engineering_R2600501 · posted 2026-12-07
