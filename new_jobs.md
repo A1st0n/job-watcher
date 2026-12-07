@@ -6322,3 +6322,9 @@
 - Motorola Solutions - Test Automation Engineer, Co-Op (Vancouver, Canada) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Vancouver-Canada/Test-Automation-Engineer--Co-Op_R71479 · posted 2026-12-07
 - Lockheed Martin - Software Engineer (OOP) - Intern (Huntsville, AL) https://lockheedmartin.eightfold.ai/careers/job/996478226317 · posted 2026-12-07
 - Lockheed Martin - Software Engineer (Cyber/Information Systems) - Intern (Huntsville, AL) https://lockheedmartin.eightfold.ai/careers/job/996478226301 · posted 2026-12-07
+- Dell - Cloud Software Security (CSS) Summer Internship, Undergraduate Intern (Round Rock, TX, United States) https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/300404 · posted 2026-12-07
+- Lockheed Martin - Software Engineer (Math/Physics) - Intern (Huntsville, AL) https://lockheedmartin.eightfold.ai/careers/job/996478147457 · posted 2026-12-07
+- Lockheed Martin - Software Engineer (OOP) - Intern (Huntsville, AL) https://lockheedmartin.eightfold.ai/careers/job/996478226120 · posted 2026-12-07
+- Lockheed Martin - Systems Engineer (MBSE/Requirements) - Intern (Huntsville, AL) https://lockheedmartin.eightfold.ai/careers/job/996478226259 · posted 2026-12-07
+- SS&C - Investment Banking & AI Product Intern (Waltham MA - 10 CityPoint) https://ssctech.wd1.myworkdayjobs.com/SSCTechnologies/job/Waltham-MA---10-CityPoint/Investment-Banking---AI-Product-Intern_R48292 · posted 2026-12-07
+- Affirm - Software Engineer I, Backend (Edge Traffic)    (Remote Canada) https://job-boards.greenhouse.io/affirm/jobs/8208526003 · posted 2026-12-07
