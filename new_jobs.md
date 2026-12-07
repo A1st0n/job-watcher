@@ -6263,3 +6263,4 @@
 - PayPal - Cybersecurity Risk Intern (Central Singapore, Singapore) https://paypal.wd1.myworkdayjobs.com/jobs/job/Central-Singapore-Singapore/Cybersecurity-Risk-Intern_R0138933 · posted 2026-12-07
 - RTX - Engine Diagnostics Analytics and Data Engineer – Intern Summer 2027 - Onsite/Remote (2 Locations) https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Engine-Diagnostics-Analytics-and-Data-Engineer---Intern-Summer-2027---Onsite-Remote_01888654 · posted 2026-12-07
 - Bosch - [Internship Program Q1 2027] Embedded Software Engineer Intern (C/C++/Linux) (Ho Chi Minh) https://jobs.smartrecruiters.com/BoschGroup/744000165640849 · posted 2026-12-07
+- Amazon - Software Development Engineer Intern - 2027, Shanghai (Shanghai, CHN) https://www.amazon.jobs/en/jobs/10621714/software-development-engineer-intern-2027-shanghai · posted 2026-12-07
