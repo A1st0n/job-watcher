@@ -6328,3 +6328,21 @@
 - Lockheed Martin - Systems Engineer (MBSE/Requirements) - Intern (Huntsville, AL) https://lockheedmartin.eightfold.ai/careers/job/996478226259 · posted 2026-12-07
 - SS&C - Investment Banking & AI Product Intern (Waltham MA - 10 CityPoint) https://ssctech.wd1.myworkdayjobs.com/SSCTechnologies/job/Waltham-MA---10-CityPoint/Investment-Banking---AI-Product-Intern_R48292 · posted 2026-12-07
 - Affirm - Software Engineer I, Backend (Edge Traffic)    (Remote Canada) https://job-boards.greenhouse.io/affirm/jobs/8208526003 · posted 2026-12-07
+- Northrop Grumman - 2027 AI and Data Analyst Intern - Falls Church VA (United States-Virginia-Falls Church) https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Falls-Church/XMLNAME-2027-AI-and-Data-Analyst-Intern---Falls-Church-VA_R10263262 · posted 2026-12-07
+- OCLC - Security Engineer Intern (Dublin, OH) https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Security-Engineer-Intern_R0003992 · posted 2026-12-07
+- OCLC - Software Engineer Intern (Dublin, OH) https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003993 · posted 2026-12-07
+- CodeRabbit - Software Engineer Intern (SF) https://jobs.ashbyhq.com/coderabbit/3e1860f2-46d9-4141-8618-ea8491e2723a/application?embed=true · posted 2026-12-07
+- Milliman - AI Product Engineer Intern - CMH Health (Remote in USA) https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=dc55a112-5c5a-45ca-aad6-945833ab4143 · posted 2026-12-07
+- Meta - Embodied AI Intern - Advanced Manufacturing (Seattle, WA) https://www.metacareers.com/jobs/1788979895518004 · posted 2026-12-07
+- Smartsheet - Software Engineering Intern - Subscriptions Team (Bellevue, WA) https://job-boards.greenhouse.io/smartsheetur/jobs/8457811 · posted 2026-12-07
+- Robert Bosch Venture Capital - AI for Embedded System Intern (Pittsburgh, PA) https://jobs.smartrecruiters.com/BoschGroup/744000165828909 · posted 2026-12-07
+- Robert Bosch Venture Capital - Scalable Firmware Update Systems Intern (Pittsburgh, PA) https://jobs.smartrecruiters.com/BoschGroup/744000165827644 · posted 2026-12-07
+- Intuitive Surgical - Computer Vision Engineer Intern (Sunnyvale, CA) https://jobs.smartrecruiters.com/Intuitive/744000165830379 · posted 2026-12-07
+- General Motors - Software Engineer - AV Data Collection (Sunnyvale, CA) https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Sunnyvale-California-United-States-of-America/Software-Engineer--AV-Data-Collection_JR-202618529 · posted 2026-08-21
+- MassMutual Ascend - AI Engineer (Boston, MA, Springfield, MA, NYC) https://massmutual.wd1.myworkdayjobs.com/MMCareers/job/Springfield-MA/AI-Engineer-Associate_R20724 · posted 2026-12-07
+- McKesson - Associate ServiceNow AI Developer (Mississauga, ON, Canada) https://mckesson.wd3.myworkdayjobs.com/External_Careers/job/CAN-ON-Mississauga/Associate-ServiceNow-AI-Developer_JR0157779 · posted 2026-12-07
+- WSP - Data Scientist - Data Science (SF) https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100692 · posted 2026-12-07
+- State of Montana - Software Developer (Helena, MT) https://mtstatejobs.taleo.net/careersection/200/jobdetail.ftl?job=26142998 · posted 2026-12-07
+- Microsoft - Software Engineer (London, UK) https://apply.careers.microsoft.com/careers/job/1970393556999060 · posted 2026-12-07
+- Everfox - Software Engineer 1 (Richardson, TX) https://evergreenix.wd1.myworkdayjobs.com/external-careers2/job/USA_TX_Richardson/Software-Engineer-I_JR500763 · posted 2026-12-07
+- Western Governors University - Associate Software Engineer (Salt Lake City, UT) https://wgu.wd5.myworkdayjobs.com/External/job/Salt-Lake-City-UT/Associate-Software-Engineer_JR-026835 · posted 2026-12-07
