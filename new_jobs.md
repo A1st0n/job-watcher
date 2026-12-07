@@ -6320,3 +6320,5 @@
 - Qualcomm - 2027 Intern(3 months)-Software & Multimedia Systems Intern (Guangdong, China) https://qualcomm.eightfold.ai/careers/job/446722529598 · posted 2026-12-07
 - GM - Software Engineer, AV Data Collection - Early Career (Sunnyvale, California, United States of America) https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/Software-Engineer--AV-Data-Collection_JR-202618529 · posted 2026-12-07
 - Motorola Solutions - Test Automation Engineer, Co-Op (Vancouver, Canada) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Vancouver-Canada/Test-Automation-Engineer--Co-Op_R71479 · posted 2026-12-07
+- Lockheed Martin - Software Engineer (OOP) - Intern (Huntsville, AL) https://lockheedmartin.eightfold.ai/careers/job/996478226317 · posted 2026-12-07
+- Lockheed Martin - Software Engineer (Cyber/Information Systems) - Intern (Huntsville, AL) https://lockheedmartin.eightfold.ai/careers/job/996478226301 · posted 2026-12-07
