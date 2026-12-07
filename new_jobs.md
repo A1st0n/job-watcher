@@ -6307,3 +6307,6 @@
 - Boeing - F-15 Mission Systems Associate Software Engineer (USA - Berkeley, MO) https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/F-15-Mission-Systems-Associate-Software-Engineer_JR2026529225-1 · posted 2026-12-07
 - KLA - AI/ML Engineering Intern – Model Evaluation, Scalability & Agentic AI (Milpitas, CA) https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/AI-ML-Engineering-Intern---Model-Evaluation--Scalability---Agentic-AI_2641389-1 · posted 2026-12-07
 - Third Wave Systems - Software Development Engineer (Eden Prairie, MN) https://apply.workable.com/third-wave-systems/j/CA3B53B825/apply · posted 2026-12-07
+- HP - Junior Automation & AI Enablement Support (Heredia, Heredia, Costa Rica) https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Heredia-Heredia-Costa-Rica/Junior-Automation---AI-Enablement-Support_UNI4310-1 · posted 2026-12-07
+- Analog Devices - Test Engineering Intern (US, CA, San Jose, Rio Robles) https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CA-San-Jose-Rio-Robles/Test-Engineering-Intern_R269868 · posted 2026-12-07
+- Rocket Lab - Avionics Test Engineer I (Long Beach, CA) https://job-boards.greenhouse.io/rocketlab/jobs/8227130003 · posted 2026-12-07
