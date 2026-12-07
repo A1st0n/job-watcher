@@ -6310,3 +6310,5 @@
 - HP - Junior Automation & AI Enablement Support (Heredia, Heredia, Costa Rica) https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Heredia-Heredia-Costa-Rica/Junior-Automation---AI-Enablement-Support_UNI4310-1 · posted 2026-12-07
 - Analog Devices - Test Engineering Intern (US, CA, San Jose, Rio Robles) https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CA-San-Jose-Rio-Robles/Test-Engineering-Intern_R269868 · posted 2026-12-07
 - Rocket Lab - Avionics Test Engineer I (Long Beach, CA) https://job-boards.greenhouse.io/rocketlab/jobs/8227130003 · posted 2026-12-07
+- Bosch - AI for Embedded System Intern (Pittsburgh, PA) https://jobs.smartrecruiters.com/BoschGroup/744000165828909 · posted 2026-12-07
+- Intuitive Surgical - Computer Vision Engineering Intern (Sunnyvale, CA) https://jobs.smartrecruiters.com/Intuitive/744000165830379 · posted 2026-12-07
