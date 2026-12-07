@@ -6312,3 +6312,6 @@
 - Rocket Lab - Avionics Test Engineer I (Long Beach, CA) https://job-boards.greenhouse.io/rocketlab/jobs/8227130003 · posted 2026-12-07
 - Bosch - AI for Embedded System Intern (Pittsburgh, PA) https://jobs.smartrecruiters.com/BoschGroup/744000165828909 · posted 2026-12-07
 - Intuitive Surgical - Computer Vision Engineering Intern (Sunnyvale, CA) https://jobs.smartrecruiters.com/Intuitive/744000165830379 · posted 2026-12-07
+- Micron - Intern - HVM PEE Photo (AI) (Fab 10N/X, Singapore) https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---HVM-PEE-Photo--AI-_JR112979 · posted 2026-12-07
+- HPE - Cloud Engineer Graduate (Sunnyvale, California, United States of America) https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Engineer-Graduate_1218395-2 · posted 2026-12-07
+- CodeRabbit - Software Engineer - Intern (San Francisco) https://jobs.ashbyhq.com/coderabbit/3e1860f2-46d9-4141-8618-ea8491e2723a · posted 2026-12-07
