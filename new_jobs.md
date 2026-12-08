@@ -6418,3 +6418,6 @@
 - Thorlabs - Graduate Software Engineering Scholarship Programme Intern (Ely, UK) https://apply.workable.com/thorlabs/j/B8F04DB426/apply · posted 2026-12-08
 - Relativity Space - Software Engineer 1 - Factory Platform (Long Beach, CA) https://boards.greenhouse.io/relativity/jobs/8949325002 · posted 2026-11-17
 - ION Group - Software Developer - 2027 Leadership Development Program (Houston, TX) https://jobs.lever.co/ion/3ce4e48e-ad33-4492-8109-25b34f34ee41/apply · posted 2026-12-08
+- Mistral AI - AI Scientist Intern - Agentic Engineering - AI4Engineering (London, UK, Île-de-France, France, Amsterdam, Netherlands, Linz, Austria, Munich, Germany) https://jobs.ashbyhq.com/mistral.ai/f2443351-6105-44fb-8024-f31b9ba60d0b/application?embed=true · posted 2026-11-24
+- Mistral AI - AI Scientist Intern - Physics Models (London, UK, Île-de-France, France, Amsterdam, Netherlands, Linz, Austria, Munich, Germany) https://jobs.ashbyhq.com/mistral.ai/36f5f453-92c1-4f55-ac2a-bcfad5ffe2d2/application?embed=true · posted 2026-11-24
+- MBDA - Software Engineering Degree Apprentice (Bolton, UK) https://mbda.wd3.myworkdayjobs.com/MBDA-UK/job/Bolton/Software-Engineering-Level-6-Degree-Apprenticeship-2027_R41169 · posted 2026-12-08
