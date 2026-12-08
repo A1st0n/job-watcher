@@ -6414,3 +6414,6 @@
 - Ocado Group - Software Engineering Graduate (London, UK, Hatfield, UK, Welwyn Garden City, UK) https://job-boards.eu.greenhouse.io/ocadograduate/jobs/5025637101 · posted 2026-11-03
 - Ocado Group - Hardware Engineering Graduate - Robotics & Automation (Hatfield, UK) https://job-boards.eu.greenhouse.io/ocadograduate/jobs/5040997101 · posted 2026-11-18
 - Dell Technologies - Software Engineer 1 (Hopkinton, MA) https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/297772 · posted 2026-12-08
+- Micron - Intern – Information Technology (Fab 10W, Singapore) https://micron.wd1.myworkdayjobs.com/External/job/Fab-10W-Singapore/Intern---Information-Technology_JR118071 · posted 2026-12-08
+- Thorlabs - Graduate Software Engineering Scholarship Programme Intern (Ely, UK) https://apply.workable.com/thorlabs/j/B8F04DB426/apply · posted 2026-12-08
+- Relativity Space - Software Engineer 1 - Factory Platform (Long Beach, CA) https://boards.greenhouse.io/relativity/jobs/8949325002 · posted 2026-11-17
