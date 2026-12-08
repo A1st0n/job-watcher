@@ -6390,3 +6390,4 @@
 - Deluxe - Associate Data Engineer (Atlanta, GA) https://deluxe.wd5.myworkdayjobs.com/en-US/USA_CAN/job/Atlanta-GA-USA/Data-Engineer---Associate_261401WD · posted 2026-12-07
 - Apple - Home Energy Software Engineer (Cupertino, CA) https://jobs.apple.com/en-us/details/200693245 · posted 2026-12-07
 - Leidos - Junior Software Developer (St. Louis, MO) https://leidos.wd5.myworkdayjobs.com/External/job/St-Louis-MO/Junior-Software-Developer_R-00198349 · posted 2026-12-08
+- Bristol Myers Squibb - Agentic AI & Enterprise Workflow Automation Intern (2 Locations) https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Princeton---NJ---US/Agentic-AI---Enterprise-Workflow-Automation-Intern_R1609336 · posted 2026-12-08
