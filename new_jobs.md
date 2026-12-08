@@ -6461,3 +6461,5 @@
 - Waymo - 2027 Summer Intern, BS/MS, Machine Learning Engineer (Mountain View, California) https://careers.withwaymo.com/jobs?gh_jid=8464008 · posted 2026-12-08
 - USAA - Data Scientist III (Entry Level) - Pricing & Product Analytics (7 Locations) https://usaa.wd1.myworkdayjobs.com/USAAJOBSWD/job/San-Antonio-Home-Office-I/Data-Scientist-III--Entry-Level----Pricing---Product-Analytics_R0122982 · posted 2026-12-08
 - Mercury - Software Engineering Intern - Summer 2027 (New York, NY or San Francisco, CA) https://job-boards.greenhouse.io/mercury/jobs/6284031004 · posted 2026-12-08
+- Intel - SCPO Supply Chain Planning and AI Intern (4 Locations) https://intel.wd1.myworkdayjobs.com/External/job/US-California-Folsom/SCPO-Supply-Chain-Planning-and-AI-Intern_JR0288879 · posted 2026-12-08
+- Cisco - Software Quality Assurance Engineer I (Full-Time) - United States (3 Locations) https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/RTP-North-Carolina-US/Software-Quality-Assurance-Engineer-I--Full-Time----United-States_2029616 · posted 2026-12-08
