@@ -6423,3 +6423,4 @@
 - MBDA - Software Engineering Degree Apprentice (Bolton, UK) https://mbda.wd3.myworkdayjobs.com/MBDA-UK/job/Bolton/Software-Engineering-Level-6-Degree-Apprenticeship-2027_R41169 · posted 2026-12-08
 - DXC - Junior Fullstack Developer (BGR - SOFIA) https://dxctechnology.wd1.myworkdayjobs.com/dxcjobs/job/BGR---SOFIA/Junior-Fullstack-Developer_51592792 · posted 2026-11-09
 - Leidos - Java Software Engineer (San Diego, CA) https://leidos.wd5.myworkdayjobs.com/External/job/San-Diego-CA/Java-Software-Engineer_R-00196797 · posted 2026-11-12
+- MongoDB - 2027 - AI and People Transformation Intern, NYC (New York City) https://www.mongodb.com/careers/job/?gh_jid=8462940 · posted 2026-12-08
