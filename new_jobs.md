@@ -6450,3 +6450,5 @@
 - Lucid - Intern, AI Strategy and Governance, Summer 2027 (Newark, CA) https://lucidmotors.com/careers/search/5290803007?gh_jid=5290803007 · posted 2026-12-08
 - Lucid - Intern, AI Strategy and Value Realization, Summer 2027 (Newark, CA) https://lucidmotors.com/careers/search/5290807007?gh_jid=5290807007 · posted 2026-12-08
 - Lucid - Intern, IT AI Engineering, Summer 2027 (Newark, CA) https://lucidmotors.com/careers/search/5290776007?gh_jid=5290776007 · posted 2026-12-08
+- T-Mobile - Summer 2027 Software Engineering Internship (Atlanta, Georgia) https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Internship_REQ383978 · posted 2026-12-08
+- Booz Allen - Corporate Growth AI & Data Intelligence Intern (McLean, VA) https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/Corporate-Growth-AI---Data-Intelligence-Intern_R0254911 · posted 2026-12-08
