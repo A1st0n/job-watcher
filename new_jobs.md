@@ -6452,3 +6452,6 @@
 - Lucid - Intern, IT AI Engineering, Summer 2027 (Newark, CA) https://lucidmotors.com/careers/search/5290776007?gh_jid=5290776007 · posted 2026-12-08
 - T-Mobile - Summer 2027 Software Engineering Internship (Atlanta, Georgia) https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Internship_REQ383978 · posted 2026-12-08
 - Booz Allen - Corporate Growth AI & Data Intelligence Intern (McLean, VA) https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/Corporate-Growth-AI---Data-Intelligence-Intern_R0254911 · posted 2026-12-08
+- RTX - RF Test Systems Engineer I – Test Software (US-TX-MCKINNEY-513WZS ~ 2501 W University Dr ~ WZS BLDG) https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-TX-MCKINNEY-513WZS--2501-W-University-Dr--WZS-BLDG/RF-Test-Systems-Engineer-I---Test-Software_01893399 · posted 2026-12-08
+- Trimble - Software Engineering Intern (US - OH, Dayton) https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/Software-Engineering-Intern_R58745 · posted 2026-12-08
+- Rocket Lab - Flight Software Engineer I (Littleton, CO) https://job-boards.greenhouse.io/rocketlab/jobs/7785980003 · posted 2026-12-08
