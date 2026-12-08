@@ -6417,3 +6417,4 @@
 - Micron - Intern – Information Technology (Fab 10W, Singapore) https://micron.wd1.myworkdayjobs.com/External/job/Fab-10W-Singapore/Intern---Information-Technology_JR118071 · posted 2026-12-08
 - Thorlabs - Graduate Software Engineering Scholarship Programme Intern (Ely, UK) https://apply.workable.com/thorlabs/j/B8F04DB426/apply · posted 2026-12-08
 - Relativity Space - Software Engineer 1 - Factory Platform (Long Beach, CA) https://boards.greenhouse.io/relativity/jobs/8949325002 · posted 2026-11-17
+- ION Group - Software Developer - 2027 Leadership Development Program (Houston, TX) https://jobs.lever.co/ion/3ce4e48e-ad33-4492-8109-25b34f34ee41/apply · posted 2026-12-08
