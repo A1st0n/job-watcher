@@ -6399,3 +6399,6 @@
 - Bristol Myers Squibb - Agentic AI & Enterprise Workflow Automation Intern (Remote in USA, Princeton, NJ) https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Princeton---NJ---US/Agentic-AI---Enterprise-Workflow-Automation-Intern_R1609336 · posted 2026-12-07
 - Bristol Myers Squibb - Spatial Omics Data Platform & AI Agents Intern (Cambridge, MA, Princeton, NJ) https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Spatial-Omics-Data-Platform---AI-Agents-Intern_R1609335 · posted 2026-12-07
 - Baba - Software Engineer (NYC) https://jobs.ashbyhq.com/baba/a9fb1a9c-88c6-4c39-903f-37dc19696018/application?embed=true · posted 2026-12-07
+- Bosch - [Internship] AI & Automation Intern (Thu Duc City) https://jobs.smartrecruiters.com/BoschGroup/744000165900459 · posted 2026-12-08
+- ByteDance - Software Engineer Intern - Infrastructure Distributed Storage (San Jose, CA) https://jobs.bytedance.com/en/position/7714139341548554501/detail · posted 2026-12-08
+- DHI Group - Associate Software Engineer (Des Moines, IA, Remote in USA, Denver, CO) https://job-boards.greenhouse.io/dhigroupinc/jobs/8227807003 · posted 2026-12-07
