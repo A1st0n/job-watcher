@@ -6391,3 +6391,5 @@
 - Apple - Home Energy Software Engineer (Cupertino, CA) https://jobs.apple.com/en-us/details/200693245 · posted 2026-12-07
 - Leidos - Junior Software Developer (St. Louis, MO) https://leidos.wd5.myworkdayjobs.com/External/job/St-Louis-MO/Junior-Software-Developer_R-00198349 · posted 2026-12-08
 - Bristol Myers Squibb - Agentic AI & Enterprise Workflow Automation Intern (2 Locations) https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Princeton---NJ---US/Agentic-AI---Enterprise-Workflow-Automation-Intern_R1609336 · posted 2026-12-08
+- Northrop Grumman - 2027 Test Engineer Intern - Rolling Meadows IL (United States-Illinois-Rolling Meadows) https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Illinois-Rolling-Meadows/XMLNAME-2027-Test-Engineer-Intern---Rolling-Meadows-IL_R10263275 · posted 2026-12-08
+- HPE - Systems Engineering Intern (Houston, Texas, United States of America) https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Houston-Texas-United-States-of-America/Systems-Engineering-Intern_1213649 · posted 2026-12-08
