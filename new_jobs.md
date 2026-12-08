@@ -6405,3 +6405,6 @@
 - Lockheed Martin - IT Intern (Virtual Two, VA) https://lockheedmartin.eightfold.ai/careers/job/996478360365 · posted 2026-12-07
 - Grant PUD - Software Developer Engineer 1 (Ephrata, WA) https://recruiting2.ultipro.com/PUB1006PUBL/JobBoard/ab2dad24-7911-4792-a444-fc8e7f128834/OpportunityDetail?opportunityId=862c32fa-32ef-4785-b454-0bd70a996338 · posted 2026-12-08
 - Nvidia - System Software Engineer (RDSS Intern) (Taiwan, Taipei) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Taiwan-Taipei/System-Software-Engineer--RDSS-Intern-_JR2031194 · posted 2026-12-08
+- American Express - Data Science Intern (Singapore) https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017298 · posted 2026-12-08
+- Bosch - [QMM] Quality Assurance Admin Intern (Power BI) (Ho Chi Minh) https://jobs.smartrecruiters.com/BoschGroup/744000165912789 · posted 2026-12-08
+- Bosch - Hardware Internship for High Perform Computing Platform (6-month Internship) (Ho Chi Minh) https://jobs.smartrecruiters.com/BoschGroup/744000165912679 · posted 2026-12-08
