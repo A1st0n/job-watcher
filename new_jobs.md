@@ -6346,3 +6346,29 @@
 - Microsoft - Software Engineer (London, UK) https://apply.careers.microsoft.com/careers/job/1970393556999060 · posted 2026-12-07
 - Everfox - Software Engineer 1 (Richardson, TX) https://evergreenix.wd1.myworkdayjobs.com/external-careers2/job/USA_TX_Richardson/Software-Engineer-I_JR500763 · posted 2026-12-07
 - Western Governors University - Associate Software Engineer (Salt Lake City, UT) https://wgu.wd5.myworkdayjobs.com/External/job/Salt-Lake-City-UT/Associate-Software-Engineer_JR-026835 · posted 2026-12-07
+- Nokia - Bell Labs Platform & ASIC Research Intern (New Jersey) https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41797 · posted 2026-12-07
+- Firefly Aerospace - Software Engineering Intern (Cedar Park, TX) https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Cedar-Park-TX/Internship---Software-Engineering---Summer-2027_JR100491 · posted 2026-12-07
+- RAVE Aerospace - Software Engineering Intern (Brea, CA) https://apply.workable.com/raveaerospace/j/0BCE5B00A6/apply · posted 2026-12-07
+- Trace3 - Software Engineer Intern (Colorado Springs, CO) https://job-boards.greenhouse.io/trace3/jobs/8460690?gh_jid=8460690 · posted 2026-12-07
+- AeroVironment - Data Analytics and Generative AI Intern (Simi Valley, CA) https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Simi-Valley-CA/Data-Analytics-and-GenAI-Intern_9513 · posted 2026-12-07
+- GRVTY - AI Scientist Intern (Cambridge, MA) https://job-boards.greenhouse.io/grvty/jobs/4538647009 · posted 2026-12-07
+- Cooper Standard - AI & Digital Tools Intern - Fluids Product Development (Northville, MI) https://cooperstandard.wd1.myworkdayjobs.com/CooperStandard/job/Northville-Michigan/AI---Digital-Tools-Intern--Fluids-Product-Development_R018594 · posted 2026-12-07
+- Nebo - Full Stack Engineer Intern (Atlanta, GA) https://neboagency.applytojob.com/apply/LjpaOqetOU/Full-Stack-Engineering-Intern · posted 2026-12-07
+- Boston Scientific - R&D Research Data Science Intern (United States) https://bostonscientific.eightfold.ai/careers/job/563602813968810 · posted 2026-11-17
+- Huawei - Researcher Intern - Embodied AI (Montreal, QC, Canada) https://huaweicanada.recruitee.com/o/intern-researcher-embodied-ai-4 · posted 2026-12-07
+- ASML - Data Engineer Co-op Intern (San Diego, CA) https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-Co-op--Data-Engineer_J-00360239 · posted 2026-12-07
+- Veolia - Manufacturing Software Engineer Intern (Boulder, CO) https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165849499 · posted 2026-12-07
+- Ally Financial - Technology Intern - Software Engineering (Detroit, MI, Charlotte, NC) https://ally.wd1.myworkdayjobs.com/Ally/job/Charlotte-NC/Summer-2027-Internship---Technology---Software-Engineering_R2600501 · posted 2026-12-07
+- HeartFlow - Software Development Intern - Reporting and Visualization (SF) https://job-boards.greenhouse.io/heartflowinc/jobs/6282222004 · posted 2026-12-07
+- Pinterest - Software Engineer Intern (Remote in USA) https://www.pinterestcareers.com/jobs/?gh_jid=8443043 · posted 2026-12-07
+- Smartsheet - Product Management Intern - AI Experiences Team (Bellevue, WA) https://job-boards.greenhouse.io/smartsheetjobads/jobs/8457673 · posted 2026-12-07
+- Smartsheet - Software Engineering Intern - Table Team (Bellevue, WA) https://job-boards.greenhouse.io/smartsheetjobads/jobs/8443526 · posted 2026-12-07
+- Built Technologies - Software Engineer 1 - Internal Tooling (Nashville, TN) https://job-boards.greenhouse.io/getbuilt/jobs/4761399005 · posted 2026-12-07
+- Northmarq - Junior Full Stack Engineer (Bloomington, MN) https://job-boards.greenhouse.io/northmarq/jobs/5504138008 · posted 2026-12-07
+- AstraZeneca - Research and Development Graduate Programme - R&D - Data Sciences & AI (Cambridge, MA) https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US---Cambridge-Kendall-SQ---MA/Research-and-Development--R-D--Graduate-programme---Data-Sciences---AI---US---Cambridge--MA_R-265958 · posted 2026-12-07
+- Machina Cognita Technologies - Junior Software Engineer (Carlsbad, CA) https://jobs.ashbyhq.com/machinacognita/f34f48b7-9890-4426-878f-5ee92e8dc119/application?embed=true · posted 2026-12-07
+- Affirm - Software Engineer 1 - Backend - Edge Traffic (Remote in Canada) https://job-boards.greenhouse.io/affirm/jobs/8208526003 · posted 2026-12-07
+- Machina Cognita Technologies - Junior Machine Learning Engineer (Carlsbad, CA) https://jobs.ashbyhq.com/machinacognita/d1eb1bee-f888-4af2-8933-e4425ee6556d/application?embed=true · posted 2026-12-07
+- SpaceX - Full Stack Software Engineer - Components - Software Tools (Hawthorne, CA) https://boards.greenhouse.io/spacex/jobs/8974631002 · posted 2026-12-07
+- Nebo - Entry-Level Full Stack Engineering (Atlanta, GA) https://neboagency.applytojob.com/apply/oQXkB2Hsrw/EntryLevel-Full-Stack-Engineering-or-Externship · posted 2026-12-07
+- University of Wisconsin System - AI Automation Specialist (Menomonie, WI) https://wisconsin.wd1.myworkdayjobs.com/UW_Comprehensives/job/Menomonie-WI/AI-Automation-Specialist_JR10017257 · posted 2026-12-07
