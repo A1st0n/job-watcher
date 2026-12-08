@@ -6404,3 +6404,4 @@
 - DHI Group - Associate Software Engineer (Des Moines, IA, Remote in USA, Denver, CO) https://job-boards.greenhouse.io/dhigroupinc/jobs/8227807003 · posted 2026-12-07
 - Lockheed Martin - IT Intern (Virtual Two, VA) https://lockheedmartin.eightfold.ai/careers/job/996478360365 · posted 2026-12-07
 - Grant PUD - Software Developer Engineer 1 (Ephrata, WA) https://recruiting2.ultipro.com/PUB1006PUBL/JobBoard/ab2dad24-7911-4792-a444-fc8e7f128834/OpportunityDetail?opportunityId=862c32fa-32ef-4785-b454-0bd70a996338 · posted 2026-12-08
+- Nvidia - System Software Engineer (RDSS Intern) (Taiwan, Taipei) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Taiwan-Taipei/System-Software-Engineer--RDSS-Intern-_JR2031194 · posted 2026-12-08
