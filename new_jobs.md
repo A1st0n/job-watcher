@@ -6443,3 +6443,6 @@
 - Iowa State University - Software Developer 1 (Ames, IA) https://isu.wd1.myworkdayjobs.com/IowaStateJobs/job/Ames-IA/Software-Developer-I_R20304 · posted 2026-12-08
 - Finastra - Associate AI Engineer (Atlanta, GA) https://finastra.wd3.myworkdayjobs.com/FINC/job/Atlanta/Associate-AI-Engineer_REQ1226_0038595 · posted 2026-12-08
 - Nike - Software Engineer 1 (Beaverton, OR) https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-97294 · posted 2026-12-08
+- CACI - Junior Systems Engineer (Sarasota, FL, US) https://caci.wd1.myworkdayjobs.com/External/job/Sarasota-FL-US/Junior-Systems-Engineer_335876 · posted 2026-12-08
+- Honeywell - Global Security Software Intern (Masters) (Atlanta, GA, United States) https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/161427 · posted 2026-12-08
+- Merck - Intern- Bachelors or Master Data Science/Chemometrics/ Biopharmaceutical Engineering/ Automation Engineering - Biotechnology Services (NLD - North Brabant - Boxmeer) https://msd.wd5.myworkdayjobs.com/SearchJobs/job/NLD---North-Brabant---Boxmeer/Intern--Bachelors-or-Master-Data-Science-Chemometrics--Biopharmaceutical-Engineering--Automation-Engineering---Biotechnology-Services_R430912-1 · posted 2026-12-08
