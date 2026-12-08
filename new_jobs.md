@@ -6455,3 +6455,7 @@
 - RTX - RF Test Systems Engineer I – Test Software (US-TX-MCKINNEY-513WZS ~ 2501 W University Dr ~ WZS BLDG) https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-TX-MCKINNEY-513WZS--2501-W-University-Dr--WZS-BLDG/RF-Test-Systems-Engineer-I---Test-Software_01893399 · posted 2026-12-08
 - Trimble - Software Engineering Intern (US - OH, Dayton) https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/Software-Engineering-Intern_R58745 · posted 2026-12-08
 - Rocket Lab - Flight Software Engineer I (Littleton, CO) https://job-boards.greenhouse.io/rocketlab/jobs/7785980003 · posted 2026-12-08
+- Amazon - Software Engineering Intern (San Francisco, California, USA) https://www.amazon.jobs/en/jobs/10622153/software-engineering-intern · posted 2026-12-08
+- Northrop Grumman - 2027 Associate Software Systems Engineer / Software Systems Engineer - Huntsville AL (United States-Alabama-Huntsville) https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Alabama-Huntsville/XMLNAME-2027-Associate-Software-Systems-Engineer---Software-Systems-Engineer---Huntsville-AL_R10263338 · posted 2026-12-08
+- Leidos - Data Engineer Intern (Fort Belvoir, VA) https://leidos.wd5.myworkdayjobs.com/External/job/Fort-Belvoir-VA/Data-Engineer-Intern_R-00198704 · posted 2026-12-08
+- Waymo - 2027 Summer Intern, BS/MS, Machine Learning Engineer (Mountain View, California) https://careers.withwaymo.com/jobs?gh_jid=8464008 · posted 2026-12-08
