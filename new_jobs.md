@@ -6422,3 +6422,4 @@
 - Mistral AI - AI Scientist Intern - Physics Models (London, UK, Île-de-France, France, Amsterdam, Netherlands, Linz, Austria, Munich, Germany) https://jobs.ashbyhq.com/mistral.ai/36f5f453-92c1-4f55-ac2a-bcfad5ffe2d2/application?embed=true · posted 2026-11-24
 - MBDA - Software Engineering Degree Apprentice (Bolton, UK) https://mbda.wd3.myworkdayjobs.com/MBDA-UK/job/Bolton/Software-Engineering-Level-6-Degree-Apprenticeship-2027_R41169 · posted 2026-12-08
 - DXC - Junior Fullstack Developer (BGR - SOFIA) https://dxctechnology.wd1.myworkdayjobs.com/dxcjobs/job/BGR---SOFIA/Junior-Fullstack-Developer_51592792 · posted 2026-11-09
+- Leidos - Java Software Engineer (San Diego, CA) https://leidos.wd5.myworkdayjobs.com/External/job/San-Diego-CA/Java-Software-Engineer_R-00196797 · posted 2026-11-12
