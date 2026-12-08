@@ -6393,3 +6393,9 @@
 - Bristol Myers Squibb - Agentic AI & Enterprise Workflow Automation Intern (2 Locations) https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Princeton---NJ---US/Agentic-AI---Enterprise-Workflow-Automation-Intern_R1609336 · posted 2026-12-08
 - Northrop Grumman - 2027 Test Engineer Intern - Rolling Meadows IL (United States-Illinois-Rolling Meadows) https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Illinois-Rolling-Meadows/XMLNAME-2027-Test-Engineer-Intern---Rolling-Meadows-IL_R10263275 · posted 2026-12-08
 - HPE - Systems Engineering Intern (Houston, Texas, United States of America) https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Houston-Texas-United-States-of-America/Systems-Engineering-Intern_1213649 · posted 2026-12-08
+- Woven - Machine Learning Engineer Intern - Vehicle Pose Sensor Fusion (Palo Alto, CA) https://jobs.lever.co/woven-by-toyota/11749443-9b77-4ab9-8f88-3a60a73fcbcd/apply · posted 2026-12-08
+- Smartsheet - Software Engineer Intern - Find Team (Bellevue, WA) https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460665 · posted 2026-12-07
+- Smartsheet - Software Engineering Intern - Vsactual (Bellevue, WA) https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460760 · posted 2026-12-08
+- Bristol Myers Squibb - Agentic AI & Enterprise Workflow Automation Intern (Remote in USA, Princeton, NJ) https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Princeton---NJ---US/Agentic-AI---Enterprise-Workflow-Automation-Intern_R1609336 · posted 2026-12-07
+- Bristol Myers Squibb - Spatial Omics Data Platform & AI Agents Intern (Cambridge, MA, Princeton, NJ) https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Spatial-Omics-Data-Platform---AI-Agents-Intern_R1609335 · posted 2026-12-07
+- Baba - Software Engineer (NYC) https://jobs.ashbyhq.com/baba/a9fb1a9c-88c6-4c39-903f-37dc19696018/application?embed=true · posted 2026-12-07
