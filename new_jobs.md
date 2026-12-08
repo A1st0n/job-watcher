@@ -6465,3 +6465,4 @@
 - Cisco - Software Quality Assurance Engineer I (Full-Time) - United States (3 Locations) https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/RTP-North-Carolina-US/Software-Quality-Assurance-Engineer-I--Full-Time----United-States_2029616 · posted 2026-12-08
 - Honeywell - Cyber Security Intern – Identity & Access Management (IAM) (Phoenix, AZ, United States) https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/158455 · posted 2026-12-08
 - Scout AI - Embedded Software Engineer Intern (Summer 2027) (Sunnyvale, CA) https://jobs.ashbyhq.com/scout-ai/58cb9e6d-c026-4318-8f0f-4f34ca159292 · posted 2026-12-08
+- Geoprobe Systems - Software Development Intern (Salina, KS) https://apply.workable.com/geoprobe/j/C17B5D6E69/apply · posted 2026-12-08
