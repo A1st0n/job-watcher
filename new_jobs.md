@@ -6372,3 +6372,20 @@
 - SpaceX - Full Stack Software Engineer - Components - Software Tools (Hawthorne, CA) https://boards.greenhouse.io/spacex/jobs/8974631002 · posted 2026-12-07
 - Nebo - Entry-Level Full Stack Engineering (Atlanta, GA) https://neboagency.applytojob.com/apply/oQXkB2Hsrw/EntryLevel-Full-Stack-Engineering-or-Externship · posted 2026-12-07
 - University of Wisconsin System - AI Automation Specialist (Menomonie, WI) https://wisconsin.wd1.myworkdayjobs.com/UW_Comprehensives/job/Menomonie-WI/AI-Automation-Specialist_JR10017257 · posted 2026-12-07
+- Leidos - Junior Python Developer (2 Locations) https://leidos.wd5.myworkdayjobs.com/External/job/Chantilly-VA/Junior-Python-Developer_R-00183794-1 · posted 2026-12-08
+- Crane Co. - Software Engineer Intern (Saddle Brook, NJ) https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Saddle-Brook-New-Jersey/Software-Engineer-Intern_JR103045 · posted 2026-12-07
+- Synopsys - R&D Intern - AI-Driven FPGA (Sunnyvale, CA) https://synopsys.avature.net/careers/JobDetail/20005 · posted 2026-12-08
+- Woven - Software Engineer Intern - Data Search (London, UK) https://jobs.lever.co/woven-by-toyota/3d09d6b6-e9b8-44ae-a59e-d3aba1b8e587/apply · posted 2026-12-08
+- Bristol Myers Squibb - Data Science Intern - Data Science - Pharmacometric Programming (Cambridge, MA, Princeton, NJ) https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Summer-Intern--Data-Science---Pharmacometric-Programming_R1609303 · posted 2026-12-07
+- Boston Dynamics - Platform Electrical Engineer Co-op (Waltham, MA) https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Platform-Electrical-Engineer-Co-Op_R3465 · posted 2026-12-07
+- G2 - AI Engineering Intern (Chicago, IL) https://jobs.ashbyhq.com/G2/95a9509c-ef18-4386-af96-f9ba88eb8537/application?embed=true · posted 2026-12-07
+- Northrop Grumman - AI and Data Analyst Intern (Falls Church, VA) https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Falls-Church/XMLNAME-2027-AI-and-Data-Analyst-Intern---Falls-Church-VA_R10263262 · posted 2026-12-07
+- Underwriters Laboratories - Data Science Intern (Remote in USA) https://ulse.wd5.myworkdayjobs.com/ulricareers/job/Remote/Summer-2027-Data-Science-Intern---Fire-Safety-Research-Institute_JR1642-1 · posted 2026-12-07
+- Proofpoint - AI Engineer Intern (Sunnyvale, CA) https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/AI-Engineer-Intern_R15099 · posted 2026-12-07
+- Zebra Technologies - Firmware / Software Engineer Intern (Lincolnshire, IL) https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Firmware---Software-Engineer_JR104265 · posted 2026-12-07
+- GE Aerospace - Information Technology Intern (Bromont, QC, Canada) https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Bromont/Stagiaire-Informatique_R5044222-1 · posted 2026-12-07
+- Proofpoint - Software Engineer Intern (Toronto, ON, Canada, Pittsburgh, PA, Draper, UT) https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Draper-UT/Software-Engineer-Intern_R15093 · posted 2026-12-07
+- Torch Technologies - Systems Engineer/Analyst - Air & Missile Defense (Huntsville, AL) https://starfish.wd501.myworkdayjobs.com/Careers/job/Huntsville-AL/Systems-Engineer-Analyst--Air---Missile-Defense-_R2208-1 · posted 2026-11-17
+- Pure Storage - Software Engineer - Hyperscale CI and Testfleet Support (Santa Clara, CA) https://job-boards.greenhouse.io/purestorage/jobs/8442717 · posted 2026-12-07
+- Deluxe - Associate Data Engineer (Atlanta, GA) https://deluxe.wd5.myworkdayjobs.com/en-US/USA_CAN/job/Atlanta-GA-USA/Data-Engineer---Associate_261401WD · posted 2026-12-07
+- Apple - Home Energy Software Engineer (Cupertino, CA) https://jobs.apple.com/en-us/details/200693245 · posted 2026-12-07
