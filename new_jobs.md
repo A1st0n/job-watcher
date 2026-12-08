@@ -6466,3 +6466,31 @@
 - Honeywell - Cyber Security Intern – Identity & Access Management (IAM) (Phoenix, AZ, United States) https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/158455 · posted 2026-12-08
 - Scout AI - Embedded Software Engineer Intern (Summer 2027) (Sunnyvale, CA) https://jobs.ashbyhq.com/scout-ai/58cb9e6d-c026-4318-8f0f-4f34ca159292 · posted 2026-12-08
 - Geoprobe Systems - Software Development Intern (Salina, KS) https://apply.workable.com/geoprobe/j/C17B5D6E69/apply · posted 2026-12-08
+- Lucid Motors - IT AI Engineering Intern (Newark, CA) https://lucidmotors.com/careers/search/5290776007?gh_jid=5290776007 · posted 2026-12-08
+- Williams International - Full Stack Developer Intern (Pontiac, MI) https://recruiting.ultipro.com/WIL1006WI/JobBoard/b5d9d0d6-a149-4636-95d5-8dfede315cab/OpportunityDetail?opportunityId=85f3c1c1-2222-4aad-913e-782cf9c14ef5 · posted 2026-12-08
+- Western Digital - HDD Test Engineer Intern (San Jose, CA) https://jobs.smartrecruiters.com/WesternDigital/744000166076864 · posted 2026-12-08
+- University of Nevada, Reno - Junior Web Developer Intern - Student Worker (Reno, NV) https://nshe.wd1.myworkdayjobs.com/UNR-external/job/University-of-Nevada-Reno---Main-Campus/Student-Worker---Junior-Web-Developer_R0154512 · posted 2026-12-08
+- The American Housing Corporation - Software Engineering Intern (Austin, TX) https://jobs.ashbyhq.com/american-housing/b74655eb-0ac4-4603-8fbc-557b14247c9b/application?embed=true · posted 2026-12-08
+- Trimble - Software Engineer Intern (Dayton, OH) https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---OH-Dayton/Software-Engineering-Intern_R58745 · posted 2026-12-08
+- Keysight Technologies - AI and Business Analytics Intern (Santa Rosa, CA) https://jobs.keysight.com/jobs/58523?icims=1&lang=en-us · posted 2026-12-08
+- ViaSat - Software Engineer Intern (California, San Jose, CA, Carlsbad, CA, NYC) https://careers.viasat.com/jobs/12557?icims=1&lang=en-us · posted 2026-12-08
+- Viavi Solutions - Software Engineer Intern (Indianapolis, IN) https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Indianapolis-IN-USA/Summer-Intern--Software-Engineer--Full-Time-_260005464 · posted 2026-12-08
+- Leidos - Site Reliability Engineering Metrics Analyst Intern (United States) https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Metrics-Analyst_R-00197653 · posted 2026-12-08
+- Amazon - Software Engineer Intern (SF) https://amazon.jobs/en/jobs/10622149/software-engineering-intern · posted 2026-12-08
+- Boston Scientific - Software Engineer Intern (Arden Hills, MN) https://bostonscientific.eightfold.ai/careers/job/563602813542891 · posted 2026-12-08
+- Booz Allen - Corporate Growth AI & Data Intelligence Intern (McLean, VA) https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/Corporate-Growth-AI---Data-Intelligence-Intern_R0254911 · posted 2026-12-08
+- Barclays - Customer and Digital Data Scientist Intern (Glasgow, UK) https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Glasgow-Campus/XMLNAME-2027-Customer-and-Digital---Data-Science-Summer-Internship-Programme-Glasgow_JR-0000129291 · posted 2026-12-08
+- Leidos - Data Engineer Intern (Fort Belvoir, VA) https://leidos.wd5.myworkdayjobs.com/External/job/Fort-Belvoir-VA/Data-Engineer-Intern_R-00198704 · posted 2026-12-08
+- iTradeNetwork - AI/ML Software Engineer (Oakland, CA) https://www.itradenetwork.com/jobs/5290252008?gh_jid=5290252008 · posted 2026-07-09
+- Iowa State University - Software Developer 1 (Ames, IA) https://isu.wd1.myworkdayjobs.com/IowaStateJobs/job/Ames-IA/Software-Developer-I_R20356 · posted 2026-12-08
+- KLA - Associate Test Engineer (Milpitas, CA) https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Associate-Test-Engineer_2644180 · posted 2026-12-08
+- NextEra Energy - Associate Data Scientist (Plantation, FL) https://jobs.nexteraenergy.com/job/Plantation-Associate-Data-Scientist-FL-33317/1456892200/?ats=successfactors · posted 2026-12-08
+- Quantum Space - Flight Software Engineer 1 (Rockville, MD, Hawthorne, CA, Tulsa, OK) https://job-boards.greenhouse.io/quantumspacellc/jobs/4538878009 · posted 2026-12-08
+- Intuit - Software Engineer 1 - Distributed Tracing Platform (San Diego, CA) https://jobs.intuit.com/job/san-diego/software-engineer-1-distributed-tracing-platform/27595/104349906048 · posted 2026-12-08
+- Microsoft - Software Engineer (Annapolis Junction, MD, Redmond, WA, Reston, VA) https://apply.careers.microsoft.com/careers/job/1970393557113820 · posted 2026-12-08
+- T-Mobile - Associate Software Engineer (Frisco, TX, Bellevue, WA) https://tmobile.wd1.myworkdayjobs.com/contractorconversion/job/Bellevue-Washington/Associate-Engineer--Software_REQ383432 · posted 2026-12-08
+- Motorola Solutions - Entry Level Software Engineer (Chicago, IL, Schaumburg, IL) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Entry-level-software-engineer_R70668 · posted 2026-12-08
+- Little Caesars Enterprises - Applied AI Engineer 1 (Detroit, MI) https://ilitch.wd5.myworkdayjobs.com/lc/job/Detroit-MI/Applied-AI-Engineer-I_R9639 · posted 2026-12-08
+- Peraton - Software Engineer Associate (Herndon, VA) https://careers-peraton.icims.com/jobs/182597/job?mobile=true&needsRedirect=false · posted 2026-12-08
+- Datalab USA - Programmer Analyst - Marketing Analytics - Entry-level data scientist (Germantown, MD) https://jobs.lever.co/datalabusa/bcbca84c-35b2-4d7d-aa9b-e3a0405e8cf3/apply · posted 2026-12-08
+- Booz Allen - Systems Engineer (Honolulu, HI, Annapolis Junction, MD, Colorado Springs, CO, McLean, VA, Rome, NY, Panama City, FL, Charleston, SC, Atlanta, GA, Huntsville, AL, San Diego, CA, El Segundo, CA) https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/University--Systems-Engineer_R0252176 · posted 2026-12-08
