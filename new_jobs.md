@@ -6402,3 +6402,5 @@
 - Bosch - [Internship] AI & Automation Intern (Thu Duc City) https://jobs.smartrecruiters.com/BoschGroup/744000165900459 · posted 2026-12-08
 - ByteDance - Software Engineer Intern - Infrastructure Distributed Storage (San Jose, CA) https://jobs.bytedance.com/en/position/7714139341548554501/detail · posted 2026-12-08
 - DHI Group - Associate Software Engineer (Des Moines, IA, Remote in USA, Denver, CO) https://job-boards.greenhouse.io/dhigroupinc/jobs/8227807003 · posted 2026-12-07
+- Lockheed Martin - IT Intern (Virtual Two, VA) https://lockheedmartin.eightfold.ai/careers/job/996478360365 · posted 2026-12-07
+- Grant PUD - Software Developer Engineer 1 (Ephrata, WA) https://recruiting2.ultipro.com/PUB1006PUBL/JobBoard/ab2dad24-7911-4792-a444-fc8e7f128834/OpportunityDetail?opportunityId=862c32fa-32ef-4785-b454-0bd70a996338 · posted 2026-12-08
