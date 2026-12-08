@@ -6426,3 +6426,12 @@
 - MongoDB - 2027 - AI and People Transformation Intern, NYC (New York City) https://www.mongodb.com/careers/job/?gh_jid=8462940 · posted 2026-12-08
 - Rolls-Royce - Junior Machine Learning Engineer (Indianapolis, IN) https://rollsroyce.wd3.myworkdayjobs.com/Intern_Graduate/job/Indianapolis/Junior-Machine-Learning-Engineering_JR6160142 · posted 2026-09-14
 - Silna Health - AI Deployment Analyst (NYC) https://jobs.ashbyhq.com/silnahealth.com/c851be4c-3216-4880-abe9-68da78bbed11/application?embed=true · posted 2026-12-08
+- Axcelis Technologies - Data Scientist Co-op (Beverly, MA) https://axcelis.wd1.myworkdayjobs.com/axcelis/job/Beverly-MA/Data-Scientist-Co-op_12184 · posted 2026-12-08
+- National Life - Data Science Intern - Summer 2027 (Montpelier, VT, Addison, TX) https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4489020009 · posted 2026-12-08
+- Medpace - Software Development Co-op (Cincinnati, OH) https://careers.medpace.com/jobs/14082?icims=1&lang=en-us · posted 2026-12-08
+- OCLC - Software Engineer Intern (Dublin, OH) https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003996 · posted 2026-12-08
+- Innovative Defense Technologies - AI Software Engineer Intern (Mt Laurel Township, NJ, Arlington County, Arlington, VA) https://idtus.pinpointhq.com/en/postings/fd4036d0-0fe6-48d7-bdc5-fae2764ed960?ats=pinpointhq · posted 2026-12-08
+- Innovative Defense Technologies - Tactical Software Engineer Intern (Mt Laurel Township, NJ) https://idtus.pinpointhq.com/en/postings/2fa23021-c1b0-454c-9db3-23a6312a8ff4?ats=pinpointhq · posted 2026-12-08
+- Chubb - Business Data Scientist (London, UK) https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/39199 · posted 2026-12-08
+- Amdocs - Graduate Software Engineer - Java - Linux (Brampton, ON, Canada) https://amdocs.eightfold.ai/careers/job/563431015330968 · posted 2026-12-08
+- RTX - Software Engineer 1 (Cedar Rapids, IA) https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-105--400-Collins-Rd-NE--BLDG-105/Software-Engineer-I--Onsite-_01874693 · posted 2026-12-08
