@@ -6409,3 +6409,8 @@
 - Bosch - [QMM] Quality Assurance Admin Intern (Power BI) (Ho Chi Minh) https://jobs.smartrecruiters.com/BoschGroup/744000165912789 · posted 2026-12-08
 - Bosch - Hardware Internship for High Perform Computing Platform (6-month Internship) (Ho Chi Minh) https://jobs.smartrecruiters.com/BoschGroup/744000165912679 · posted 2026-12-08
 - Intel - AI Software Engineer Intern (PRC, Shanghai) https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shanghai/AI-Software-Engineer-Intern_JR0289837 · posted 2026-12-08
+- Bosch - AI Engineer Intern (6-month fulltime Internship) (Ho Chi Minh) https://jobs.smartrecruiters.com/BoschGroup/744000165920789 · posted 2026-12-08
+- Samsung - Generative AI Software Engineer Intern (San Jose, CA) https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003 · posted 2026-12-08
+- Ocado Group - Software Engineering Graduate (London, UK, Hatfield, UK, Welwyn Garden City, UK) https://job-boards.eu.greenhouse.io/ocadograduate/jobs/5025637101 · posted 2026-11-03
+- Ocado Group - Hardware Engineering Graduate - Robotics & Automation (Hatfield, UK) https://job-boards.eu.greenhouse.io/ocadograduate/jobs/5040997101 · posted 2026-11-18
+- Dell Technologies - Software Engineer 1 (Hopkinton, MA) https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/297772 · posted 2026-12-08
