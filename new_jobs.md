@@ -6435,3 +6435,11 @@
 - Chubb - Business Data Scientist (London, UK) https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/39199 · posted 2026-12-08
 - Amdocs - Graduate Software Engineer - Java - Linux (Brampton, ON, Canada) https://amdocs.eightfold.ai/careers/job/563431015330968 · posted 2026-12-08
 - RTX - Software Engineer 1 (Cedar Rapids, IA) https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-105--400-Collins-Rd-NE--BLDG-105/Software-Engineer-I--Onsite-_01874693 · posted 2026-12-08
+- Intel - Data Science and Analytics Graduate Intern New 2027 (US, Oregon, Hillsboro) https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Data-Science-and-Analytics-Graduate-Intern-New-2027_JR0287857 · posted 2026-12-08
+- Lockheed Martin - Systems Engineer (System Safety) - Intern (King of Prussia, PA) https://lockheedmartin.eightfold.ai/careers/job/996477968678 · posted 2026-12-08
+- Accenture - Internship - Intelligent Infrastructure Services () https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Brussels/Internship---Intelligent-Infrastructure-Services_R00380382 · posted 2026-12-08
+- Intel - Data Science and Analytics Graduate Intern (Hillsboro, OR) https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/Data-Science-and-Analytics-Graduate-Intern-New-2027_JR0287857 · posted 2026-12-08
+- Marmon Holdings - AI Development Intern - Data Services (Chicago, IL) https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460-1 · posted 2026-12-08
+- Iowa State University - Software Developer 1 (Ames, IA) https://isu.wd1.myworkdayjobs.com/IowaStateJobs/job/Ames-IA/Software-Developer-I_R20304 · posted 2026-12-08
+- Finastra - Associate AI Engineer (Atlanta, GA) https://finastra.wd3.myworkdayjobs.com/FINC/job/Atlanta/Associate-AI-Engineer_REQ1226_0038595 · posted 2026-12-08
+- Nike - Software Engineer 1 (Beaverton, OR) https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-97294 · posted 2026-12-08
