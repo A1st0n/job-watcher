@@ -6424,3 +6424,5 @@
 - DXC - Junior Fullstack Developer (BGR - SOFIA) https://dxctechnology.wd1.myworkdayjobs.com/dxcjobs/job/BGR---SOFIA/Junior-Fullstack-Developer_51592792 · posted 2026-11-09
 - Leidos - Java Software Engineer (San Diego, CA) https://leidos.wd5.myworkdayjobs.com/External/job/San-Diego-CA/Java-Software-Engineer_R-00196797 · posted 2026-11-12
 - MongoDB - 2027 - AI and People Transformation Intern, NYC (New York City) https://www.mongodb.com/careers/job/?gh_jid=8462940 · posted 2026-12-08
+- Rolls-Royce - Junior Machine Learning Engineer (Indianapolis, IN) https://rollsroyce.wd3.myworkdayjobs.com/Intern_Graduate/job/Indianapolis/Junior-Machine-Learning-Engineering_JR6160142 · posted 2026-09-14
+- Silna Health - AI Deployment Analyst (NYC) https://jobs.ashbyhq.com/silnahealth.com/c851be4c-3216-4880-abe9-68da78bbed11/application?embed=true · posted 2026-12-08
