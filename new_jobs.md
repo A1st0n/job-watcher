@@ -6459,3 +6459,5 @@
 - Northrop Grumman - 2027 Associate Software Systems Engineer / Software Systems Engineer - Huntsville AL (United States-Alabama-Huntsville) https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Alabama-Huntsville/XMLNAME-2027-Associate-Software-Systems-Engineer---Software-Systems-Engineer---Huntsville-AL_R10263338 · posted 2026-12-08
 - Leidos - Data Engineer Intern (Fort Belvoir, VA) https://leidos.wd5.myworkdayjobs.com/External/job/Fort-Belvoir-VA/Data-Engineer-Intern_R-00198704 · posted 2026-12-08
 - Waymo - 2027 Summer Intern, BS/MS, Machine Learning Engineer (Mountain View, California) https://careers.withwaymo.com/jobs?gh_jid=8464008 · posted 2026-12-08
+- USAA - Data Scientist III (Entry Level) - Pricing & Product Analytics (7 Locations) https://usaa.wd1.myworkdayjobs.com/USAAJOBSWD/job/San-Antonio-Home-Office-I/Data-Scientist-III--Entry-Level----Pricing---Product-Analytics_R0122982 · posted 2026-12-08
+- Mercury - Software Engineering Intern - Summer 2027 (New York, NY or San Francisco, CA) https://job-boards.greenhouse.io/mercury/jobs/6284031004 · posted 2026-12-08
