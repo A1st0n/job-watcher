@@ -6599,3 +6599,4 @@
 - Amazon - Robotics - Software Development Engineer Intern (Toronto, Ontario, CAN) https://www.amazon.jobs/en/jobs/10489593/robotics-software-development-engineer-intern · posted 2026-11-02
 - Analog Devices - Manufacturing Test Engineering Intern (US, MA, Chelmsford, Alpha) https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Chelmsford-Alpha/Manufacturing-Test-Engineering-Intern_R269924 · posted 2026-12-09
 - Motorola Solutions - Software Engineer Co-op (Gatineau, Canada) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Gatineau-Canada/Software-Engineer-Co-op_R71169 · posted 2026-12-09
+- RTX - Systems Engineer I - AVI MIL FMS/DAS - Onsite (US-IA-CEDAR RAPIDS-182 ~ 1100 Cimmie Ave Ne ~ BLDG 182) https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-IA-CEDAR-RAPIDS-182--1100-Cimmie-Ave-Ne--BLDG-182/Systems-Engineer-I---AVI-MIL-FMS-DAS---Onsite_01872244 · posted 2026-12-09
