@@ -6579,3 +6579,8 @@
 - AAA Club Alliance - Entry Level Data Scientist (Costa Mesa, CA) https://ace.wd5.myworkdayjobs.com/careers/job/Costa-Mesa-CA/Entry-Level-Data-Scientist_JR202640731 · posted 2026-12-09
 - Intelliguard - Full-Stack Software Engineer (Columbus, OH) https://ats.rippling.com/intelliguard/jobs/0ab880d4-8285-4c96-aaaf-ac3190746c6c · posted 2026-12-09
 - Intelliguard - Front-End Developer (Columbus, OH) https://ats.rippling.com/intelliguard/jobs/b79c546a-bd49-4a90-b666-7ca4948272cb · posted 2026-12-09
+- S&P Global - Engineer I, Software Development (Toronto, CAN) https://spgi.wd5.myworkdayjobs.com/Spgi_Careers/job/Toronto-CAN/Engineer-I--Software-Development_332917-1 · posted 2026-12-09
+- Persona AI - Machine Learning Intern - Manipulation (Houston, TX) https://jobs.ashbyhq.com/persona.ai/ed9a7425-9798-471e-b46a-fefd59570630/application?embed=true · posted 2026-07-31
+- Salesforce - AI Builder New Grad - Emerging Talent (SF, Chicago, IL, NYC) https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/AI-Builder--Emerging-Talent_JR370378-1 · posted 2026-12-09
+- TD Bank - Associate Software Engineer (Toronto, ON, Canada) https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Associate-Software-Engineer_R_1526649 · posted 2026-12-09
+- Life Fitness - Software Engineer 1 (Schaumburg, IL) https://lifefitness.wd1.myworkdayjobs.com/searchLFN/job/Schaumburg-IL/Software-Engineer-I_JR-025378 · posted 2026-12-09
