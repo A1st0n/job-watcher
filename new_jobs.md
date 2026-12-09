@@ -6525,3 +6525,6 @@
 - Procter & Gamble - Hair Care Technical Methods Data Engineer (Mason, OH) https://pg.wd5.myworkdayjobs.com/1000/job/MASON-BUS-AND-INNOVATION-CTR/Hair-Care-Technical-Methods-Data-Engineer--PhD_R000162440 · posted 2026-12-08
 - RTX - Software Engineer 1 - Mission Systems (Fullerton, CA) https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CA-FULLERTON-675--1801-Hughes-Dr--BLDG-675/Software-Engineer-I--Mission-Systems--Onsite-_01893685 · posted 2026-12-08
 - Peraton - Software Engineer (Herndon, VA) https://peraton.jibeapply.com/jobs/182597?icims=1&lang=en-us · posted 2026-12-08
+- Micron - Intern- Data Scientist (Fab 10A, Singapore) https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern--Data-Scientist_JR118293 · posted 2026-12-09
+- The Aerospace Corporation - Computer Science/Data Engineering Intern - Datacentric Platforms and Architectures Department - Information Systems and Cyber Division (El Segundo, CA) https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Computer-Science-Data-Engineering-Grad-Intern_R017436 · posted 2026-12-08
+- Samsung Research America - Machine Learning Research Engineer Intern - AI Agent Security (Mountain View, CA) https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971522002 · posted 2026-12-09
