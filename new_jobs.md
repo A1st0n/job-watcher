@@ -6587,3 +6587,4 @@
 - Booz Allen - University - 2027 Summer Games Systems Engineer Intern - Ft. Walton Beach, FL (Fort Walton Beach, FL) https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Fort-Walton-Beach-FL/University---2027-Summer-Games-Systems-Engineer-Intern---Ft-Walton-Beach--FL_R0254672 · posted 2026-12-09
 - Oracle - Software Engineer - fresh graduate (PRAGUE, Czech Republic) https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353319 · posted 2026-12-08
 - Leidos - Software Engineering Intern (Lawton, OK) https://leidos.wd5.myworkdayjobs.com/External/job/Lawton-OK/Software-Engineering-Intern_R-00198836 · posted 2026-12-09
+- Chaos Industries - Hardware Systems Engineer Intern (El Segundo, CA) https://job-boards.greenhouse.io/chaosindustries/jobs/5306893007 · posted 2026-11-24
