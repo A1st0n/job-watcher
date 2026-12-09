@@ -6566,3 +6566,16 @@
 - Salesforce - AI Builder New Grad - Emerging Talent (SF, Chicago, IL, NYC) https://salesforce.wd12.myworkdayjobs.com/Futureforce_NewGradRoles/job/California---San-Francisco/AI-Builder--Emerging-Talent_JR370378 · posted 2026-12-09
 - WPP Media - Associate Data Engineer - Data Engineering (London, UK) https://job-boards.greenhouse.io/wppmedia/jobs/5482994008 · posted 2026-12-09
 - Apple - Early Career CAD Automation Engineer - Design Verification (London, UK, Cambridge, UK, St Albans, UK) https://jobs.apple.com/en-us/details/200698713 · posted 2026-12-09
+- Nvidia - Systems Infrastructure Software Engineer - New College Graduate 2027 (China, Shanghai) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Systems-Infrastructure-Software-Engineer---New-College-Graduate-2027_JR2030291 · posted 2026-12-09
+- Nvidia - System Software Engineer,  Web Applications - New College Grad 2027 (China, Shanghai) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/System-Software-Engineer---Web-Applications---New-College-Grad-2027_JR2030462 · posted 2026-12-09
+- Rivian - UIUC Research Park Intern - ML AI Motor Controls Algorithm (Champaign, Illinois) https://us-careers-rivian.icims.com/jobs/40046/login · posted 2026-12-09
+- Bosch - Scalable Firmware Update Systems Intern (Pittsburgh, PA) https://jobs.smartrecruiters.com/BoschGroup/744000166268159 · posted 2026-12-09
+- Boston Dynamics - Platform Mechanical Engineer Intern (Waltham Office (POST)) https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Platform-Mechanical-Engineer-Intern_R3497
+- Abbott - Internship IT (Ireland - Longford) https://abbott.wd5.myworkdayjobs.com/AbbottCareers/job/Ireland---Longford/Internship-IT_31169434 · posted 2026-12-09
+- Booz Allen - Systems Engineer Intern (Fort Walton Beach, FL) https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Fort-Walton-Beach-FL/University---2027-Summer-Games-Systems-Engineer-Intern---Ft-Walton-Beach--FL_R0254672 · posted 2026-12-09
+- QTS - Software Product Development Intern (Ashburn, VA) https://qtsdatacenters.wd5.myworkdayjobs.com/qts/job/US-VA-Ashburn-3-DC2/Summer-2027-Internship--Software-Product-Development-Team_R2026-2684 · posted 2026-12-09
+- Systems Planning and Analysis - Full Stack AI Developer Intern (Alexandria, VA) https://spa.jibeapply.com/jobs/25121?icims=1&lang=en-us · posted 2026-12-09
+- OCLC - Software Engineer Intern (Dublin, OH) https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003995 · posted 2026-12-09
+- AAA Club Alliance - Entry Level Data Scientist (Costa Mesa, CA) https://ace.wd5.myworkdayjobs.com/careers/job/Costa-Mesa-CA/Entry-Level-Data-Scientist_JR202640731 · posted 2026-12-09
+- Intelliguard - Full-Stack Software Engineer (Columbus, OH) https://ats.rippling.com/intelliguard/jobs/0ab880d4-8285-4c96-aaaf-ac3190746c6c · posted 2026-12-09
+- Intelliguard - Front-End Developer (Columbus, OH) https://ats.rippling.com/intelliguard/jobs/b79c546a-bd49-4a90-b666-7ca4948272cb · posted 2026-12-09
