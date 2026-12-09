@@ -6528,3 +6528,7 @@
 - Micron - Intern- Data Scientist (Fab 10A, Singapore) https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern--Data-Scientist_JR118293 · posted 2026-12-09
 - The Aerospace Corporation - Computer Science/Data Engineering Intern - Datacentric Platforms and Architectures Department - Information Systems and Cyber Division (El Segundo, CA) https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Computer-Science-Data-Engineering-Grad-Intern_R017436 · posted 2026-12-08
 - Samsung Research America - Machine Learning Research Engineer Intern - AI Agent Security (Mountain View, CA) https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971522002 · posted 2026-12-09
+- RosaicLabs - AI Accelerator RTL Microarchitecture/Design Engineer (Remote in India, Austin, TX, Santa Clara, CA) https://jobs.lever.co/rosaiclabs/261df0f6-b4c6-4711-a5ee-a0bb67bcb840/apply · posted 2026-10-28
+- Allocator - Agentic AI Developer (London, UK) https://allocator.bamboohr.com/careers/67/ · posted 2026-12-09
+- Applied Materials - Systems Engineer 2 (Santa Clara, CA) https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Systems-Engineer-II_R2632499 · posted 2026-12-08
+- NewsBreak - Data Infrastructure Engineer New Grad (Mountain View, CA) https://job-boards.greenhouse.io/newsbreak/jobs/4735078006 · posted 2026-12-09
