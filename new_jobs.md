@@ -6519,3 +6519,9 @@
 - Wolters Kluwer - AI Software Engineer (Babylon, NY) https://wk.wd3.myworkdayjobs.com/en-US/External/job/USA---Babylon-NY/AI-Software-Engineer_R0060906 · posted 2026-12-08
 - CTG - Junior Software Developer (Dallas, TX, Virginia) https://careers.ctg.com/jobs/20643?icims=1&lang=en-us · posted 2026-12-08
 - MetroStar - Associate Software Engineer (Reston, VA) https://metrostar.com/job-post/?gh_jid=8228702003 · posted 2026-12-08
+- Generac - Software Engineer Co-op (Toronto, ON, Canada) https://generac.wd5.myworkdayjobs.com/en-US/external/job/Toronto-Canada/Software-Engineer-co-op_JR19063 · posted 2026-12-08
+- NVIDIA - Product Management MBA Intern - Gaming - Content Creation And PC AI (Canada, Santa Clara, CA, United States) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2029334 · posted 2026-12-08
+- GEICO - TDP Software and AI Intern (Palo Alto, CA, NYC, Bethesda, MD) https://geico.wd1.myworkdayjobs.com/en-US/External/job/Bethesda-MD/TDP-Software-and-AI-Internship_R0067024 · posted 2026-12-08
+- Procter & Gamble - Hair Care Technical Methods Data Engineer (Mason, OH) https://pg.wd5.myworkdayjobs.com/1000/job/MASON-BUS-AND-INNOVATION-CTR/Hair-Care-Technical-Methods-Data-Engineer--PhD_R000162440 · posted 2026-12-08
+- RTX - Software Engineer 1 - Mission Systems (Fullerton, CA) https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CA-FULLERTON-675--1801-Hughes-Dr--BLDG-675/Software-Engineer-I--Mission-Systems--Onsite-_01893685 · posted 2026-12-08
+- Peraton - Software Engineer (Herndon, VA) https://peraton.jibeapply.com/jobs/182597?icims=1&lang=en-us · posted 2026-12-08
