@@ -6537,3 +6537,4 @@
 - Nvidia - Research Intern, Robotics - 2027 (Singapore, Pasir Panjang) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Singapore-Pasir-Panjang/Research-Intern--Robotics---2027_JR2031197 · posted 2026-12-09
 - Motorola Solutions - Software Engineer (Fresh Graduate) (Penang, Malaysia) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Penang-Malaysia/Software-Engineer--Fresh-Graduate-_R71410 · posted 2026-12-09
 - Emerson - Cloud Software Engineering Intern (Austin, TX, United States) https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008995 · posted 2026-12-09
+- Cisco - Junior Software Engineer – System QA (Bangalore, India) https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Bangalore-India/Junior-Software-Engineer---System-QA_2032542-1 · posted 2026-12-09
