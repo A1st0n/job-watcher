@@ -6543,3 +6543,6 @@
 - Emerson Electric - Cloud Software Engineer Intern (Austin, TX) https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008995 · posted 2026-12-09
 - ByteDance - Software Engineer Graduate - GPU Resource Efficiency (San Jose, CA) https://jobs.bytedance.com/en/position/7717152533458979125/detail · posted 2026-12-09
 - Amgen - Undergrad Intern - Commercial Data Science (India - Hyderabad) https://amgen.wd1.myworkdayjobs.com/Careers/job/India---Hyderabad/Undergrad-Intern---Commercial-Data-Science_R-263913 · posted 2026-12-09
+- Oracle - Software Engineer - fresh graduate (BRNO, Czech Republic) https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353317 · posted 2026-12-08
+- Lockheed Martin - Cyber Security Intern (Cherry Hill, NJ) https://lockheedmartin.eightfold.ai/careers/job/996478009368 · posted 2026-12-09
+- Lockheed Martin - Software Engineer- Intern (King of Prussia, PA) https://lockheedmartin.eightfold.ai/careers/job/996477912245 · posted 2026-12-08
