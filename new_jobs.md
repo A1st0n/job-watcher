@@ -6552,3 +6552,5 @@
 - Ema - AI Resident (SF) https://jobs.ashbyhq.com/ema/0b289403-c2a2-4544-b244-5e9e042af883/application?embed=true · posted 2026-08-01
 - Astera Labs - Platform Software Diagnostics Engineer (San Jose, CA) https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4724097005 · posted 2026-12-07
 - Ema - Software Engineer - Machine Learning (Vancouver, BC, Canada) https://jobs.ashbyhq.com/ema/85fe8e2a-c480-4a3b-8f31-ef231ad21f8c/application?embed=true · posted 2026-09-22
+- Keysight Technologies - Software Engineer Placement Intern (Paignton, UK, Daventry, UK) https://jobs.keysight.com/jobs/58786?icims=1&lang=en-us · posted 2026-11-26
+- Javelin Global Commodities - Software Engineering Intern (London, UK) https://apply.workable.com/javelin-global-commodities/j/E8A0DF125D/apply · posted 2026-12-09
