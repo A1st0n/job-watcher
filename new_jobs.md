@@ -6542,3 +6542,4 @@
 - EPRI - Energy Supply Student Internship: Data Analytics and Data Science Intern (Remote in USA, Charlotte, NC) https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Energy-Supply-Student-Internship--Data-Analytics-and-Data-Science--_REQ-4209 · posted 2026-12-09
 - Emerson Electric - Cloud Software Engineer Intern (Austin, TX) https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008995 · posted 2026-12-09
 - ByteDance - Software Engineer Graduate - GPU Resource Efficiency (San Jose, CA) https://jobs.bytedance.com/en/position/7717152533458979125/detail · posted 2026-12-09
+- Amgen - Undergrad Intern - Commercial Data Science (India - Hyderabad) https://amgen.wd1.myworkdayjobs.com/Careers/job/India---Hyderabad/Undergrad-Intern---Commercial-Data-Science_R-263913 · posted 2026-12-09
