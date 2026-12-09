@@ -6536,3 +6536,4 @@
 - Centene - 2027 IT Assurance Analyst Intern (Undergraduate) (Remote-MO) https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/XMLNAME-2027-IT-Assurance-Analyst-Intern--Undergraduate-_1667727-1 · posted 2026-12-09
 - Nvidia - Research Intern, Robotics - 2027 (Singapore, Pasir Panjang) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Singapore-Pasir-Panjang/Research-Intern--Robotics---2027_JR2031197 · posted 2026-12-09
 - Motorola Solutions - Software Engineer (Fresh Graduate) (Penang, Malaysia) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Penang-Malaysia/Software-Engineer--Fresh-Graduate-_R71410 · posted 2026-12-09
+- Emerson - Cloud Software Engineering Intern (Austin, TX, United States) https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008995 · posted 2026-12-09
