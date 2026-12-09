@@ -6596,3 +6596,6 @@
 - Marvell - Legal AI Enablement Intern, BS/BA - Summer 2027 (Santa Clara, CA) https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Legal-Operations-Intern--BS-BA---Summer-2027_2605582-1 · posted 2026-12-09
 - SAIC - Junior Network Cybersecurity Analyst (Remote Work, TX, United States) https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2619893 · posted 2026-12-09
 - Lucid - Intern, IT Salesforce Engineering, Summer 2027 (Newark, CA) https://lucidmotors.com/careers/search/5290774007?gh_jid=5290774007 · posted 2026-12-09
+- Amazon - Robotics - Software Development Engineer Intern (Toronto, Ontario, CAN) https://www.amazon.jobs/en/jobs/10489593/robotics-software-development-engineer-intern · posted 2026-11-02
+- Analog Devices - Manufacturing Test Engineering Intern (US, MA, Chelmsford, Alpha) https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Chelmsford-Alpha/Manufacturing-Test-Engineering-Intern_R269924 · posted 2026-12-09
+- Motorola Solutions - Software Engineer Co-op (Gatineau, Canada) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Gatineau-Canada/Software-Engineer-Co-op_R71169 · posted 2026-12-09
