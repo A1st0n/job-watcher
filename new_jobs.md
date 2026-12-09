@@ -6594,3 +6594,5 @@
 - Motorola Solutions - Edge AI Engineering Intern (Summer 2027) (Plantation, FL) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Edge-AI-Engineering-Intern--Summer-2027-_R71568 · posted 2026-12-09
 - Motorola Solutions - Audio Software Engineering Intern (Summer 2027) (Plantation, FL) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Audio-Software-Engineering-Intern--Summer-2027-_R71567 · posted 2026-12-09
 - Marvell - Legal AI Enablement Intern, BS/BA - Summer 2027 (Santa Clara, CA) https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Legal-Operations-Intern--BS-BA---Summer-2027_2605582-1 · posted 2026-12-09
+- SAIC - Junior Network Cybersecurity Analyst (Remote Work, TX, United States) https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2619893 · posted 2026-12-09
+- Lucid - Intern, IT Salesforce Engineering, Summer 2027 (Newark, CA) https://lucidmotors.com/careers/search/5290774007?gh_jid=5290774007 · posted 2026-12-09
