@@ -6589,3 +6589,8 @@
 - Leidos - Software Engineering Intern (Lawton, OK) https://leidos.wd5.myworkdayjobs.com/External/job/Lawton-OK/Software-Engineering-Intern_R-00198836 · posted 2026-12-09
 - Chaos Industries - Hardware Systems Engineer Intern (El Segundo, CA) https://job-boards.greenhouse.io/chaosindustries/jobs/5306893007 · posted 2026-11-24
 - Waymo - 2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation (Mountain View, California, United States) https://careers.withwaymo.com/jobs?gh_jid=8465430 · posted 2026-12-09
+- Amazon - Forward Deployed Engineer, AWS SDE Early Career - (US Gov Cleared) 2027 (Arlington, Virginia, USA) https://www.amazon.jobs/en/jobs/10624864/forward-deployed-engineer-aws-sde-early-career-us-gov-cleared-2027 · posted 2026-12-09
+- Amazon - Forward Deployed Engineer, AWS SDE Early Career (US) 2027 (New York, New York, USA) https://www.amazon.jobs/en/jobs/10624863/forward-deployed-engineer-aws-sde-early-career-us-2027 · posted 2026-12-09
+- Motorola Solutions - Edge AI Engineering Intern (Summer 2027) (Plantation, FL) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Edge-AI-Engineering-Intern--Summer-2027-_R71568 · posted 2026-12-09
+- Motorola Solutions - Audio Software Engineering Intern (Summer 2027) (Plantation, FL) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Audio-Software-Engineering-Intern--Summer-2027-_R71567 · posted 2026-12-09
+- Marvell - Legal AI Enablement Intern, BS/BA - Summer 2027 (Santa Clara, CA) https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Legal-Operations-Intern--BS-BA---Summer-2027_2605582-1 · posted 2026-12-09
