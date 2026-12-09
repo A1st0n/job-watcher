@@ -6588,3 +6588,4 @@
 - Oracle - Software Engineer - fresh graduate (PRAGUE, Czech Republic) https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353319 · posted 2026-12-08
 - Leidos - Software Engineering Intern (Lawton, OK) https://leidos.wd5.myworkdayjobs.com/External/job/Lawton-OK/Software-Engineering-Intern_R-00198836 · posted 2026-12-09
 - Chaos Industries - Hardware Systems Engineer Intern (El Segundo, CA) https://job-boards.greenhouse.io/chaosindustries/jobs/5306893007 · posted 2026-11-24
+- Waymo - 2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation (Mountain View, California, United States) https://careers.withwaymo.com/jobs?gh_jid=8465430 · posted 2026-12-09
