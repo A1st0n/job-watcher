@@ -6558,3 +6558,11 @@
 - Motorola Solutions - QA Analyst Intern (Brazil Remote Work) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Brazil-Remote-Work/QA-Analyst-Intern_R69315 · posted 2026-12-09
 - Global Payments - Infrastructure Operations Internship (DUBLIN, , IRELAND) https://tsys.wd1.myworkdayjobs.com/Tsys/job/DUBLIN--IRELAND/Infrastructure-Operations-Internship_R0078258 · posted 2026-12-09
 - Microchip Technology - Junior Embedded Software Engineer (Whiteley, UK) https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/United-Kingdom---Whiteley/Junior-Embedded-Software-Engineer_R5160-26-1 · posted 2026-12-09
+- HP - AI Lab - Junior Machine Learning Engineer (Sant Cugat del Valles, Barcelona, Spain) https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/AI-Lab---Junior-Machine-Learning-Engineer_3151000-2 · posted 2026-12-09
+- Caterpillar - 2027 Summer Corporate Intern - Autonomy & Intelligent Systems Engineering (AISE) (4 Locations) https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Irving-Texas/XMLNAME-2027-Summer-Corporate-Intern---Autonomy---Intelligent-Systems-Engineering--AISE-_R0000409025-1 · posted 2026-12-09
+- Multiverse Computing - Machine Learning Engineer Intern (Toronto, ON, Canada) https://multiversecomputing.teamtailor.com/jobs/8861826-machine-learning-engineer-intern?ats=teamtailor · posted 2026-12-09
+- Schneider Electric - Firmware/Software Engineer Intern (Cedar Rapids, IA) https://se.jibeapply.com/jobs/145214?icims=1&lang=en-us · posted 2026-12-09
+- BDO Canada - Data, Analytics & AI Consultant (Toronto, ON, Canada) https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Consultant--Data--Analytics---AI_JR7209 · posted 2026-10-14
+- Salesforce - AI Builder New Grad - Emerging Talent (SF, Chicago, IL, NYC) https://salesforce.wd12.myworkdayjobs.com/Futureforce_NewGradRoles/job/California---San-Francisco/AI-Builder--Emerging-Talent_JR370378 · posted 2026-12-09
+- WPP Media - Associate Data Engineer - Data Engineering (London, UK) https://job-boards.greenhouse.io/wppmedia/jobs/5482994008 · posted 2026-12-09
+- Apple - Early Career CAD Automation Engineer - Design Verification (London, UK, Cambridge, UK, St Albans, UK) https://jobs.apple.com/en-us/details/200698713 · posted 2026-12-09
