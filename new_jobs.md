@@ -6494,3 +6494,28 @@
 - Peraton - Software Engineer Associate (Herndon, VA) https://careers-peraton.icims.com/jobs/182597/job?mobile=true&needsRedirect=false · posted 2026-12-08
 - Datalab USA - Programmer Analyst - Marketing Analytics - Entry-level data scientist (Germantown, MD) https://jobs.lever.co/datalabusa/bcbca84c-35b2-4d7d-aa9b-e3a0405e8cf3/apply · posted 2026-12-08
 - Booz Allen - Systems Engineer (Honolulu, HI, Annapolis Junction, MD, Colorado Springs, CO, McLean, VA, Rome, NY, Panama City, FL, Charleston, SC, Atlanta, GA, Huntsville, AL, San Diego, CA, El Segundo, CA) https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/University--Systems-Engineer_R0252176 · posted 2026-12-08
+- Baxter International - Data Science Intern (Round Lake, IL) https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Round-Lake-Illinois/Intern---Data-Science_JR-214618-1 · posted 2026-12-08
+- The Aerospace Corporation - Data Engineer Intern (Chantilly, VA) https://aero.wd5.myworkdayjobs.com/external/job/Chantilly-VA/XMLNAME-2027-Data-Engineer-Undergrad-Intern_R017396 · posted 2026-12-08
+- L3Harris Technologies - Software/Cloud Engineer Intern (Melbourne, FL) https://jobs.l3harris.com/job/Melbourne-Intern,-SoftwareCloud-Engineer-FL-32919/1456927300/?ats=successfactors · posted 2026-12-08
+- Mercury - Software Engineer Intern (SF, NYC) https://job-boards.greenhouse.io/mercury/jobs/6284031004 · posted 2026-12-08
+- Tesla - Software Engineer Intern - Engineering Automation Software Engineer - Vehicle Engineering (Palo Alto, CA, Fremont, CA, California) https://www.tesla.com/careers/search/job/291577 · posted 2026-12-08
+- T-Mobile - Software Engineer Intern (Frisco, TX) https://tmobile.wd1.myworkdayjobs.com/External/job/Frisco-Texas/Summer-2027-Software-Engineering-Internship_REQ383602 · posted 2026-12-08
+- Smartsheet - Software Engineering Intern - Knowledge Graph Team (Bellevue, WA) https://job-boards.greenhouse.io/smartsheetjobads/jobs/8464329 · posted 2026-12-08
+- Securian Financial Group - Data Engineering Apprentice - Application Development (St Paul, MN) https://hq.wd12.myworkdayjobs.com/Securian_External/job/Saint-Paul-MN-Campus/Apprentice_R-011099 · posted 2026-12-08
+- T-Mobile - Software Engineering Intern (Frisco, TX, Overland Park, KS) https://tmobile.wd1.myworkdayjobs.com/External/job/Frisco-Texas/Summer-2027-Software-Engineering-Internship_REQ382319 · posted 2026-12-08
+- Tesla - Firmware Engineer Intern - New Programs Engineering (Fremont, CA) https://www.tesla.com/careers/search/job/291785 · posted 2026-12-08
+- Uhaul - Software Development Intern (Phoenix, AZ) https://uhaul.wd1.myworkdayjobs.com/UhaulJobs/job/Phoenix-Arizona/Software-Development-Spring-Internship_R261023 · posted 2026-12-08
+- HRL Laboratories - GNC Embedded Software Engineer Intern Co-op (Malibu, CA) https://jobs.lever.co/dodmg/c83a4640-9804-4c03-9964-f148665318c4/apply · posted 2026-12-08
+- Scout AI - Embedded Software Engineer Intern (Sunnyvale, CA) https://jobs.ashbyhq.com/scout-ai/58cb9e6d-c026-4318-8f0f-4f34ca159292/application?embed=true · posted 2026-12-08
+- Absci - AI Research Intern - Antibody Design (NYC) https://jobs.ashbyhq.com/absci/aa2f2821-3aac-473f-8a69-bc29aef8c4f7/application?embed=true · posted 2026-12-08
+- Persona AI - Machine Learning Engineer 1 (Houston, TX) https://jobs.ashbyhq.com/persona.ai/1835440e-bd08-4c06-a0f5-4865017c7376/application?embed=true · posted 2026-12-08
+- FanDuel - Software Engineer (Atlanta, GA) https://boards.greenhouse.io/embed/job_app?token=8430228 · posted 2026-12-08
+- USAA - Data Scientist 3 Entry Level - Pricing & Product Analytics (Remote in USA) https://usaa.wd1.myworkdayjobs.com/en-US/USAAJOBSWD/job/San-Antonio-Home-Office-I/Data-Scientist-III--Entry-Level----Pricing---Product-Analytics_R0122982 · posted 2026-12-08
+- Amdocs - Graduate Software Engineer - Java/Linux (Brampton, ON, Canada) https://amdocs.eightfold.ai/careers/job/563431015331019 · posted 2026-12-08
+- Northrop Grumman - Associate Software Systems Engineer / Software Systems Engineer (Huntsville, AL) https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Alabama-Huntsville/XMLNAME-2027-Associate-Software-Systems-Engineer---Software-Systems-Engineer---Huntsville-AL_R10263338 · posted 2026-12-08
+- GRVTY - Junior Software Engineer (Sterling, VA, Denver, CO) https://job-boards.greenhouse.io/grvty/jobs/4540894009 · posted 2026-12-08
+- Pathward - Software Engineer 1 (Remote in USA) https://job-boards.greenhouse.io/pathward/jobs/6275418004 · posted 2026-12-08
+- Rocket Lab Corporation - Flight Software Engineer 1 (Littleton, CO) https://job-boards.greenhouse.io/rocketlab/jobs/7785980003 · posted 2026-12-08
+- Wolters Kluwer - AI Software Engineer (Babylon, NY) https://wk.wd3.myworkdayjobs.com/en-US/External/job/USA---Babylon-NY/AI-Software-Engineer_R0060906 · posted 2026-12-08
+- CTG - Junior Software Developer (Dallas, TX, Virginia) https://careers.ctg.com/jobs/20643?icims=1&lang=en-us · posted 2026-12-08
+- MetroStar - Associate Software Engineer (Reston, VA) https://metrostar.com/job-post/?gh_jid=8228702003 · posted 2026-12-08
