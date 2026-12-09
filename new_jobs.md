@@ -6546,3 +6546,6 @@
 - Oracle - Software Engineer - fresh graduate (BRNO, Czech Republic) https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353317 · posted 2026-12-08
 - Lockheed Martin - Cyber Security Intern (Cherry Hill, NJ) https://lockheedmartin.eightfold.ai/careers/job/996478009368 · posted 2026-12-09
 - Lockheed Martin - Software Engineer- Intern (King of Prussia, PA) https://lockheedmartin.eightfold.ai/careers/job/996477912245 · posted 2026-12-08
+- PA Consulting - Digital Apprentice - Software Development (London, UK) https://jobs.smartrecruiters.com/PAConsulting/744000166156579 · posted 2026-11-05
+- Keyrock - Innovation Quant Developer Intern - DeFi/Corporate Development (London, UK, Brussels, Belgium) https://jobs.ashbyhq.com/keyrock/d2d0a311-b102-4fda-b537-1a8e926b55c7/application?embed=true · posted 2026-10-29
+- Aechelon Technology - Associate Platform Engineer (South SF) https://job-boards.greenhouse.io/aechelontechnology/jobs/5407414008 · posted 2026-09-04
