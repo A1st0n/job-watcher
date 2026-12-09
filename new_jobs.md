@@ -6549,3 +6549,6 @@
 - PA Consulting - Digital Apprentice - Software Development (London, UK) https://jobs.smartrecruiters.com/PAConsulting/744000166156579 · posted 2026-11-05
 - Keyrock - Innovation Quant Developer Intern - DeFi/Corporate Development (London, UK, Brussels, Belgium) https://jobs.ashbyhq.com/keyrock/d2d0a311-b102-4fda-b537-1a8e926b55c7/application?embed=true · posted 2026-10-29
 - Aechelon Technology - Associate Platform Engineer (South SF) https://job-boards.greenhouse.io/aechelontechnology/jobs/5407414008 · posted 2026-09-04
+- Ema - AI Resident (SF) https://jobs.ashbyhq.com/ema/0b289403-c2a2-4544-b244-5e9e042af883/application?embed=true · posted 2026-08-01
+- Astera Labs - Platform Software Diagnostics Engineer (San Jose, CA) https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4724097005 · posted 2026-12-07
+- Ema - Software Engineer - Machine Learning (Vancouver, BC, Canada) https://jobs.ashbyhq.com/ema/85fe8e2a-c480-4a3b-8f31-ef231ad21f8c/application?embed=true · posted 2026-09-22
