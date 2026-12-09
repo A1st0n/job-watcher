@@ -6554,3 +6554,4 @@
 - Ema - Software Engineer - Machine Learning (Vancouver, BC, Canada) https://jobs.ashbyhq.com/ema/85fe8e2a-c480-4a3b-8f31-ef231ad21f8c/application?embed=true · posted 2026-09-22
 - Keysight Technologies - Software Engineer Placement Intern (Paignton, UK, Daventry, UK) https://jobs.keysight.com/jobs/58786?icims=1&lang=en-us · posted 2026-11-26
 - Javelin Global Commodities - Software Engineering Intern (London, UK) https://apply.workable.com/javelin-global-commodities/j/E8A0DF125D/apply · posted 2026-12-09
+- BlackLine - Associate AI Developer - FinOps Platform (Pleasanton, CA) https://blackline.wd108.myworkdayjobs.com/BlackLineCareers/job/Pleasanton/FinOps-Engineer--Cost-Analytics---Platform_001579 · posted 2026-10-05
