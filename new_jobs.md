@@ -6534,3 +6534,4 @@
 - NewsBreak - Data Infrastructure Engineer New Grad (Mountain View, CA) https://job-boards.greenhouse.io/newsbreak/jobs/4735078006 · posted 2026-12-09
 - ASML - System Integration and Test Engineer (San Diego, CA) https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/System-Integration-and-Test-Engineer_J-00360247 · posted 2026-12-08
 - Centene - 2027 IT Assurance Analyst Intern (Undergraduate) (Remote-MO) https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/XMLNAME-2027-IT-Assurance-Analyst-Intern--Undergraduate-_1667727-1 · posted 2026-12-09
+- Nvidia - Research Intern, Robotics - 2027 (Singapore, Pasir Panjang) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Singapore-Pasir-Panjang/Research-Intern--Robotics---2027_JR2031197 · posted 2026-12-09
