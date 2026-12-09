@@ -6539,3 +6539,4 @@
 - Emerson - Cloud Software Engineering Intern (Austin, TX, United States) https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008995 · posted 2026-12-09
 - Cisco - Junior Software Engineer – System QA (Bangalore, India) https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Bangalore-India/Junior-Software-Engineer---System-QA_2032542-1 · posted 2026-12-09
 - Cisco - Junior Software Engineer – System QA (Bangalore, India) https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Bangalore-India/Junior-Software-Engineer---System-QA_2032491-1 · posted 2026-12-09
+- EPRI - Energy Supply Student Internship: Data Analytics and Data Science Intern (Remote in USA, Charlotte, NC) https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Energy-Supply-Student-Internship--Data-Analytics-and-Data-Science--_REQ-4209 · posted 2026-12-09
