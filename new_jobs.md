@@ -6533,3 +6533,4 @@
 - Applied Materials - Systems Engineer 2 (Santa Clara, CA) https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Systems-Engineer-II_R2632499 · posted 2026-12-08
 - NewsBreak - Data Infrastructure Engineer New Grad (Mountain View, CA) https://job-boards.greenhouse.io/newsbreak/jobs/4735078006 · posted 2026-12-09
 - ASML - System Integration and Test Engineer (San Diego, CA) https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/System-Integration-and-Test-Engineer_J-00360247 · posted 2026-12-08
+- Centene - 2027 IT Assurance Analyst Intern (Undergraduate) (Remote-MO) https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/XMLNAME-2027-IT-Assurance-Analyst-Intern--Undergraduate-_1667727-1 · posted 2026-12-09
