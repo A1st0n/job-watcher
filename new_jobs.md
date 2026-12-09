@@ -6600,3 +6600,31 @@
 - Analog Devices - Manufacturing Test Engineering Intern (US, MA, Chelmsford, Alpha) https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Chelmsford-Alpha/Manufacturing-Test-Engineering-Intern_R269924 · posted 2026-12-09
 - Motorola Solutions - Software Engineer Co-op (Gatineau, Canada) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Gatineau-Canada/Software-Engineer-Co-op_R71169 · posted 2026-12-09
 - RTX - Systems Engineer I - AVI MIL FMS/DAS - Onsite (US-IA-CEDAR RAPIDS-182 ~ 1100 Cimmie Ave Ne ~ BLDG 182) https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-IA-CEDAR-RAPIDS-182--1100-Cimmie-Ave-Ne--BLDG-182/Systems-Engineer-I---AVI-MIL-FMS-DAS---Onsite_01872244 · posted 2026-12-09
+- Cisco - Software Engineer Full Stack Backend I (Intern) – United States (2 Locations) https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Fulton-Maryland-US/Software-Engineer-Full-Stack-Backend-I--Intern----United-States_2033710 · posted 2026-12-09
+- Booz Allen - University, 2027 Summer Games Software Developer Intern - McLean, VA (McLean, VA) https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/University--2027-Summer-Games-Software-Developer-Intern---McLean--VA_R0255033 · posted 2026-12-09
+- Accenture - Data and AI Engineer - Junior () https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Ebene/Data-and-AI-Engineer---Junior_R00332685 · posted 2026-12-09
+- Booz Allen - Software Developer Intern (McLean, VA) https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/University--2027-Summer-Games-Software-Developer-Intern---McLean--VA_R0255033 · posted 2026-12-09
+- Amazon - Robotics Software Development Engineer Intern (Toronto, ON, Canada) https://amazon.jobs/en/jobs/10489593/robotics-software-development-engineer-intern · posted 2026-12-09
+- CHAOS Industries - Hardware Systems Engineer Intern (El Segundo, CA) https://job-boards.greenhouse.io/chaosindustries/jobs/5306893007 · posted 2026-11-24
+- Magna - AI & Business Process Improvement Intern (Highland Park, MI) https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Highland-Park-Michigan-US/AI---Business-Process-Improvement-Intern_R00273270 · posted 2026-12-09
+- Goaly - AI Research Scientist Intern (Palo Alto, CA) https://jobs.ashbyhq.com/goaly/4d3afb75-c653-4064-94c8-3c12b2259363/application?embed=true · posted 2026-12-09
+- Goaly - Applied AI Engineer Intern (Palo Alto, CA) https://jobs.ashbyhq.com/goaly/6839db90-003c-4d0c-811a-f1bfebca53db/application?embed=true · posted 2026-12-09
+- iCapital Network - AI Intern (NYC) https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958792002 · posted 2026-12-09
+- Hypercubic - Software Engineer Intern - Backend (SF) https://jobs.ashbyhq.com/hypercubic/3eccd189-8e95-4279-abf5-b790534fca2f/application?embed=true · posted 2026-12-09
+- Rivian - Research Park Intern - ML AI Motor Controls Algorithm (Champaign, IL) https://careers.rivian.com/jobs/40046?icims=1&lang=en-us · posted 2026-12-09
+- Roche - RDS Sequencing Network Intern - Sequencing Software Chapter (Santa Clara, CA) https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---RDS-Sequencing-Network---Sequencing-Software-Chapter_202611-129253 · posted 2026-12-09
+- KLA - Systems Engineering Intern (Milpitas, CA) https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Systems-Engineering-Intern_2643794-1 · posted 2026-12-09
+- OCLC - Software Engineer Intern (Dublin, OH) https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Summer-Intern_R0003983 · posted 2026-12-09
+- Marvell - Legal AI Enablement Intern (Santa Clara, CA) https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Legal-Operations-Intern--BS-BA---Summer-2027_2605582 · posted 2026-12-09
+- Samsung Research America - Wireless Connectivity & AI Incubation Research Intern (Plano, TX) https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971836002 · posted 2026-12-09
+- Parasail - Software Engineer New Grad - Forward Deploy (San Mateo, CA) https://jobs.ashbyhq.com/parasail/da595923-4e35-4ba1-875d-383276069cf7/application?embed=true · posted 2026-10-03
+- Global Lending Services - Software Developer (Greenville, SC) https://jobs.lever.co/glsllc/abbe3134-5e75-47f4-b3b8-58ab1cb2ce98/apply · posted 2026-12-09
+- Elanco - Graduate Engineer – AI Enablement & Platform Engineering (Indianapolis, IN) https://elanco.wd5.myworkdayjobs.com/en-US/External_Career/job/Indianapolis-IN/Analyst-Business-Support-IT_R0028231-1 · posted 2026-12-09
+- Amazon - Forward Deployed Engineer - AWS SDE Early Career (Boston, MA, Seattle, WA, East Palo Alto, CA, NYC) https://amazon.jobs/en/jobs/10624863/forward-deployed-engineer-aws-sde-early-career-us-2027 · posted 2026-12-09
+- Amazon - Forward Deployed Engineer – Software Engineer Early Career (Seattle, WA, Arlington County, Arlington, VA) https://amazon.jobs/en/jobs/10624864/forward-deployed-engineer-aws-sde-early-career-us-gov-cleared-2027 · posted 2026-12-09
+- Amazon - Software Development Engineer Apprentice - Military Veterans (Santa Clara, CA) https://amazon.jobs/en/jobs/10625023/software-development-engineer-apprentice-military-veterans · posted 2026-12-09
+- Intel - Software Application Development Engineer (Hillsboro, OR) https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/Software-Application-Development-Engineer_JR0289887 · posted 2026-12-09
+- Qualcomm - Machine Learning Engineer - Model Optimization & Quantization - Machine Learning Engineering (Santa Clara, CA) https://qualcomm.eightfold.ai/careers/job/446720702341 · posted 2026-12-09
+- Formlabs - R&D Reliability/Test Engineer – Entry Level (Somerville, MA) https://careers.formlabs.com/job/8458136/apply/?gh_jid=8458136 · posted 2026-12-07
+- L3Harris Technologies - Engineering Aide / Software Engineering (Orlando, FL) https://jobs.l3harris.com/job/Orlando-Engineering-Aide-Software-Engineering-FL-32819/1457364600/?ats=successfactors · posted 2026-12-09
+- Ncino - Associate Software Engineer - AWS Platform (North Carolina) https://job-boards.greenhouse.io/ncinoinc/jobs/4530620009 · posted 2026-12-09
