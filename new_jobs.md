@@ -6654,3 +6654,14 @@
 - Sinclair - Associate Engineer - Software Development (Seattle, WA) https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17757 · posted 2026-12-09
 - Caterpillar - Physical AI and Construction Autonomy: Robotics - Simulation and Software Engineering (Peoria, IL, Dallas, TX) https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Irving-Texas/Physical-AI-and-Construction-Autonomy--Robotics--Simulation-and-Software-Engineering_R0000409026 · posted 2026-12-09
 - Aiimi - Consultant – Graduate Data Scientist (Milton Keynes, UK) https://aiimi.careers.hibob.com/jobs/f82c0e52-ca3d-4754-b123-a66de72105ba · posted 2026-12-09
+- Cisco - Software Engineer Data & AI I (Intern) – United States (Fulton, Maryland, US) https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Fulton-Maryland-US/Software-Engineer-Data---AI-I--Intern----United-States_2033704 · posted 2026-12-10
+- Lockheed Martin - AI Intern (Virtual Two, NJ) https://lockheedmartin.eightfold.ai/careers/job/996477615737 · posted 2026-12-09
+- KLA - Systems Engineering Intern (Milpitas, CA) https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Systems-Engineering-Intern_2643794 · posted 2026-12-09
+- DFX5 - AI Engineer Intern (Toronto, ON, Canada) https://dfx5hq.bamboohr.com/careers/67/ · posted 2026-12-10
+- DFX5 - AWS Developer Intern (Toronto, ON, Canada) https://dfx5hq.bamboohr.com/careers/69/ · posted 2026-12-10
+- Waymo - Software Engineer Intern - Multiple Teams (Mountain View, CA) https://careers.withwaymo.com/jobs?gh_jid=8465430 · posted 2026-12-09
+- Smartsheet - Software Engineer Intern - Agent Engineering (Bellevue, WA) https://job-boards.greenhouse.io/smartsheetjobads/jobs/8469895 · posted 2026-12-09
+- ViaSat - Full-Stack Software Engineer Intern (Carlsbad, CA) https://careers.viasat.com/jobs/13019?icims=1&lang=en-us · posted 2026-12-09
+- DFX5 - AI Engineer (Alberta, Canada) https://dfx5hq.bamboohr.com/careers/68/ · posted 2026-12-10
+- DFX5 - AWS Developer Entry Level (Alberta, Canada) https://dfx5hq.bamboohr.com/careers/70/ · posted 2026-12-10
+- Western Alliance - Software Engineer 1 (Columbus, OH) https://wd5.myworkdaysite.com/recruiting/westernalliancebank/WAB/job/Columbus-OH/Engineer-I_R14252 · posted 2026-12-09
