@@ -6682,3 +6682,4 @@
 - Amgen - Undergrad Intern Commercial Data Science (India - Hyderabad) https://amgen.wd1.myworkdayjobs.com/Careers/job/India---Hyderabad/Undergrad-Intern-Commercial-Data-Science_R-263911 · posted 2026-12-10
 - OpenSesame - AI Intern (Remote in USA) https://boards.greenhouse.io/opensesame/jobs/8435502 · posted 2026-12-01
 - Ciena - Software Engineer New Grad (Atlanta, GA) https://ciena.wd5.myworkdayjobs.com/Careers/job/Atlanta/Senior-Software-Engineer_R030779 · posted 2026-06-29
+- FanDuel - Software Engineer (Edinburgh, UK) https://boards.greenhouse.io/embed/job_app?token=8468964 · posted 2026-12-10
