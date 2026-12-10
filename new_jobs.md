@@ -6705,3 +6705,5 @@
 - Walmart - Corporate Intern: APD Automation Engineer (Bentonville, AR) https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Bentonville-AR/Summer-2027-Corporate-Intern--APD-Automation-Engineer---Masters_R-2728213 · posted 2026-12-10
 - Universal Health Services - Software Engineer Intern (King of Prussia, PA) https://jobs.uhsinc.com/jobs/399372?icims=1&lang=en-us · posted 2026-12-10
 - Parsons - Software Developer (Fort Meade, MD) https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---MD-Field-Location/Software-Developer_R189505 · posted 2026-12-10
+- Salesforce - Summer 2027 Intern - DevOps Engineer - Security & Government (2 Locations) https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2 · posted 2026-12-10
+- Lockheed Martin - Software Engineer (Simulation) - Intern (Orlando, FL) https://lockheedmartin.eightfold.ai/careers/job/996478289395 · posted 2026-12-10
