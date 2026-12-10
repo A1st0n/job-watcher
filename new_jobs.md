@@ -6666,3 +6666,8 @@
 - DFX5 - AWS Developer Entry Level (Alberta, Canada) https://dfx5hq.bamboohr.com/careers/70/ · posted 2026-12-10
 - Western Alliance - Software Engineer 1 (Columbus, OH) https://wd5.myworkdaysite.com/recruiting/westernalliancebank/WAB/job/Columbus-OH/Engineer-I_R14252 · posted 2026-12-09
 - Intel - Software Solutions Engineering Intern (PRC, Beijing) https://intel.wd1.myworkdayjobs.com/External/job/PRC-Beijing/Software-Solutions-Engineering-Intern_JR0289838 · posted 2026-12-10
+- Intel - AI intern (PRC, Shenzhen) https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shenzhen/AI-intern_JR0289828 · posted 2026-12-10
+- AstraZeneca - Research Assistant Intern - AI Drug Discovery in Preclinical Hematology (Cambridge, MA) https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US---Cambridge-Kendall-SQ---MA/Summer-2027-Research-Assistant---AI-Drug-Discovery-in-Preclinical-Hematology_R-266232 · posted 2026-12-09
+- Mass General Brigham - Digital Research AI Co-op (Somerville, MA) https://massgeneralbrigham.wd1.myworkdayjobs.com/mgbexternal/job/Somerville-MA/Digital-Research-AI-Co-op_RQ4083676 · posted 2026-12-09
+- Crane Co. - Systems Engineering Intern (Lynnwood, WA) https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Systems-Engineering-Intern_JR103033 · posted 2026-12-09
+- Crane Co. - Test Engineer Intern (Lynnwood, WA) https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Test-Engineering-Intern_JR103024 · posted 2026-12-09
