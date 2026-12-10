@@ -6683,3 +6683,4 @@
 - OpenSesame - AI Intern (Remote in USA) https://boards.greenhouse.io/opensesame/jobs/8435502 · posted 2026-12-01
 - Ciena - Software Engineer New Grad (Atlanta, GA) https://ciena.wd5.myworkdayjobs.com/Careers/job/Atlanta/Senior-Software-Engineer_R030779 · posted 2026-06-29
 - FanDuel - Software Engineer (Edinburgh, UK) https://boards.greenhouse.io/embed/job_app?token=8468964 · posted 2026-12-10
+- AgentDynamics - Forward Deployed Software Engineer – Early Career (SF) https://jobs.ashbyhq.com/agentdynamics/b96f5d3b-7c7d-4715-b2c5-bddc32e9f346/application?embed=true · posted 2026-12-10
