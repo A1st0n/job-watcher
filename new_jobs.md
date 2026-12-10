@@ -6716,3 +6716,6 @@
 - RTX - Networking Research Engineer – Summer 2027 Intern (US-MA-CAMBRIDGE-BBN06 ~ 10 & 50 Moulton St ~ MOULTON B6) https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-MA-CAMBRIDGE-BBN06--10--50-Moulton-St--MOULTON-B6/Networking-Research-Engineer---Summer-2027-Intern_01892546 · posted 2026-12-10
 - KLA - Edge AI / Smart Sensors Intern (Ann Arbor, MI) https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Edge-AI---Smart-Sensors-Intern_2643530-1 · posted 2026-12-10
 - Asana - Software Engineer Intern (Reykjavík) https://www.asana.com/jobs/apply/8443434?gh_jid=8443434 · posted 2026-12-10
+- General Dynamics - Summer 2027 Cloud Services Internship (USA VA Chantilly) https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-VA-Chantilly/Summer-2027-Cloud-Services-Internship_RQ233855-1 · posted 2026-12-10
+- General Dynamics - 2027 Summer Intern - Defense Angencies (AI/ML) (USA VA Falls Church) https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-VA-Falls-Church/XMLNAME-2027-Summer-Intern---Defense-Angencies--AI-ML-_RQ230275-3 · posted 2026-12-10
+- neurohire.ai - AI Application Developer (Toronto, ON, Canada) https://apply.workable.com/neurohire-dot-a-i/j/34AE2A6045/apply · posted 2026-12-10
