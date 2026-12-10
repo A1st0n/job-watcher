@@ -6712,3 +6712,4 @@
 - Lockheed Martin - Software Engineering Intern (Archbald, PA) https://lockheedmartin.eightfold.ai/careers/job/996478257928 · posted 2026-12-10
 - HP - Junior Inside Software Sales Specialist (Sant Cugat del Valles, Barcelona, Spain) https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Inside-Sales-Representative_3167611-1 · posted 2026-12-10
 - Visa - Software Engineer, Agentic Developer(Junior level) (US - Denver, CO) https://visa.wd5.myworkdayjobs.com/Visa/job/US---Denver-CO/Software-Engineer--Agentic-Developer_REF090196W · posted 2026-12-10
+- Microsoft - Research Intern - Pathfinding Engineer for Thermo-Mechanical Solutions in Future Server Platforms (United States, Washington, Redmond) https://apply.careers.microsoft.com/careers/job/1970393557132052 · posted 2026-12-09
