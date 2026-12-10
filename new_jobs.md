@@ -6713,3 +6713,6 @@
 - HP - Junior Inside Software Sales Specialist (Sant Cugat del Valles, Barcelona, Spain) https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Inside-Sales-Representative_3167611-1 · posted 2026-12-10
 - Visa - Software Engineer, Agentic Developer(Junior level) (US - Denver, CO) https://visa.wd5.myworkdayjobs.com/Visa/job/US---Denver-CO/Software-Engineer--Agentic-Developer_REF090196W · posted 2026-12-10
 - Microsoft - Research Intern - Pathfinding Engineer for Thermo-Mechanical Solutions in Future Server Platforms (United States, Washington, Redmond) https://apply.careers.microsoft.com/careers/job/1970393557132052 · posted 2026-12-09
+- RTX - Networking Research Engineer – Summer 2027 Intern (US-MA-CAMBRIDGE-BBN06 ~ 10 & 50 Moulton St ~ MOULTON B6) https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-MA-CAMBRIDGE-BBN06--10--50-Moulton-St--MOULTON-B6/Networking-Research-Engineer---Summer-2027-Intern_01892546 · posted 2026-12-10
+- KLA - Edge AI / Smart Sensors Intern (Ann Arbor, MI) https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Edge-AI---Smart-Sensors-Intern_2643530-1 · posted 2026-12-10
+- Asana - Software Engineer Intern (Reykjavík) https://www.asana.com/jobs/apply/8443434?gh_jid=8443434 · posted 2026-12-10
