@@ -6719,3 +6719,5 @@
 - General Dynamics - Summer 2027 Cloud Services Internship (USA VA Chantilly) https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-VA-Chantilly/Summer-2027-Cloud-Services-Internship_RQ233855-1 · posted 2026-12-10
 - General Dynamics - 2027 Summer Intern - Defense Angencies (AI/ML) (USA VA Falls Church) https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-VA-Falls-Church/XMLNAME-2027-Summer-Intern---Defense-Angencies--AI-ML-_RQ230275-3 · posted 2026-12-10
 - neurohire.ai - AI Application Developer (Toronto, ON, Canada) https://apply.workable.com/neurohire-dot-a-i/j/34AE2A6045/apply · posted 2026-12-10
+- HPE - AI Efficiency Intern (San Jose, California, United States of America) https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/San-Jose-California-United-States-of-America/AI-Efficiency-Intern_1216068 · posted 2026-12-10
+- Rockwell Automation - Co-op, Robotics Integration & Development (May - Aug 2027) (Waterloo, Ontario, Canada) https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Waterloo-Ontario-Canada/Co-op--Robotics-Integration---Development--May---Aug-2027-_R26-9443-1 · posted 2026-12-10
