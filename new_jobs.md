@@ -6722,3 +6722,4 @@
 - HPE - AI Efficiency Intern (San Jose, California, United States of America) https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/San-Jose-California-United-States-of-America/AI-Efficiency-Intern_1216068 · posted 2026-12-10
 - Rockwell Automation - Co-op, Robotics Integration & Development (May - Aug 2027) (Waterloo, Ontario, Canada) https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Waterloo-Ontario-Canada/Co-op--Robotics-Integration---Development--May---Aug-2027-_R26-9443-1 · posted 2026-12-10
 - Humble Robotics - Embedded Software Engineer, 2027 Internship (San Francisco) https://jobs.lever.co/humble-robotics/8d1fb5d7-9b07-4fac-8c39-e395dca7f2b3 · posted 2026-10-20
+- RTX - RF Systems Engineer I - (Onsite) (2 Locations) https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-TX-MCKINNEY-513WC--2501-W-University-Dr--WING-C-BLDG/RF-Systems-Engineer-I----Onsite-_01893889 · posted 2026-12-10
