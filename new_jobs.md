@@ -6710,3 +6710,5 @@
 - HP - Junior Inside Software Sales Specialists - Iberia (Sant Cugat del Valles, Barcelona, Spain) https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/GSS-Iberia---Inside-Software-Specialists_3167788-1 · posted 2026-12-10
 - Lockheed Martin - IT Health Digital Solutions / AI Intern (Fort Worth, TX, Orlando, FL, Owego, NY, Littleton, CO, Middlebury, CT, Arlington, VA) https://lockheedmartin.eightfold.ai/careers/job/996477363194 · posted 2026-12-09
 - Lockheed Martin - Software Engineering Intern (Archbald, PA) https://lockheedmartin.eightfold.ai/careers/job/996478257928 · posted 2026-12-10
+- HP - Junior Inside Software Sales Specialist (Sant Cugat del Valles, Barcelona, Spain) https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Inside-Sales-Representative_3167611-1 · posted 2026-12-10
+- Visa - Software Engineer, Agentic Developer(Junior level) (US - Denver, CO) https://visa.wd5.myworkdayjobs.com/Visa/job/US---Denver-CO/Software-Engineer--Agentic-Developer_REF090196W · posted 2026-12-10
