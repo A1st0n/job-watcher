@@ -6686,3 +6686,5 @@
 - AgentDynamics - Forward Deployed Software Engineer – Early Career (SF) https://jobs.ashbyhq.com/agentdynamics/b96f5d3b-7c7d-4715-b2c5-bddc32e9f346/application?embed=true · posted 2026-12-10
 - Honeywell - Intern Bachelors Embedded Eng (Bengaluru, Karnataka, India) https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/163665 · posted 2026-12-10
 - Capital One - Intern, Data Scientist - Summer 2027 (Toronto, ON) https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Data-Scientist---Summer-2027_R1002165-1 · posted 2026-12-10
+- Walmart - Summer 2027 Corporate Intern: APD Automation Engineer - Masters (Bentonville, AR) https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Bentonville-AR/Summer-2027-Corporate-Intern--APD-Automation-Engineer---Masters_R-2728213 · posted 2026-12-10
+- Motorola Solutions - 2027 Summer Internship - Embedded Software (Schaumburg, IL) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Summer-Intern---Embedded-Software_R71553 · posted 2026-12-10
