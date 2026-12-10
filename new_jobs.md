@@ -6676,3 +6676,4 @@
 - Oracle - Application Software Engineer 1 (United States) https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351466 · posted 2026-12-10
 - Bosch - Internship - SAP Developer (JS, Java, ABAP, Fiori, BTP) (Ho Chi Minh city) https://jobs.smartrecruiters.com/BoschGroup/744000166370299 · posted 2026-12-10
 - Northrop Grumman - 2027 Systems Engineering Intern – Apopka FL (United States-Florida-Apopka) https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Florida-Apopka/XMLNAME-2027-Systems-Engineering-Intern---Apopka-FL_R10263128-1 · posted 2026-12-10
+- Bosch -  Internship 2027,PS-GH/ENG5-TH Test & Software Engineer (R&D Engineering Laboratory) (Hemaraj Eastern Seaboard Industrial Estate, RAYONG) https://jobs.smartrecruiters.com/BoschGroup/744000166377818 · posted 2026-12-10
