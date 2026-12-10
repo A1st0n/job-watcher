@@ -6681,3 +6681,4 @@
 - L3Harris Technologies - Associate Systems Integration and Test Engineering (Waco, TX) https://jobs.l3harris.com/job/Waco-Associate,-Systems-Integration-&-Test-Engineering-TX-76705/1451380100/?ats=successfactors · posted 2026-11-17
 - Amgen - Undergrad Intern Commercial Data Science (India - Hyderabad) https://amgen.wd1.myworkdayjobs.com/Careers/job/India---Hyderabad/Undergrad-Intern-Commercial-Data-Science_R-263911 · posted 2026-12-10
 - OpenSesame - AI Intern (Remote in USA) https://boards.greenhouse.io/opensesame/jobs/8435502 · posted 2026-12-01
+- Ciena - Software Engineer New Grad (Atlanta, GA) https://ciena.wd5.myworkdayjobs.com/Careers/job/Atlanta/Senior-Software-Engineer_R030779 · posted 2026-06-29
