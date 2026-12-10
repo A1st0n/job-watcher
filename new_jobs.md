@@ -6628,3 +6628,29 @@
 - Formlabs - R&D Reliability/Test Engineer – Entry Level (Somerville, MA) https://careers.formlabs.com/job/8458136/apply/?gh_jid=8458136 · posted 2026-12-07
 - L3Harris Technologies - Engineering Aide / Software Engineering (Orlando, FL) https://jobs.l3harris.com/job/Orlando-Engineering-Aide-Software-Engineering-FL-32819/1457364600/?ats=successfactors · posted 2026-12-09
 - Ncino - Associate Software Engineer - AWS Platform (North Carolina) https://job-boards.greenhouse.io/ncinoinc/jobs/4530620009 · posted 2026-12-09
+- Axon - Software Engineer Intern (Boston, MA, Seattle, WA) https://job-boards.greenhouse.io/axontalentcommunity/jobs/7837133003 · posted 2026-08-07
+- The Aerospace Corporation - Machine Learning Engineering Intern (Colorado Springs, CO, El Segundo, CA) https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Machine-Learning-Engineering-Graduate-Intern_R016432 · posted 2026-09-09
+- The Aerospace Corporation - Machine Learning Engineer Intern (Chantilly, VA, El Segundo, CA) https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Machine-Learning-Engineer-Undergrad-Intern_R016667 · posted 2026-09-21
+- Bayesian Health - Data Science Intern (Remote in USA) https://jobs.ashbyhq.com/bayesianhealth/4fc0701b-2fd3-4ee0-b39a-04c15e93b269/application?embed=true · posted 2026-12-09
+- Motorola Solutions - Edge AI Engineer Intern (Plantation, FL) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Edge-AI-Engineering-Intern--Summer-2027-_R71568 · posted 2026-12-09
+- Leidos - Software Engineer Intern (Lawton, OK) https://leidos.wd5.myworkdayjobs.com/External/job/Lawton-OK/Software-Engineering-Intern_R-00198836 · posted 2026-12-09
+- Motorola Solutions - Software Engineer Co-op (Gatineau, QC, Canada) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Gatineau-Canada/Software-Engineer-Co-op_R71169 · posted 2026-12-09
+- Motorola Solutions - Audio Software Engineering Intern (Plantation, FL) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Audio-Software-Engineering-Intern--Summer-2027-_R71567 · posted 2026-12-09
+- Blackberry - Marketing AI & Automation Student Developer Intern (Waterloo, ON, Canada) https://bb.wd3.myworkdayjobs.com/Student/job/Waterloo-Ontario/Marketing-AI---Automation-Student-Developer---Winter-Term_20260344 · posted 2026-12-09
+- Halyard - AI Operator Co-op (Toronto, ON, Canada) https://halyard.bamboohr.com/careers/171/ · posted 2026-12-09
+- Marvell - Legal AI Enablement Intern (Santa Clara, CA) https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Legal-Operations-Intern--BS-BA---Summer-2027_2605582-1 · posted 2026-12-09
+- Caterpillar - Corporate Intern - Autonomy & Intelligent Systems Engineering (SF, Irving, TX, Tucson, AZ, Illinois) https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Irving-Texas/XMLNAME-2027-Summer-Corporate-Intern---Autonomy---Intelligent-Systems-Engineering--AISE-_R0000409025-1 · posted 2026-12-09
+- Bose - Audio Machine Learning Research Intern - Summer 2027 (Framingham, MA) https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29446 · posted 2026-12-09
+- TD Bank - Data Science Intern/Co-op (Toronto, ON, Canada) https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/TD-Terrace---160-Front-Street-West-Corporate-Toronto-Ontario/AI2-Data-Science-Intern-Co-op--SUMMER-2027-_R_1508772 · posted 2026-12-09
+- Keysight Technologies - Machine Learning Engineer Intern (Loveland, CO, Santa Rosa, CA) https://jobs.keysight.com/jobs/60402?icims=1&lang=en-us · posted 2026-12-09
+- M.C. Dean - Software Engineer Intern (Tysons, VA) https://careers.mcdean.com/jobs/35389?icims=1&lang=en-us · posted 2026-12-09
+- Redapt - Artificial Intelligence Intern - AI (Las Vegas, NV) https://job-boards.greenhouse.io/redapt/jobs/5507059008 · posted 2026-12-09
+- Forward Networks - AI Engineering Intern (Santa Clara, CA) https://job-boards.greenhouse.io/forwardnetworks/jobs/8228732003 · posted 2026-12-09
+- Forward Networks - Software Engineer Intern - Java - Apps Team (Santa Clara, CA) https://job-boards.greenhouse.io/forwardnetworks/jobs/8228746003 · posted 2026-12-09
+- General Dynamics Mission Systems - Software Intern Engineer for Crypto and Cross Domain Solutions (Scottsdale, AZ) https://careers-gdms.icims.com/jobs/88302/job?mobile=true&needsRedirect=false · posted 2026-12-09
+- General Dynamics Mission Systems - Software Engineer Intern (Dedham, MA) https://careers-gdms.icims.com/jobs/88962/job?mobile=true&needsRedirect=false · posted 2026-12-09
+- nLIGHT - Software Engineer Intern (Camas, WA) https://jobs.jobvite.com/nlight/job/ozLbBfwQ?nl=1&nl=1&fr=false · posted 2026-12-09
+- Amentum - Entry Level Software Engineer (Fredericksburg, VA, Dahlgren, VA) https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0148259 · posted 2026-07-06
+- Sinclair - Associate Engineer - Software Development (Seattle, WA) https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17757 · posted 2026-12-09
+- Caterpillar - Physical AI and Construction Autonomy: Robotics - Simulation and Software Engineering (Peoria, IL, Dallas, TX) https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Irving-Texas/Physical-AI-and-Construction-Autonomy--Robotics--Simulation-and-Software-Engineering_R0000409026 · posted 2026-12-09
+- Aiimi - Consultant – Graduate Data Scientist (Milton Keynes, UK) https://aiimi.careers.hibob.com/jobs/f82c0e52-ca3d-4754-b123-a66de72105ba · posted 2026-12-09
