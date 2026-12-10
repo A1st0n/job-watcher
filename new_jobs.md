@@ -6674,3 +6674,4 @@
 - KLA - Systems Engineering Intern (Milpitas, CA) https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Systems-Engineering-Intern_2643794-1 · posted 2026-12-10
 - UntilLabs - Robotics & Software Intern (United States) https://jobs.lever.co/until/b4d67737-7062-458d-8fa9-96faef5f320c/apply · posted 2026-12-10
 - Oracle - Application Software Engineer 1 (United States) https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351466 · posted 2026-12-10
+- Bosch - Internship - SAP Developer (JS, Java, ABAP, Fiori, BTP) (Ho Chi Minh city) https://jobs.smartrecruiters.com/BoschGroup/744000166370299 · posted 2026-12-10
