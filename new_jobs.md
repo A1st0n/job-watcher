@@ -6688,3 +6688,7 @@
 - Capital One - Intern, Data Scientist - Summer 2027 (Toronto, ON) https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Data-Scientist---Summer-2027_R1002165-1 · posted 2026-12-10
 - Walmart - Summer 2027 Corporate Intern: APD Automation Engineer - Masters (Bentonville, AR) https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Bentonville-AR/Summer-2027-Corporate-Intern--APD-Automation-Engineer---Masters_R-2728213 · posted 2026-12-10
 - Motorola Solutions - 2027 Summer Internship - Embedded Software (Schaumburg, IL) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Summer-Intern---Embedded-Software_R71553 · posted 2026-12-10
+- Johnson Controls - Software Engineering Intern (Glendale-Wisconsin-United States of America) https://jci.wd5.myworkdayjobs.com/Jci/job/Glendale-Wisconsin-United-States-of-America/Software-Engineering-Intern_WD30287196 · posted 2026-12-10
+- KLA - Edge AI / Smart Sensors Intern (Ann Arbor, MI) https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Edge-AI---Smart-Sensors-Intern_2643530 · posted 2026-12-10
+- Kaluza - Software Engineer 1-2 - C2 Pipeline (Bristol, UK) https://jobs.ashbyhq.com/kaluza/79cbd3bd-f8c5-42ba-9594-f9dca20c1934/application?embed=true · posted 2026-12-10
+- Redly Games - Unreal Gameplay Developer - Mobile Game (Remote in UK) https://jobs.ashbyhq.com/redlygames/c26d3b00-aabc-4d9b-a28a-50085ad303a9/application?embed=true · posted 2026-12-10
