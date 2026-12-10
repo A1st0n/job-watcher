@@ -6671,3 +6671,5 @@
 - Mass General Brigham - Digital Research AI Co-op (Somerville, MA) https://massgeneralbrigham.wd1.myworkdayjobs.com/mgbexternal/job/Somerville-MA/Digital-Research-AI-Co-op_RQ4083676 · posted 2026-12-09
 - Crane Co. - Systems Engineering Intern (Lynnwood, WA) https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Systems-Engineering-Intern_JR103033 · posted 2026-12-09
 - Crane Co. - Test Engineer Intern (Lynnwood, WA) https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Test-Engineering-Intern_JR103024 · posted 2026-12-09
+- KLA - Systems Engineering Intern (Milpitas, CA) https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Systems-Engineering-Intern_2643794-1 · posted 2026-12-10
+- UntilLabs - Robotics & Software Intern (United States) https://jobs.lever.co/until/b4d67737-7062-458d-8fa9-96faef5f320c/apply · posted 2026-12-10
