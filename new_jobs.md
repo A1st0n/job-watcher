@@ -6692,3 +6692,11 @@
 - KLA - Edge AI / Smart Sensors Intern (Ann Arbor, MI) https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Edge-AI---Smart-Sensors-Intern_2643530 · posted 2026-12-10
 - Kaluza - Software Engineer 1-2 - C2 Pipeline (Bristol, UK) https://jobs.ashbyhq.com/kaluza/79cbd3bd-f8c5-42ba-9594-f9dca20c1934/application?embed=true · posted 2026-12-10
 - Redly Games - Unreal Gameplay Developer - Mobile Game (Remote in UK) https://jobs.ashbyhq.com/redlygames/c26d3b00-aabc-4d9b-a28a-50085ad303a9/application?embed=true · posted 2026-12-10
+- Texas Instruments - Analog IC Design (AI/ML) Engineering Intern (Dallas, TX, United States) https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020320 · posted 2026-12-10
+- Capital One - Data Scientist Intern (Toronto, ON, Canada) https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Data-Scientist---Summer-2027_R1002165-1 · posted 2026-10-05
+- Johnson Controls - Software Engineer Intern (Glendale, WI) https://jci.wd5.myworkdayjobs.com/JCI/job/Glendale-Wisconsin-United-States-of-America/Software-Engineering-Intern_WD30287196 · posted 2026-12-10
+- Draper - Software Engineering Intern (Cambridge, MA) https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Software-Engineering-Intern--Summer-2027-_JR003218-1 · posted 2026-12-10
+- ClearEdge - Software Engineer Intern - Artificial Intelligence/Machine Learning (Annapolis Junction, MD) https://jobs.lever.co/clearedge/7e922129-1aa9-4ef9-a92e-e65c0971fb98/apply · posted 2026-12-10
+- United Educators - Data Scientist Intern (Bethesda, MD) https://www.ue.org/about-ue/careers/job-openings?gh_jid=5323026007 · posted 2026-12-10
+- Royal Bank of Canada - Wealth Management Technology/Developer Intern (Toronto, ON, Canada, Vancouver, BC, Canada) https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Technology-Developer--4-16-months-_R-0000194752 · posted 2026-12-10
+- Visionist - Applied AI Engineer (Columbia, MD) https://jobs.jobvite.com/visionist/job/oGHbBfwT?nl=1&nl=1&fr=false · posted 2026-12-10
