@@ -6700,3 +6700,8 @@
 - United Educators - Data Scientist Intern (Bethesda, MD) https://www.ue.org/about-ue/careers/job-openings?gh_jid=5323026007 · posted 2026-12-10
 - Royal Bank of Canada - Wealth Management Technology/Developer Intern (Toronto, ON, Canada, Vancouver, BC, Canada) https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Technology-Developer--4-16-months-_R-0000194752 · posted 2026-12-10
 - Visionist - Applied AI Engineer (Columbia, MD) https://jobs.jobvite.com/visionist/job/oGHbBfwT?nl=1&nl=1&fr=false · posted 2026-12-10
+- Leidos - Software Engineering Intern (Huntsville, AL) https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Software-Engineering-Intern_R-00198842 · posted 2026-12-10
+- Motorola Solutions - Embedded Software Intern (Schaumburg, IL) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Summer-Intern---Embedded-Software_R71553 · posted 2026-12-10
+- Walmart - Corporate Intern: APD Automation Engineer (Bentonville, AR) https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Bentonville-AR/Summer-2027-Corporate-Intern--APD-Automation-Engineer---Masters_R-2728213 · posted 2026-12-10
+- Universal Health Services - Software Engineer Intern (King of Prussia, PA) https://jobs.uhsinc.com/jobs/399372?icims=1&lang=en-us · posted 2026-12-10
+- Parsons - Software Developer (Fort Meade, MD) https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---MD-Field-Location/Software-Developer_R189505 · posted 2026-12-10
