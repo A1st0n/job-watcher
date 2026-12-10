@@ -6665,3 +6665,4 @@
 - DFX5 - AI Engineer (Alberta, Canada) https://dfx5hq.bamboohr.com/careers/68/ · posted 2026-12-10
 - DFX5 - AWS Developer Entry Level (Alberta, Canada) https://dfx5hq.bamboohr.com/careers/70/ · posted 2026-12-10
 - Western Alliance - Software Engineer 1 (Columbus, OH) https://wd5.myworkdaysite.com/recruiting/westernalliancebank/WAB/job/Columbus-OH/Engineer-I_R14252 · posted 2026-12-09
+- Intel - Software Solutions Engineering Intern (PRC, Beijing) https://intel.wd1.myworkdayjobs.com/External/job/PRC-Beijing/Software-Solutions-Engineering-Intern_JR0289838 · posted 2026-12-10
