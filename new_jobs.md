@@ -6685,3 +6685,4 @@
 - FanDuel - Software Engineer (Edinburgh, UK) https://boards.greenhouse.io/embed/job_app?token=8468964 · posted 2026-12-10
 - AgentDynamics - Forward Deployed Software Engineer – Early Career (SF) https://jobs.ashbyhq.com/agentdynamics/b96f5d3b-7c7d-4715-b2c5-bddc32e9f346/application?embed=true · posted 2026-12-10
 - Honeywell - Intern Bachelors Embedded Eng (Bengaluru, Karnataka, India) https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/163665 · posted 2026-12-10
+- Capital One - Intern, Data Scientist - Summer 2027 (Toronto, ON) https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Data-Scientist---Summer-2027_R1002165-1 · posted 2026-12-10
