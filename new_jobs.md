@@ -6723,3 +6723,8 @@
 - Rockwell Automation - Co-op, Robotics Integration & Development (May - Aug 2027) (Waterloo, Ontario, Canada) https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Waterloo-Ontario-Canada/Co-op--Robotics-Integration---Development--May---Aug-2027-_R26-9443-1 · posted 2026-12-10
 - Humble Robotics - Embedded Software Engineer, 2027 Internship (San Francisco) https://jobs.lever.co/humble-robotics/8d1fb5d7-9b07-4fac-8c39-e395dca7f2b3 · posted 2026-10-20
 - RTX - RF Systems Engineer I - (Onsite) (2 Locations) https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-TX-MCKINNEY-513WC--2501-W-University-Dr--WING-C-BLDG/RF-Systems-Engineer-I----Onsite-_01893889 · posted 2026-12-10
+- Lockheed Martin - Systems Engineering - Intern (Huntsville, AL) https://lockheedmartin.eightfold.ai/careers/job/996477409635 · posted 2026-12-10
+- Lockheed Martin - Classified Cyber Security Intern- Orlando, FL (Orlando, FL) https://lockheedmartin.eightfold.ai/careers/job/996478364883 · posted 2026-12-10
+- RTX - Electro-Optics Systems Engineer I - (Onsite) (US-TX-MCKINNEY-513WC ~ 2501 W University Dr ~ WING C BLDG) https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-TX-MCKINNEY-513WC--2501-W-University-Dr--WING-C-BLDG/Electro-Optics-Systems-Engineer-I----Onsite-_01893896 · posted 2026-12-10
+- CrowdStrike - IT Launch Intern (Summer 2027) (3 Locations) https://crowdstrike.wd5.myworkdayjobs.com/CrowdstrikeCareers/job/USA---Sunnyvale-CA/IT-Launch-Intern--Summer-2027-_R31035 · posted 2026-12-10
+- Trimble - DevOps Engineering Intern (US - OR, Lake Oswego) https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OR-Lake-Oswego/DevOps-Engineering-Intern_R57844 · posted 2026-12-10
