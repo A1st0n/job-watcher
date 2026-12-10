@@ -6679,3 +6679,5 @@
 - Bosch -  Internship 2027,PS-GH/ENG5-TH Test & Software Engineer (R&D Engineering Laboratory) (Hemaraj Eastern Seaboard Industrial Estate, RAYONG) https://jobs.smartrecruiters.com/BoschGroup/744000166377818 · posted 2026-12-10
 - Bosch - Hardware Internship for High Perform Computing Platform (6-month Internship) (Ho Chi Minh) https://jobs.smartrecruiters.com/BoschGroup/744000166389999 · posted 2026-12-10
 - L3Harris Technologies - Associate Systems Integration and Test Engineering (Waco, TX) https://jobs.l3harris.com/job/Waco-Associate,-Systems-Integration-&-Test-Engineering-TX-76705/1451380100/?ats=successfactors · posted 2026-11-17
+- Amgen - Undergrad Intern Commercial Data Science (India - Hyderabad) https://amgen.wd1.myworkdayjobs.com/Careers/job/India---Hyderabad/Undergrad-Intern-Commercial-Data-Science_R-263911 · posted 2026-12-10
+- OpenSesame - AI Intern (Remote in USA) https://boards.greenhouse.io/opensesame/jobs/8435502 · posted 2026-12-01
