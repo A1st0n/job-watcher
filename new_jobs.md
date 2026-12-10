@@ -6707,3 +6707,6 @@
 - Parsons - Software Developer (Fort Meade, MD) https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---MD-Field-Location/Software-Developer_R189505 · posted 2026-12-10
 - Salesforce - Summer 2027 Intern - DevOps Engineer - Security & Government (2 Locations) https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2 · posted 2026-12-10
 - Lockheed Martin - Software Engineer (Simulation) - Intern (Orlando, FL) https://lockheedmartin.eightfold.ai/careers/job/996478289395 · posted 2026-12-10
+- HP - Junior Inside Software Sales Specialists - Iberia (Sant Cugat del Valles, Barcelona, Spain) https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/GSS-Iberia---Inside-Software-Specialists_3167788-1 · posted 2026-12-10
+- Lockheed Martin - IT Health Digital Solutions / AI Intern (Fort Worth, TX, Orlando, FL, Owego, NY, Littleton, CO, Middlebury, CT, Arlington, VA) https://lockheedmartin.eightfold.ai/careers/job/996477363194 · posted 2026-12-09
+- Lockheed Martin - Software Engineering Intern (Archbald, PA) https://lockheedmartin.eightfold.ai/careers/job/996478257928 · posted 2026-12-10
