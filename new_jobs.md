@@ -6817,3 +6817,4 @@
 - Trimble - AI Quality Assurance Intern (US - OR, Lake Oswego) https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OR-Lake-Oswego/AI-Quality-Assurance-Intern_R57840 · posted 2026-12-11
 - Dell - Test Engineer Intern (Bukit Mertajam, Pulau Pinang, Malaysia) https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/D10730 · posted 2026-12-11
 - Micron - Intern - NAND Product Engineering - Probe AI/ML (Fab 10N/X, Singapore) https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---NAND-Product-Engineering---Probe-AI-ML_JR118401 · posted 2026-12-11
+- Rockwell Automation - Co-op, Robotics Research – Computer Vision (Summer 2027) (Waterloo, Ontario, Canada) https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Computer-Vision--Summer-2027-_R26-9111-1 · posted 2026-12-11
