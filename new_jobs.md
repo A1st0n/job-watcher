@@ -6829,3 +6829,10 @@
 - Global Payments - Associate Software Engineer (PUNE, , INDIA) https://tsys.wd1.myworkdayjobs.com/Tsys/job/PUNE--INDIA/Associate-Software-Engineer_R0075297 · posted 2026-12-11
 - Atlas Copco Group - Applications Engineer Intern - AI (Houston, TX) https://www.jobs.atlascopcogroup.com/job/Houston-Texas-Applications-Engineer-(AI)-Intern-Texa/1455817433/?ats=successfactors · posted 2026-12-11
 - Atlas Copco Group - Software Engineering Apprentice (Eastbourne, UK) https://www.jobs.atlascopcogroup.com/job/Eastbourne-Software-Engineering-Apprentice-(PC-Eastbourne)-Othe/1464179533/?ats=successfactors · posted 2026-12-11
+- Micron - Intern- PIE RAM (Agentic AI) (Fab 10N/X, Singapore) https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern--PIE-RAM--Agentic-AI-_JR112779 · posted 2026-12-11
+- Komatsu - Data Science Intern (Warrendale, PA) https://komatsu.jobs/job/Warrendale-Data-Science-Intern-PA-15086/1456411300/?ats=successfactors · posted 2026-12-11
+- Komatsu - Robotics Intern (Warrendale, PA) https://komatsu.jobs/job/Warrendale-Robotics-Intern-PA-15086/1456400100/?ats=successfactors · posted 2026-12-11
+- Allianz - Graduate Data Science Intern (Minneapolis, MN) https://internal-careers.allianz.com/job/Minneapolis-Summer-2027-Graduate-Data-Science-Internship-Hybrid-MN-55416/1458606033/?ats=successfactors · posted 2026-12-11
+- Allianz - Digital Platforms Intern (Richmond, VA) https://internal-careers.allianz.com/job/Richmond-Digital-Platforms-Intern-VA-23233/1460033333/?ats=successfactors · posted 2026-12-11
+- Allianz - Data Science Intern (Richmond, VA) https://internal-careers.allianz.com/job/Richmond-Data-Science-Intern-VA-23233/1460032433/?ats=successfactors · posted 2026-12-11
+- Komatsu - Software Engineer (Franklin, PA) https://komatsu.jobs/job/Franklin-Software-Engineer-PA-16323/1455204800/?ats=successfactors · posted 2026-12-11
