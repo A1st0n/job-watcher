@@ -6811,3 +6811,5 @@
 - Planet Labs - Software Engineer Intern - Enterprise AI (SF) https://job-boards.greenhouse.io/planetlabs/jobs/8448489 · posted 2026-12-11
 - Booz Allen - Systems Engineer Intern (Fort Walton Beach, FL) https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Fort-Walton-Beach-FL/University---2027-Summer-Games-Systems-Engineer-Intern---Ft-Walton-Beach--FL_R0255053 · posted 2026-12-10
 - Hologic - Software Engineer Co-op (Marlborough, MA) https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12957 · posted 2026-12-11
+- Hewlett Packard Enterprise - Cloud Developer Intern (Sunnyvale, CA) https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Developer-Intern_1214074 · posted 2026-12-10
+- Cybernetic Labs - Software Engineer New Grad - Product (SF) https://jobs.ashbyhq.com/netic/6186933a-249f-4700-a690-ebc621a24baf/application?embed=true · posted 2026-12-11
