@@ -6819,3 +6819,7 @@
 - Micron - Intern - NAND Product Engineering - Probe AI/ML (Fab 10N/X, Singapore) https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---NAND-Product-Engineering---Probe-AI-ML_JR118401 · posted 2026-12-11
 - Rockwell Automation - Co-op, Robotics Research – Computer Vision (Summer 2027) (Waterloo, Ontario, Canada) https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Computer-Vision--Summer-2027-_R26-9111-1 · posted 2026-12-11
 - CameraMatics - AI Graduate (Austin, TX) https://cameramatics-1639649453.teamtailor.com/jobs/8799822-ai-graduate-on-site?ats=teamtailor · posted 2026-11-26
+- TikTok - Machine Learning Engineer Project Intern - Global Monetization Product and Technology (San Jose, CA) https://lifeattiktok.com/search/7716921021072296245 · posted 2026-12-11
+- TikTok - Machine Learning Engineer Intern - TikTok Privacy and Security (San Jose, CA) https://lifeattiktok.com/search/7717552744619428101 · posted 2026-12-11
+- TikTok - Machine Learning Engineer Intern (San Jose, CA) https://lifeattiktok.com/search/7717553051272661253 · posted 2026-12-11
+- BNSF Railway - Product – Platform & Enterprise Full Stack Software Engineer (Remote in USA) https://bnsf.jobs2web.com/job/REMOTE-Product,-Platform-&-Enterprise-Full-Stack-Software-Engineer-III-(Remote-US)-US-76131/1413334400/?ats=successfactors · posted 2026-12-11
