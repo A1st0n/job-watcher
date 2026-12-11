@@ -6804,3 +6804,10 @@
 - HPE - Automation Engineering Intern (Chippewa Falls, Wisconsin, United States of America) https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Chippewa-Falls-Wisconsin-United-States-of-America/Automation-Engineering-Intern_1213075 · posted 2026-12-11
 - HPE - Cloud Developer Intern (Sunnyvale, California, United States of America) https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Developer-Intern_1214074 · posted 2026-12-11
 - GE Vernova - GE Vernova GridOS  Software Test Engineer - Intern - Summer 2027 (2 Locations) https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Atlanta/GE-Vernova-GridOS--Software-Test-Engineer---Intern---Summer-2027_R5049907-2 · posted 2026-12-11
+- Qualcomm - FY27 Intern - Firmware Engineering Intern, 5G/6G Modem - Hod HaSharon (Hod Hasharon, Haifa District, Israel) https://qualcomm.eightfold.ai/careers/job/446722609807 · posted 2026-12-10
+- Qualcomm - FY27 Intern - Software Engineering Intern - Ramat Gan (Ramat Gan, Israel) https://qualcomm.eightfold.ai/careers/job/446722622400 · posted 2026-12-10
+- Motorola Solutions - Associate Software Test Engineer (Los Angeles, CA) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Los-Angeles-CA/Associate-Software-Test-Engineer_R71590 · posted 2026-12-11
+- NVIDIA - Research Intern - AI Agent Evaluation and Generation (Canada, Santa Clara, CA, United States) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Intern--AI-Agent-Evaluation-and-Generation---Summer-2027_JR2030956 · posted 2026-12-10
+- Planet Labs - Software Engineer Intern - Enterprise AI (SF) https://job-boards.greenhouse.io/planetlabs/jobs/8448489 · posted 2026-12-11
+- Booz Allen - Systems Engineer Intern (Fort Walton Beach, FL) https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Fort-Walton-Beach-FL/University---2027-Summer-Games-Systems-Engineer-Intern---Ft-Walton-Beach--FL_R0255053 · posted 2026-12-10
+- Hologic - Software Engineer Co-op (Marlborough, MA) https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12957 · posted 2026-12-11
