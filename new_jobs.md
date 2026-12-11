@@ -6860,3 +6860,6 @@
 - Huawei - Engineer Intern - ML Infrastructure (Waterloo, ON, Canada) https://huaweicanada.recruitee.com/o/intern-engineer-ml-infrastructure · posted 2026-12-11
 - Huawei - Engineer Intern - AI Evaluation (Waterloo, ON, Canada) https://huaweicanada.recruitee.com/o/intern-engineer-ai-evaluation · posted 2026-12-11
 - Zotec Partners - Software Engineer 1 (Carmel, IN) https://zotecpartners.applytojob.com/apply/Yj3d5IlEsm/Software-Engineer-I · posted 2026-12-11
+- CACI - Junior Software Engineer - Cybersecurity R&D (Florham Park, NJ, US) https://caci.wd1.myworkdayjobs.com/External/job/Florham-Park-NJ-US/Junior-Software-Engineer---Cybersecurity-R-D_335944 · posted 2026-12-11
+- Amazon - Software Development Engineer Intern (Edinburgh, UK) https://amazon.jobs/en/jobs/10626930/2027-software-dev-engineer-intern-edinburgh · posted 2026-12-11
+- Amazon - Software Development Engineer Apprentice (Cambridge, UK) https://amazon.jobs/en/jobs/10626784/software-development-engineer-apprentice-42-month-fixed-term-contract · posted 2026-12-11
