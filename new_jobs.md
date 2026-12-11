@@ -6882,3 +6882,26 @@
 - Intel - Research Scientist Intern - Graphics, ML (m/f/d) (Germany, Munich) https://intel.wd1.myworkdayjobs.com/External/job/Germany-Munich/Research-Scientist-Intern---Graphics--ML--m-f-d-_JR0289481 · posted 2026-12-11
 - Northrop Grumman - 2027 Intern Software Engineer (United States-Florida-Melbourne) https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Florida-Melbourne/XMLNAME-2027-Intern-Software-Engineer_R10263952 · posted 2026-12-11
 - Northrop Grumman - 2027 Associate Software Engineer/Software Engineer - Manhattan Beach CA (AHT) (United States-California-Manhattan Beach) https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Manhattan-Beach/Configurable-On-Board-Router--COR--Team---Software-Engineer--AHT-_R10247177 · posted 2026-12-11
+- SpaceX - New Graduate Engineer, Software (Starshield) (Hawthorne, CA) https://boards.greenhouse.io/spacex/jobs/8743440002?gh_jid=8743440002 · posted 2026-12-11
+- Smartsheet - Software Engineer Intern - AI Experience Team (Bellevue, WA) https://job-boards.greenhouse.io/smartsheetjobads/jobs/8477285 · posted 2026-12-11
+- Veradigm - Software Development Intern (Raleigh, NC) https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Software-Development-Intern_JR11267 · posted 2026-12-11
+- Synopsys - Agentic AI Intern (Sunnyvale, CA) https://synopsys.avature.net/careers/JobDetail/20082 · posted 2026-12-11
+- Genentech - Generative AI & Scientific Reasoning Intern - AI for Biology Translation - Aibt (South SF) https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Generative-AI---Scientific-Reasoning---AI-for-Biology-Translation--AIBT-_202612-131185 · posted 2026-12-11
+- Genentech - Technical Development Intern - Pharma - Engineering and Computer Science Focus (South SF) https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Pharma-Technical-Development---Engineering-and-Computer-Science-Focus_202612-131522 · posted 2026-12-11
+- CME Group - Applied AI Research Intern (Chicago, IL) https://cmegroup.wd1.myworkdayjobs.com/en-US/cme_careers/job/Chicago---20-S-Wacker/Applied-AI-Research-Internship---Year-Round_35121 · posted 2026-12-11
+- Atoms - AI Research Intern (SF, Mountain View, CA) https://job-boards.greenhouse.io/cssmerge/jobs/8982023002 · posted 2026-12-11
+- Nokia - Optical Sensing Hardware Developer Co-op (New Providence, NJ) https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42217 · posted 2026-12-11
+- T-Mobile - Fintech Platforms Software Engineer Intern (Frisco, TX) https://tmobile.wd1.myworkdayjobs.com/External/job/Frisco-Texas/Summer-2027-FinTech-Platforms-Software-Engineer-Internship_REQ383594 · posted 2026-12-11
+- Northrop Grumman - Software Engineer Intern (Melbourne, FL) https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Florida-Melbourne/XMLNAME-2027-Intern-Software-Engineer_R10263952 · posted 2026-12-11
+- ViaSat - Market Intelligence AI Research Fellow (California) https://careers.viasat.com/jobs/11930?icims=1&lang=en-us · posted 2026-12-11
+- T-Mobile - Software Engineer Intern (Overland Park, KS) https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-Software-Engineering-Internship_REQ384171 · posted 2026-12-11
+- APEX Analytix - Application Developer Intern (Greensboro, NC) https://ats.rippling.com/apexanalytix-careers/jobs/e3635442-1882-49d9-b0d3-b8343a7c062a · posted 2026-12-11
+- Philadelphia Gas Works - Data Science Intern - Engineering Services (Philadelphia, PA) https://careers-pgworks.icims.com/jobs/2226/job?in_iframe=1&mobile=true&needsRedirect=false · posted 2026-12-11
+- KLA - Software Engineer Intern (Ann Arbor, MI) https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Software-Engineer-Intern_2643014 · posted 2026-12-11
+- Mastercard - Software Engineer Intern (Toronto, ON, Canada) https://mastercard.wd1.myworkdayjobs.com/Campus/job/Toronto-Canada/Software-Engineer-Intern--Summer-2027---Toronto--Canada_R-287619 · posted 2026-12-11
+- St. Jude Children's Research Hospital - AI Scientific Computing Engineer (Memphis, TN) https://stjude.wd1.myworkdayjobs.com/stjude/job/Memphis-TN/AI-Scientific-Computing-Engineer_JR8286-1 · posted 2026-12-11
+- Atoms - AI Researcher New Grad (SF, Mountain View, CA) https://job-boards.greenhouse.io/cssmerge/jobs/8980501002 · posted 2026-12-11
+- CVS Health - Data Scientist (NYC) https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NY---New-York/Data-Scientist_R1126578 · posted 2026-12-11
+- Duly Health and Care - Data Scientist 1 (Downers Grove, IL) https://dulyhealthandcare.wd1.myworkdayjobs.com/Duly/job/Downers-Grove-Illinois/Data-Scientist-I_JR119988 · posted 2026-12-11
+- Duly Health and Care - Data Engineer 1 (Downers Grove, IL) https://dulyhealthandcare.wd1.myworkdayjobs.com/Duly/job/Downers-Grove-Illinois/Data-Engineer-I_JR119990 · posted 2026-12-11
+- University of Chicago - Software Engineer (Chicago, IL) https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Software-Engineer_JR36052 · posted 2026-12-11
