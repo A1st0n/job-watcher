@@ -6870,3 +6870,7 @@
 - T-Mobile - Summer 2027 Software Engineering Internship (Overland Park, Kansas) https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-Software-Engineering-Internship_REQ384171 · posted 2026-12-11
 - T-Mobile - Summer 2027 FinTech Platforms Software Engineer Internship (Frisco, Texas) https://tmobile.wd1.myworkdayjobs.com/External/job/Frisco-Texas/Summer-2027-FinTech-Platforms-Software-Engineer-Internship_REQ383594 · posted 2026-12-11
 - neurohire.ai - Software Engineering (Remote in Canada) https://apply.workable.com/neurohire-dot-a-i/j/631557F101/apply · posted 2026-12-11
+- T-Mobile - Summer 2027 Software Engineering Internship (Atlanta, Georgia) https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Internship_REQ383437 · posted 2026-12-11
+- T-Mobile - Summer 2027 Site Reliability Engineering Intern (Atlanta, Georgia) https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Site-Reliability-Engineering-Intern_REQ383621 · posted 2026-12-11
+- SAIC - SOC AI Cybersecurity Intern (United States) https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2619961 · posted 2026-12-11
+- CME Group - Applied AI Research Internship - Year Round (Chicago - 20 S. Wacker) https://cmegroup.wd1.myworkdayjobs.com/cme_careers/job/Chicago---20-S-Wacker/Applied-AI-Research-Internship---Year-Round_35121 · posted 2026-12-11
