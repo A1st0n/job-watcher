@@ -6815,3 +6815,5 @@
 - Cybernetic Labs - Software Engineer New Grad - Product (SF) https://jobs.ashbyhq.com/netic/6186933a-249f-4700-a690-ebc621a24baf/application?embed=true · posted 2026-12-11
 - Booz Allen - University - 2027 Summer Games Systems Engineer Intern - Ft. Walton Beach, FL (Fort Walton Beach, FL) https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Fort-Walton-Beach-FL/University---2027-Summer-Games-Systems-Engineer-Intern---Ft-Walton-Beach--FL_R0255053 · posted 2026-12-11
 - Trimble - AI Quality Assurance Intern (US - OR, Lake Oswego) https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OR-Lake-Oswego/AI-Quality-Assurance-Intern_R57840 · posted 2026-12-11
+- Dell - Test Engineer Intern (Bukit Mertajam, Pulau Pinang, Malaysia) https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/D10730 · posted 2026-12-11
+- Micron - Intern - NAND Product Engineering - Probe AI/ML (Fab 10N/X, Singapore) https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---NAND-Product-Engineering---Probe-AI-ML_JR118401 · posted 2026-12-11
