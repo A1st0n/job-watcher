@@ -6867,3 +6867,6 @@
 - Motorola Solutions - Junior Manual QA Analyst (Brazil Remote Work) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Brazil-Remote-Work/Junior-Manual-QA-Analyst_R71318-1 · posted 2026-12-11
 - Rocket Lab - Flight Software Intern Summer 2027 (Long Beach, CA) https://job-boards.greenhouse.io/rocketlab/jobs/8232634003 · posted 2026-12-11
 - _nology - Java Software Engineer (London, UK, Edinburgh, UK, Newcastle upon Tyne, UK, Glasgow, UK) https://apply.workable.com/nology/j/9CD3F3714E/apply · posted 2026-12-11
+- T-Mobile - Summer 2027 Software Engineering Internship (Overland Park, Kansas) https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-Software-Engineering-Internship_REQ384171 · posted 2026-12-11
+- T-Mobile - Summer 2027 FinTech Platforms Software Engineer Internship (Frisco, Texas) https://tmobile.wd1.myworkdayjobs.com/External/job/Frisco-Texas/Summer-2027-FinTech-Platforms-Software-Engineer-Internship_REQ383594 · posted 2026-12-11
+- neurohire.ai - Software Engineering (Remote in Canada) https://apply.workable.com/neurohire-dot-a-i/j/631557F101/apply · posted 2026-12-11
