@@ -6827,3 +6827,5 @@
 - Honeywell - Intern Bachelors Cyber Sec (Bengaluru, Karnataka, India) https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/163959 · posted 2026-12-11
 - Bosch - Hardware Internship for High Perform Computing Platform  (Ho Chi Minh) https://jobs.smartrecruiters.com/BoschGroup/744000166613834 · posted 2026-12-11
 - Global Payments - Associate Software Engineer (PUNE, , INDIA) https://tsys.wd1.myworkdayjobs.com/Tsys/job/PUNE--INDIA/Associate-Software-Engineer_R0075297 · posted 2026-12-11
+- Atlas Copco Group - Applications Engineer Intern - AI (Houston, TX) https://www.jobs.atlascopcogroup.com/job/Houston-Texas-Applications-Engineer-(AI)-Intern-Texa/1455817433/?ats=successfactors · posted 2026-12-11
+- Atlas Copco Group - Software Engineering Apprentice (Eastbourne, UK) https://www.jobs.atlascopcogroup.com/job/Eastbourne-Software-Engineering-Apprentice-(PC-Eastbourne)-Othe/1464179533/?ats=successfactors · posted 2026-12-11
