@@ -6823,3 +6823,5 @@
 - TikTok - Machine Learning Engineer Intern - TikTok Privacy and Security (San Jose, CA) https://lifeattiktok.com/search/7717552744619428101 · posted 2026-12-11
 - TikTok - Machine Learning Engineer Intern (San Jose, CA) https://lifeattiktok.com/search/7717553051272661253 · posted 2026-12-11
 - BNSF Railway - Product – Platform & Enterprise Full Stack Software Engineer (Remote in USA) https://bnsf.jobs2web.com/job/REMOTE-Product,-Platform-&-Enterprise-Full-Stack-Software-Engineer-III-(Remote-US)-US-76131/1413334400/?ats=successfactors · posted 2026-12-11
+- Nvidia - AI Engineering Intern, Speech Recognition (Vietnam, Ho Chi Minh City) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Vietnam-Ho-Chi-Minh-City/AI-Engineering-Intern--Speech-Recognition_JR2031298-1 · posted 2026-12-11
+- Honeywell - Intern Bachelors Cyber Sec (Bengaluru, Karnataka, India) https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/163959 · posted 2026-12-11
