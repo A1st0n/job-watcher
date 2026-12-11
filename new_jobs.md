@@ -6836,3 +6836,7 @@
 - Allianz - Digital Platforms Intern (Richmond, VA) https://internal-careers.allianz.com/job/Richmond-Digital-Platforms-Intern-VA-23233/1460033333/?ats=successfactors · posted 2026-12-11
 - Allianz - Data Science Intern (Richmond, VA) https://internal-careers.allianz.com/job/Richmond-Data-Science-Intern-VA-23233/1460032433/?ats=successfactors · posted 2026-12-11
 - Komatsu - Software Engineer (Franklin, PA) https://komatsu.jobs/job/Franklin-Software-Engineer-PA-16323/1455204800/?ats=successfactors · posted 2026-12-11
+- Nvidia - Software Engineer Intern, AI Agent Platform - Summer 2027 (2 Locations) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Vietnam-Ho-Chi-Minh-City/Software-Engineer-Intern--AI-Agent-Platform---Summer-2027_JR2031453 · posted 2026-12-11
+- Dana - Electrical Design and Embedded Software Engineer Intern (Boucherville, QC, Canada) https://jobs.dana.com/job/Boucherville-Electrical-Design-and-Embedded-Software-Engineering-Intern-Queb-Canada/1444676400/?ats=successfactors · posted 2026-12-11
+- Dana - Electrical Design and Embedded Software Intern (Boucherville, QC, Canada) https://jobs.dana.com/job/Boucherville-Stagiaire-Design-%C3%89lectrique-et-Logiciel-embarqu%C3%A9-Qu%C3%A9b-Canada/1444676300/?ats=successfactors · posted 2026-12-11
+- Universal Health Services - Software Engineer Intern (King of Prussia, PA) https://jobs.uhsinc.com/jobs/399410?icims=1&lang=en-us · posted 2026-12-10
