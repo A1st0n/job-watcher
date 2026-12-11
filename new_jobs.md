@@ -6825,3 +6825,5 @@
 - BNSF Railway - Product – Platform & Enterprise Full Stack Software Engineer (Remote in USA) https://bnsf.jobs2web.com/job/REMOTE-Product,-Platform-&-Enterprise-Full-Stack-Software-Engineer-III-(Remote-US)-US-76131/1413334400/?ats=successfactors · posted 2026-12-11
 - Nvidia - AI Engineering Intern, Speech Recognition (Vietnam, Ho Chi Minh City) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Vietnam-Ho-Chi-Minh-City/AI-Engineering-Intern--Speech-Recognition_JR2031298-1 · posted 2026-12-11
 - Honeywell - Intern Bachelors Cyber Sec (Bengaluru, Karnataka, India) https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/163959 · posted 2026-12-11
+- Bosch - Hardware Internship for High Perform Computing Platform  (Ho Chi Minh) https://jobs.smartrecruiters.com/BoschGroup/744000166613834 · posted 2026-12-11
+- Global Payments - Associate Software Engineer (PUNE, , INDIA) https://tsys.wd1.myworkdayjobs.com/Tsys/job/PUNE--INDIA/Associate-Software-Engineer_R0075297 · posted 2026-12-11
