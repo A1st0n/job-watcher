@@ -6744,3 +6744,39 @@
 - General Dynamics Mission Systems - Systems Engineer (Pittsfield, MA) https://careers-gdms.icims.com/jobs/89623/job?mobile=true&needsRedirect=false · posted 2026-12-10
 - Entrust - Software Developer 1 (Shakopee, MN) https://entrust.wd1.myworkdayjobs.com/entrustcareers/job/United-States---Shakopee-MN-GHQ/Software-Developer-I_R004517 · posted 2026-12-10
 - Microsoft - Software Engineer - Engineering Operations (United States) https://apply.careers.microsoft.com/careers/job/1970393557113270 · posted 2026-12-10
+- Bosch - Intern – Control Systems Engineer (Clayton, VIC) https://jobs.smartrecruiters.com/BoschGroup/744000166550129 · posted 2026-12-10
+- Motorola Solutions - Test Engineering Summer Internship 2027 (Greater Chicago Area) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Greater-Chicago-Area/Test-Engineering-Summer-Internship-2027_R71140 · posted 2026-12-11
+- Trimble - Software Testing Engineer Intern (US - CO, Westminster) https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/Software-Testing-Engineer-Intern_R58077 · posted 2026-12-11
+- Ascension - Data Science Intern (Remote in USA) https://jobs.ascension.org/us/en/job/38800 · posted 2026-12-10
+- Rockwell Automation - Robotics Integration & Development Co-op (Waterloo, ON, Canada) https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--Robotics-Integration---Development--May---Aug-2027-_R26-9443 · posted 2026-12-10
+- Hyundai Motor Company - ADAS Perception & Machine Learning Engineering Intern (Superior Township, MI) https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-ADAS-Perception-&-ML-Engineering-Intern-(Internship-Summer-2027)-MI-48198/1457639300/?ats=successfactors · posted 2026-12-10
+- Rockwell Automation - Robotics Research Co-op - Computer Vision (Waterloo, ON, Canada) https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Computer-Vision--Summer-2027-_R26-9111 · posted 2026-12-10
+- Basecamp Research - AI for Biology Fellow (Boston, MA) https://jobs.ashbyhq.com/basecamp-research/7b7c6a81-2b85-44a4-94a3-0898f742f89f/application?embed=true · posted 2026-12-10
+- Bosch Home Comfort - AI Integration Intern (Albion, IN) https://jobs.smartrecruiters.com/BoschGroup/744000166533729 · posted 2026-12-10
+- Richmond National - Data Intern - IT Department (Glen Allen, VA) https://richmondnationalservices.applytojob.com/apply/J4Hlwr0SLW/IT-Data-Internship · posted 2026-12-10
+- Amentum - Software Programmer Intern (Tullahoma, TN) https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-TN-Tullahoma/Software-Programmer-Intern_R0177692 · posted 2026-12-10
+- CrowdStrike - IT Launch Intern (Austin, TX, Redmond, WA, Sunnyvale, CA) https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/IT-Launch-Intern--Summer-2027-_R31046 · posted 2026-12-10
+- AeroVironment - Software Quality Assurance Engineering Intern (Melbourne, FL) https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Melbourne-FL/Software-Quality-Assurance-Engineering-Intern_9586 · posted 2026-12-10
+- CDPHP - College Intern - AI Engineering (Rochester, NY, De Witt, NY, Utica, NY, Albany, NY, Binghamton, NY, Buffalo, NY) https://lthc.wd1.myworkdayjobs.com/CDPHPCareers/job/Rochester/College-Intern---Spring-2027---AI-Engineering--Multiple-Openings-Available-_JR104463 · posted 2026-12-10
+- Pacific Northwest National Laboratory - Post Bachelors Research Associate Intern - Embedded Systems Engineer (Richland, WA) https://careers.pnnl.gov/jobs/12133?icims=1&lang=en-us · posted 2026-12-10
+- Ancestry - Applied AI Science Co-op - Agentic Personalization (Remote in USA) https://ancestry.wd501.myworkdayjobs.com/Careers/job/Remote/AI-Discovery-Co-Op---Agentic-Personalization_R003511 · posted 2026-12-10
+- Excellus BCBS - College Intern - AI Engineering (Rochester, NY, De Witt, NY, Utica, NY, Albany, NY, Binghamton, NY, Buffalo, NY) https://lthc.wd1.myworkdayjobs.com/ExcellusBCBSCareers/job/Rochester/College-Intern---Spring-2027---AI-Engineering--Multiple-Openings-Available-_JR104463-2 · posted 2026-12-10
+- Mackenzie Investments - Data Science Intern (Toronto, ON, Canada) https://careersen-mackenzieinvestments.icims.com/jobs/6746/job?mobile=true&needsRedirect=false · posted 2026-12-10
+- Mackenzie Investments - Data Engineer Intern - Pod Data Enablement (Toronto, ON, Canada) https://careersen-mackenzieinvestments.icims.com/jobs/6750/job?mobile=true&needsRedirect=false · posted 2026-12-10
+- Mackenzie Investments - Quantitative Developer Intern - Investment Management - Fixed Income Platform Engineering (Ontario, Canada) https://careersen-mackenzieinvestments.icims.com/jobs/6754/job?mobile=true&needsRedirect=false · posted 2026-12-10
+- Winklevoss Capital - Software Engineer Intern (NYC) https://jobs.ashbyhq.com/winklevosscapital/993a02c3-0169-40e9-90d9-89ab73a4ec28/application?embed=true · posted 2026-12-10
+- Synopsys - Hardware-Assisted Verification & Agentic AI Intern (Sunnyvale, CA) https://synopsys.avature.net/careers/JobDetail/20029 · posted 2026-12-10
+- Texas Instruments - Analog IC Design Engineer Intern - AI/ML (Dallas, TX) https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020320 · posted 2026-12-10
+- IDEMIA - Full Stack Software Engineer Intern (Eden Prairie, MN) https://uscareers-idemia.icims.com/jobs/8707/job?mobile=true&needsRedirect=false · posted 2026-12-10
+- Liberty University - Software Developer 1 (Remote in USA) https://liberty.wd5.myworkdayjobs.com/lu_job_board_staff/job/Remote-Location/Software-Developer-I-for-Information-Services_R0013531 · posted 2026-12-10
+- Intuit - Full-Stack Software Developer 1 (Toronto, ON, Canada) https://jobs.intuit.com/job/toronto/software-developer-1-turbotax-canada/27595/104435986688 · posted 2026-12-10
+- Internet Brands - Associate AI Software Engineer (El Segundo, CA) https://jobs.jobvite.com/internetbrands/job/oLz8AfwM?nl=1&nl=1&fr=false · posted 2026-12-10
+- Mayo Clinic - Associate AI/ML Engineer (Rochester, MN) https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/390863 · posted 2026-12-10
+- Amentum - Early Career Flight Software Requirements Engineer - Flight Software - Requirements Engineer (Huntsville, AL) https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Software--FSW--Requirements-Engineer--Early-Career--ES3_R0175863 · posted 2026-12-10
+- Topline Pro - Software Engineer - Associate (Boston, MA) https://jobs.ashbyhq.com/topline-pro/9a76592e-9e71-40b2-bf8c-54144a07df6b/application?embed=true · posted 2026-12-10
+- Accenture - Application Developer Springboot Java (Reston, VA) https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/VA---Reston/Application-Developer-Springboot-Java-6616263_14944850 · posted 2026-12-10
+- Ursa Major - Software Engineer - Additive Manufacturing (Youngstown, OH) https://ursamajor.com/careers/?gh_jid=4762627005 · posted 2026-12-10
+- Amazon - Software Development Engineer - Robotics Manipulation and Automation (Seattle, WA, North Reading, MA, Westborough, MA) https://amazon.jobs/en/jobs/10625889/software-development-engineer-robotics-manipulation-and-automation-2027 · posted 2026-12-10
+- CAE - Avionics Software Engineer (Arlington, TX) https://cae.wd3.myworkdayjobs.com/career/job/Arlington-TX/Avionics-Software-Engineer_124857 · posted 2026-12-10
+- Broadview Federal Credit Union - AI Context Engineer (Albany, NY) https://broadviewfcu.wd1.myworkdayjobs.com/broadviewfcucareers/job/Albany-NY/AI-Context-Engineer_R4254-1 · posted 2026-12-10
+- Gauntlet Networks - Quant Developer – Early Career (SF, LA, Remote in USA, NYC, Remote in Canada, United States) https://jobs.lever.co/gauntlet/978063ac-f71a-4bfa-973a-4de0c65ec344/apply · posted 2026-12-10
