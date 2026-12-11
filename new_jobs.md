@@ -6874,3 +6874,4 @@
 - T-Mobile - Summer 2027 Site Reliability Engineering Intern (Atlanta, Georgia) https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Site-Reliability-Engineering-Intern_REQ383621 · posted 2026-12-11
 - SAIC - SOC AI Cybersecurity Intern (United States) https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2619961 · posted 2026-12-11
 - CME Group - Applied AI Research Internship - Year Round (Chicago - 20 S. Wacker) https://cmegroup.wd1.myworkdayjobs.com/cme_careers/job/Chicago---20-S-Wacker/Applied-AI-Research-Internship---Year-Round_35121 · posted 2026-12-11
+- Motorola Solutions - Software Engineer Cybersecurity Services - 2027 Summer Internship (Missouri, US Offsite, More...) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Missouri-US-Offsite/Software-Engineer-Cybersecurity-Services---2027-Summer-Internship_R70364-1 · posted 2026-12-11
