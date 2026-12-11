@@ -6800,3 +6800,6 @@
 - Apple - AR/VR Applications Engineer - VisionOS Spatial Media - Vision Products Software (Sunnyvale, CA) https://jobs.apple.com/en-us/details/200698930 · posted 2026-12-11
 - Torch Technologies - Entry-Level Systems Engineer/Analyst (Huntsville, AL) https://starfish.wd501.myworkdayjobs.com/Careers/job/Redstone-Arsenal-AL/Entry-Level-Systems-Engineer-Analyst_R2298-1 · posted 2026-12-10
 - Leidos - Business Systems AI Intern (6314 Remote/Teleworker US) https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Business-Systems-AI-Intern_R-00199004 · posted 2026-12-11
+- Northrop Grumman - 2027 Associate Systems Engineer - Colorado Springs (2 Locations) https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Colorado-Schriever-AFB/XMLNAME-2027-Associate-Systems-Engineer---Colorado-Springs_R10263814 · posted 2026-12-11
+- HPE - Automation Engineering Intern (Chippewa Falls, Wisconsin, United States of America) https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Chippewa-Falls-Wisconsin-United-States-of-America/Automation-Engineering-Intern_1213075 · posted 2026-12-11
+- HPE - Cloud Developer Intern (Sunnyvale, California, United States of America) https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Developer-Intern_1214074 · posted 2026-12-11
