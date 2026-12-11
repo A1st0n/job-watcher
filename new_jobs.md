@@ -6840,3 +6840,6 @@
 - Dana - Electrical Design and Embedded Software Engineer Intern (Boucherville, QC, Canada) https://jobs.dana.com/job/Boucherville-Electrical-Design-and-Embedded-Software-Engineering-Intern-Queb-Canada/1444676400/?ats=successfactors · posted 2026-12-11
 - Dana - Electrical Design and Embedded Software Intern (Boucherville, QC, Canada) https://jobs.dana.com/job/Boucherville-Stagiaire-Design-%C3%89lectrique-et-Logiciel-embarqu%C3%A9-Qu%C3%A9b-Canada/1444676300/?ats=successfactors · posted 2026-12-11
 - Universal Health Services - Software Engineer Intern (King of Prussia, PA) https://jobs.uhsinc.com/jobs/399410?icims=1&lang=en-us · posted 2026-12-10
+- Global Payments - Associate Software Engineer (PUNE, , INDIA) https://tsys.wd1.myworkdayjobs.com/Tsys/job/PUNE--INDIA/Associate-Software-Engineer_R0075299 · posted 2026-12-11
+- GE HealthCare - Quality Assurance Engineering Intern (HUN02-01-Budapest-Vaci Greens C) https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/HUN02-01-Budapest-Vaci-Greens-C/Quality-Assurance-Engineering-Intern_R4050570-1 · posted 2026-12-11
+- Crane Co. - Test Engineer 1-2 (Lynnwood, WA) https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Test-Engineer-II_JR102551 · posted 2026-09-23
