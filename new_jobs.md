@@ -6845,3 +6845,4 @@
 - Crane Co. - Test Engineer 1-2 (Lynnwood, WA) https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Test-Engineer-II_JR102551 · posted 2026-09-23
 - Oracle - Intern as Software Engineer - part time (BRNO, Czech Republic) https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353653 · posted 2026-12-11
 - Johnson Controls - Junior Embedded Firmware Engineer (HW/FW Designer) (Corropoli-Teramo-Italy) https://jci.wd5.myworkdayjobs.com/Jci/job/Corropoli-Teramo-Italy/Junior-Embedded-Firmware-Engineer--HW-FW-Designer-_WD30287748-1 · posted 2026-12-11
+- Northrop Grumman - 2027  Software Engineer Intern - Chantilly VA (United States-Virginia-Chantilly) https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Chantilly/XMLNAME-2027--Software-Engineer-Intern---Chantilly-VA_R10263870 · posted 2026-12-11
