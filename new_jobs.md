@@ -6799,3 +6799,4 @@
 - General Dynamics Information Technology - Cloud Developer Intern (Falls Church, VA) https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Falls-Church/Summer-2027-Cloud-Developer-Intern_RQ233797-3 · posted 2026-12-10
 - Apple - AR/VR Applications Engineer - VisionOS Spatial Media - Vision Products Software (Sunnyvale, CA) https://jobs.apple.com/en-us/details/200698930 · posted 2026-12-11
 - Torch Technologies - Entry-Level Systems Engineer/Analyst (Huntsville, AL) https://starfish.wd501.myworkdayjobs.com/Careers/job/Redstone-Arsenal-AL/Entry-Level-Systems-Engineer-Analyst_R2298-1 · posted 2026-12-10
+- Leidos - Business Systems AI Intern (6314 Remote/Teleworker US) https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Business-Systems-AI-Intern_R-00199004 · posted 2026-12-11
