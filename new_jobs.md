@@ -6852,3 +6852,11 @@
 - Halliburton - Geoscience Intern - AI - Machine Learning (Abingdon, UK) https://jobs.halliburton.com/job/Abingdon-Geoscience-Internship-(AI,-Machine-Learning-)-OXF-OX14-4RW/1457910200/?ats=successfactors · posted 2026-12-11
 - Northrop Grumman - Software Engineer Intern (Chantilly, VA) https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Chantilly/XMLNAME-2027--Software-Engineer-Intern---Chantilly-VA_R10263870 · posted 2026-12-11
 - Entrust - AI Software Developer 1 (Shakopee, MN) https://entrust.wd1.myworkdayjobs.com/entrustcareers/job/United-States---Shakopee-MN-GHQ/Software-Developer-I_R004509 · posted 2026-12-11
+- Amazon - 2027 Software Dev Engineer Intern - Edinburgh (Edinburgh, Scotland, GBR) https://www.amazon.jobs/en/jobs/10626930/2027-software-dev-engineer-intern-edinburgh · posted 2026-12-11
+- Oracle - Junior Application Software EngineerJunior (BRNO, Czech Republic) https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353649 · posted 2026-12-11
+- Johns Hopkins Applied Physics Laboratory - Software Development Intern - Multi-Mission Planning Development (Laurel, MD) https://careers.jhuapl.edu/jobs/59843?icims=1 · posted 2026-09-01
+- Passive Logic - Embedded Systems Engineer Intern - Wireless Product (Holladay, UT) https://passivelogic.teamtailor.com/jobs/8871193-embedded-system-engineer-intern-wireless-product?ats=teamtailor · posted 2026-12-11
+- Alayacare - Fullstack Developer Intern (Montreal, QC, Canada) https://alayacare.com/open-positions?gh_jid=8982651002 · posted 2026-12-11
+- Huawei - Engineer Intern - ML Infrastructure (Waterloo, ON, Canada) https://huaweicanada.recruitee.com/o/intern-engineer-ml-infrastructure · posted 2026-12-11
+- Huawei - Engineer Intern - AI Evaluation (Waterloo, ON, Canada) https://huaweicanada.recruitee.com/o/intern-engineer-ai-evaluation · posted 2026-12-11
+- Zotec Partners - Software Engineer 1 (Carmel, IN) https://zotecpartners.applytojob.com/apply/Yj3d5IlEsm/Software-Engineer-I · posted 2026-12-11
