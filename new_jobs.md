@@ -6880,3 +6880,4 @@
 - KLA - Software Engineer Intern (Ann Arbor, MI) https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Software-Engineer-Intern_2643014-2 · posted 2026-12-11
 - Equifax - RPA & Agentic Developer Intern (CRI-Sabana) https://equifax.wd5.myworkdayjobs.com/External/job/CRI-Sabana/RPA---Agentic-Developer-Intern_J00180749 · posted 2026-12-11
 - Intel - Research Scientist Intern - Graphics, ML (m/f/d) (Germany, Munich) https://intel.wd1.myworkdayjobs.com/External/job/Germany-Munich/Research-Scientist-Intern---Graphics--ML--m-f-d-_JR0289481 · posted 2026-12-11
+- Northrop Grumman - 2027 Intern Software Engineer (United States-Florida-Melbourne) https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Florida-Melbourne/XMLNAME-2027-Intern-Software-Engineer_R10263952 · posted 2026-12-11
