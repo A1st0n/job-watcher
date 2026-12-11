@@ -6863,3 +6863,7 @@
 - CACI - Junior Software Engineer - Cybersecurity R&D (Florham Park, NJ, US) https://caci.wd1.myworkdayjobs.com/External/job/Florham-Park-NJ-US/Junior-Software-Engineer---Cybersecurity-R-D_335944 · posted 2026-12-11
 - Amazon - Software Development Engineer Intern (Edinburgh, UK) https://amazon.jobs/en/jobs/10626930/2027-software-dev-engineer-intern-edinburgh · posted 2026-12-11
 - Amazon - Software Development Engineer Apprentice (Cambridge, UK) https://amazon.jobs/en/jobs/10626784/software-development-engineer-apprentice-42-month-fixed-term-contract · posted 2026-12-11
+- Boeing - Associate Software Test Engineer (USA - Kent, WA) https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Kent-WA/Associate-Software-Test-Engineer_JR2026531709-1 · posted 2026-12-11
+- Motorola Solutions - Junior Manual QA Analyst (Brazil Remote Work) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Brazil-Remote-Work/Junior-Manual-QA-Analyst_R71318-1 · posted 2026-12-11
+- Rocket Lab - Flight Software Intern Summer 2027 (Long Beach, CA) https://job-boards.greenhouse.io/rocketlab/jobs/8232634003 · posted 2026-12-11
+- _nology - Java Software Engineer (London, UK, Edinburgh, UK, Newcastle upon Tyne, UK, Glasgow, UK) https://apply.workable.com/nology/j/9CD3F3714E/apply · posted 2026-12-11
