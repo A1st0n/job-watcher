@@ -6929,3 +6929,9 @@
 - SpaceX - Software Engineer New Grad - Software (Hawthorne, CA) https://boards.greenhouse.io/spacex/jobs/8743440002 · posted 2026-12-11
 - Microsoft - Software Engineer (Annapolis Junction, MD, Redmond, WA, Reston, VA) https://apply.careers.microsoft.com/careers/job/1970393557098591 · posted 2026-12-11
 - University of Wisconsin-Madison - Data Engineer (Madison, WI) https://wisconsin.wd1.myworkdayjobs.com/UW_Madison/job/Madison-WI/CCANDL-Data-Engineer_JR10017126 · posted 2026-12-11
+- McGill University - IT Assistant C – Web Development Intern (Montreal, QC, Canada) https://mcgill.wd3.myworkdayjobs.com/McGill_Careers/job/Stewart-Biology-Bldg/IT-Assistant-C--Web-Development-Intern-_JR0000083960 · posted 2026-12-11
+- KLA - Software Engineer Intern (Ann Arbor, MI) https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Software-Engineer-Intern_2643014-2 · posted 2026-12-11
+- The Clearing House - Data & AI Intern (Winston-Salem, NC, NYC) https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/New-York---Lower-Manhattan/Intern--Data---AI_JR100251 · posted 2026-12-11
+- Trinzic - Entry-Level Research Engineer - AI/ML Assurance (Mountain View, CA) https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Moffett-Field-California/Entry-Level-Research-Engineer---AI-ML-Assurance_R3002210 · posted 2026-12-11
+- Trinzic - Entry Level Software Engineer - Flight Software and Computer Vision (Mountain View, CA) https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Moffett-Field-California/Entry-Level-Software-Engineer---Flight-Software-and-Computer-Vision_R3002155-1 · posted 2026-12-11
+- Alarm.com - Software Engineer 1 – Android (Tysons, VA) https://job-boards.greenhouse.io/alarmcom/jobs/8958980002 · posted 2026-12-11
