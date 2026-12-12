@@ -6942,3 +6942,5 @@
 - General Dynamics Information Technology - Artificial Intelligence/Machine Learning Associate Intern (Falls Church, VA) https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Falls-Church/Summer-2026-Artificial-Intelligence-Machine-Learning-Associate-Internship_RQ232949-1 · posted 2026-12-11
 - Boeing - Entry-level Software Engineer–Developers (El Segundo, CA) https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---El-Segundo-CA/Entry-level-Software-Engineer-Developers_JR2026529869-1 · posted 2026-12-11
 - Snap - Software Engineer 3 - Augmented Reality (SF, LA, Sunnyvale, CA) https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Software-Engineer--Augmented-Reality--Level-3_R0047766-1 · posted 2026-12-11
+- Oracle - Intern Conversion - Platform Software Engineer (United States) https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353768 · posted 2026-12-12
+- Oracle - Intern Conversion - Application Software Engineer (United States) https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353769 · posted 2026-12-12
