@@ -6935,3 +6935,4 @@
 - Trinzic - Entry-Level Research Engineer - AI/ML Assurance (Mountain View, CA) https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Moffett-Field-California/Entry-Level-Research-Engineer---AI-ML-Assurance_R3002210 · posted 2026-12-11
 - Trinzic - Entry Level Software Engineer - Flight Software and Computer Vision (Mountain View, CA) https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Moffett-Field-California/Entry-Level-Software-Engineer---Flight-Software-and-Computer-Vision_R3002155-1 · posted 2026-12-11
 - Alarm.com - Software Engineer 1 – Android (Tysons, VA) https://job-boards.greenhouse.io/alarmcom/jobs/8958980002 · posted 2026-12-11
+- General Dynamics - Summer 2026 Artificial Intelligence/Machine Learning Associate Internship (USA VA Falls Church) https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-VA-Falls-Church/Summer-2026-Artificial-Intelligence-Machine-Learning-Associate-Internship_RQ232949-2 · posted 2026-12-12
