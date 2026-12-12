@@ -6905,3 +6905,27 @@
 - Duly Health and Care - Data Scientist 1 (Downers Grove, IL) https://dulyhealthandcare.wd1.myworkdayjobs.com/Duly/job/Downers-Grove-Illinois/Data-Scientist-I_JR119988 · posted 2026-12-11
 - Duly Health and Care - Data Engineer 1 (Downers Grove, IL) https://dulyhealthandcare.wd1.myworkdayjobs.com/Duly/job/Downers-Grove-Illinois/Data-Engineer-I_JR119990 · posted 2026-12-11
 - University of Chicago - Software Engineer (Chicago, IL) https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Software-Engineer_JR36052 · posted 2026-12-11
+- Rescale - Software Engineer Intern - Agent Platform (Remote in USA) https://jobs.ashbyhq.com/rescale/e8cc3cce-efc0-4d25-82a1-da198842248f/application?embed=true · posted 2026-12-11
+- ASML - EUV Software Engineer Intern (San Diego, CA) https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-EUV-Software-Engineer_J-00359439 · posted 2026-12-11
+- KLA - Software Engineer Intern (Ann Arbor, MI) https://kla.wd1.myworkdayjobs.com/AnnArbor/job/Ann-Arbor-MI/Software-Engineer-Intern_2643014-1 · posted 2026-12-11
+- Motorola Solutions - Software Engineer Cybersecurity Services Intern (Salt Lake City, UT, Remote in USA, Chicago, IL, Ashburn, VA, Schaumburg, IL, Plantation, FL) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Missouri-US-Offsite/Software-Engineer-Cybersecurity-Services---2027-Summer-Internship_R70364-1 · posted 2026-12-11
+- Atoms - AI Research Intern (SF, Mountain View, CA) https://job-boards.greenhouse.io/atoms/jobs/8980560002 · posted 2026-12-11
+- Space Kinetic - Software Engineering Development Program Intern - 3 Months - Path to Hire (El Segundo, CA) https://job-boards.greenhouse.io/spacekinetic/jobs/5493997008 · posted 2026-12-11
+- Space Kinetic - Software Engineer Intern - Firmware - Engineering Development Program (El Segundo, CA) https://job-boards.greenhouse.io/spacekinetic/jobs/5482826008 · posted 2026-12-11
+- Western Governors University - Software Product Intern (Salt Lake City, UT) https://wgu.wd5.myworkdayjobs.com/External/job/Salt-Lake-City-UT/Technical-Intern_JR-026378 · posted 2026-12-11
+- General Dynamics Information Technology - Artificial Intelligence / Software Developer Intern (Sterling, VA) https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Sterling/Summer-2027-Artificial-Intelligence---Software-Developer-Internship_RQ233477-1 · posted 2026-12-11
+- Rocket Lab Corporation - Flight Software Intern (Long Beach, CA) https://job-boards.greenhouse.io/rocketlab/jobs/8232634003 · posted 2026-12-11
+- CarMax - Software Engineer Intern - HR Platform (Richmond, VA) https://carmax.wd1.myworkdayjobs.com/External/job/Corporate---Richmond/Software-Engineering-Intern---HR-Platform_JR-191462 · posted 2026-12-11
+- CarMax - Software Engineer Intern - Pay Platform (Richmond, VA) https://carmax.wd1.myworkdayjobs.com/External/job/Corporate---Richmond/Software-Engineering-Intern---Pay-Platform_JR-191446 · posted 2026-12-11
+- CarMax - Software Engineering & AI Intern (Richmond, VA) https://carmax.wd1.myworkdayjobs.com/External/job/Corporate---Richmond/Software-Engineering---AI-Intern_JR-191447 · posted 2026-12-11
+- Asana - Software Engineer Intern (Vancouver, BC, Canada) https://www.asana.com/jobs/apply/8443370?gh_jid=8443370 · posted 2026-12-10
+- Zebra Technologies - Software Engineer Intern (Lincolnshire, IL) https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Software-Engineer_JR103651 · posted 2026-12-11
+- DMC Engineering - Entry Level Software Engineer (Seattle, WA, Chicago, IL) https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509035008 · posted 2026-12-11
+- DMC Engineering - Entry Level Software Engineer - University of Dayton (Seattle, WA, Chicago, IL) https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509058008 · posted 2026-12-11
+- DMC Engineering - Entry Level Software Engineer - NC State Spring 2027 (United States) https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509001008 · posted 2026-12-11
+- DMC Engineering - Entry Level Software Engineer - Mines Spring 2027 (Seattle, WA, Chicago, IL) https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5508984008 · posted 2026-12-11
+- ByteDance - Research Scientist Graduate - AI-Native Database Systems (San Jose, CA) https://jobs.bytedance.com/en/position/7709968441256888629/detail · posted 2026-12-11
+- Atoms - AI Researcher New Grad (SF, Mountain View, CA) https://job-boards.greenhouse.io/atoms/jobs/8980548002 · posted 2026-12-11
+- SpaceX - Software Engineer New Grad - Software (Hawthorne, CA) https://boards.greenhouse.io/spacex/jobs/8743440002 · posted 2026-12-11
+- Microsoft - Software Engineer (Annapolis Junction, MD, Redmond, WA, Reston, VA) https://apply.careers.microsoft.com/careers/job/1970393557098591 · posted 2026-12-11
+- University of Wisconsin-Madison - Data Engineer (Madison, WI) https://wisconsin.wd1.myworkdayjobs.com/UW_Madison/job/Madison-WI/CCANDL-Data-Engineer_JR10017126 · posted 2026-12-11
