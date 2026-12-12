@@ -6948,3 +6948,5 @@
 - Oracle - Platform Software Engineer Intern (United States) https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353768 · posted 2026-12-12
 - Oracle - Application Software Engineer New Grad Intern (United States) https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353769 · posted 2026-12-12
 - General Dynamics Mission Systems - Test Automation Engineering Intern (Scottsdale, AZ) https://careers-gdms.icims.com/jobs/88072/job?mobile=true&needsRedirect=false · posted 2026-12-09
+- GM - Intern de Desarrollo de Software y Soluciones Digitales (Silao, Guanajuato, Mexico) https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Silao-Guanajuato-Mexico/Intern-de-Desarrollo-de-Software-y-Soluciones-Digitales_JR-202624964 · posted 2026-12-12
+- Marvell - Test Engineering Intern (Irvine, CA, Santa Clara, CA, Westlake Village, CA) https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Test-Engineering-Intern--BS---Summer-2027_2604537 · posted 2026-09-21
