@@ -6947,3 +6947,4 @@
 - ByteDance - AI Vision Research Scientist Intern - Global Frontier Tech Recruitment Program (San Jose, CA) https://jobs.bytedance.com/en/position/7629159699020024069/detail · posted 2026-06-04
 - Oracle - Platform Software Engineer Intern (United States) https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353768 · posted 2026-12-12
 - Oracle - Application Software Engineer New Grad Intern (United States) https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353769 · posted 2026-12-12
+- General Dynamics Mission Systems - Test Automation Engineering Intern (Scottsdale, AZ) https://careers-gdms.icims.com/jobs/88072/job?mobile=true&needsRedirect=false · posted 2026-12-09
