@@ -6944,3 +6944,6 @@
 - Snap - Software Engineer 3 - Augmented Reality (SF, LA, Sunnyvale, CA) https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Software-Engineer--Augmented-Reality--Level-3_R0047766-1 · posted 2026-12-11
 - Oracle - Intern Conversion - Platform Software Engineer (United States) https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353768 · posted 2026-12-12
 - Oracle - Intern Conversion - Application Software Engineer (United States) https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353769 · posted 2026-12-12
+- ByteDance - AI Vision Research Scientist Intern - Global Frontier Tech Recruitment Program (San Jose, CA) https://jobs.bytedance.com/en/position/7629159699020024069/detail · posted 2026-06-04
+- Oracle - Platform Software Engineer Intern (United States) https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353768 · posted 2026-12-12
+- Oracle - Application Software Engineer New Grad Intern (United States) https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353769 · posted 2026-12-12
