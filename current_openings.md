@@ -1772,3 +1772,6 @@
 # Added 2026-12-03: open roles at newly watched companies
 - [Software Engineer (FDE / Platform) - Intern](https://jobs.ashbyhq.com/chartahealth/0c76d54d-0ca8-4ab6-b360-c2dbae7b17cf) — Charta Health, San Francisco · posted 2026-08-27
 - [SkillBridge Intern - Platform Engineer](https://job-boards.greenhouse.io/defenseunicorns/jobs/4661526007) — Defense Unicorns, Remote, United States · posted 2025-02-25
+
+# Added 2026-12-13: open roles at newly watched companies
+- [AI Research Intern](https://jobs.ashbyhq.com/pangramlabs/2d00752c-b3f2-40e1-9c50-60147c858d0b) — Pangram Labs, Brooklyn · posted 2026-10-04
