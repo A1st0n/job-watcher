@@ -6951,3 +6951,5 @@
 - GM - Intern de Desarrollo de Software y Soluciones Digitales (Silao, Guanajuato, Mexico) https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Silao-Guanajuato-Mexico/Intern-de-Desarrollo-de-Software-y-Soluciones-Digitales_JR-202624964 · posted 2026-12-12
 - Marvell - Test Engineering Intern (Irvine, CA, Santa Clara, CA, Westlake Village, CA) https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Test-Engineering-Intern--BS---Summer-2027_2604537 · posted 2026-09-21
 - HPE - HPE Networking Professional Services Intern (Sofia, Sofia, Bulgaria) https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Sofia-Sofia-Bulgaria/HPE-Networking-Professional-Services-Intern_1219926 · posted 2026-12-01
+- Terranova - Controls/Robotics Intern (Berkeley, CA) https://jobs.ashbyhq.com/terranova/f4c1bbd8-da21-43a5-918f-bd25aa841656/application?embed=true · posted 2026-12-12
+- Terranova - Embedded Systems Engineer Intern - Summer 2027 (Berkeley, CA) https://jobs.ashbyhq.com/terranova/8d28627e-0828-4acc-833d-cf53c4cce31f/application?embed=true · posted 2026-12-12
