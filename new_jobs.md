@@ -6972,3 +6972,5 @@
 - Honeywell - Intern (Master's Thesis) (m/w/d) – Generative AI in Industrial Automation | Beckhoff TwinCAT (Lotte, Nordrhein-Westfalen, Germany) https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/163692 · posted 2026-12-14
 - Weekday AI - Software Engineer - AI Expert (Remote in USA) https://apply.workable.com/weekday-1/j/06CE642BF0/apply · posted 2026-12-14
 - Amazon - SDE I Intern, Amazon University Talent Acquisition (Bengaluru, Karnataka, IND) https://www.amazon.jobs/en/jobs/10627794/sde-i-intern-amazon-university-talent-acquisition · posted 2026-12-14
+- Tesla - Software Engineer Intern (London, UK) https://www.tesla.com/careers/search/job/291816 · posted 2026-12-14
+- zaimler - Software Engineer - Query Engine (San Mateo, CA) https://jobs.lever.co/zaimler/28868c70-2d24-4446-9d9f-fa89f0649b02/apply · posted 2026-08-14
