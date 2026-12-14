@@ -7053,3 +7053,4 @@
 - Accenture Federal - Junior Data Engineer (Crystal City, VA) (Crystal City, VA) https://boards.greenhouse.io/accenturefederalservices/jobs/4735029006?gh_jid=4735029006 · posted 2026-12-08
 - Salesforce - Summer 2027 Intern - AI Builder (New York - New York) https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372293-1 · posted 2026-12-14
 - Accenture - Junior Fullstack Developer () https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Helsinki/Junior-Fullstack-Developer_R00377923 · posted 2026-12-14
+- Salesforce - Summer 2027 Intern - AI Builder (New York - New York) https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300-1 · posted 2026-12-14
