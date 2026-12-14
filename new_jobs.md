@@ -6953,3 +6953,4 @@
 - HPE - HPE Networking Professional Services Intern (Sofia, Sofia, Bulgaria) https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Sofia-Sofia-Bulgaria/HPE-Networking-Professional-Services-Intern_1219926 · posted 2026-12-01
 - Terranova - Controls/Robotics Intern (Berkeley, CA) https://jobs.ashbyhq.com/terranova/f4c1bbd8-da21-43a5-918f-bd25aa841656/application?embed=true · posted 2026-12-12
 - Terranova - Embedded Systems Engineer Intern - Summer 2027 (Berkeley, CA) https://jobs.ashbyhq.com/terranova/8d28627e-0828-4acc-833d-cf53c4cce31f/application?embed=true · posted 2026-12-12
+- Micron - Intern - Digital Automation and Solutions Team Robotics (Fab 10N/X, Singapore) https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---Digital-Automation-and-Solutions-Team-Robotics_JR120203 · posted 2026-12-14
