@@ -6971,3 +6971,4 @@
 - Lockheed Martin - Systems Engineering Intern (Sunnyvale, CA) https://lockheedmartin.eightfold.ai/careers/job/996477855362 · posted 2026-12-13
 - Honeywell - Intern (Master's Thesis) (m/w/d) – Generative AI in Industrial Automation | Beckhoff TwinCAT (Lotte, Nordrhein-Westfalen, Germany) https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/163692 · posted 2026-12-14
 - Weekday AI - Software Engineer - AI Expert (Remote in USA) https://apply.workable.com/weekday-1/j/06CE642BF0/apply · posted 2026-12-14
+- Amazon - SDE I Intern, Amazon University Talent Acquisition (Bengaluru, Karnataka, IND) https://www.amazon.jobs/en/jobs/10627794/sde-i-intern-amazon-university-talent-acquisition · posted 2026-12-14
