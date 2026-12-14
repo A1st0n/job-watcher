@@ -7029,3 +7029,8 @@
 - NetJets - Software Engineer - Associate - Njus (Columbus, OH) https://netjets.jobs.hr.cloud.sap/us/job/Columbus-Software-Engineer,-Associate-(NJUS)-OH-43219/1438403200/?ats=successfactors · posted 2026-12-14
 - Eclipse Automation - Junior Omniverse Developer (Cambridge, ON, Canada) https://jobs.dayforcehcm.com/en-US/eclipse/CANDIDATEPORTAL/jobs/4345 · posted 2026-12-04
 - NetJets - Software Engineer (Columbus, OH) https://netjets.jobs.hr.cloud.sap/us/job/Columbus-Software-Engineer,-Associate-(NJUS)-OH-43219/1452541200/?ats=successfactors · posted 2026-12-14
+- Trimble - Hardware/Software Test Engineer Intern (US - OH, Dayton) https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/Hardware-Software-Test-Engineer-Intern_R58763 · posted 2026-12-14
+- Skydio - Wireless Software Engineer Intern - Summer 2027 (San Mateo, California, United States) https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639 · posted 2026-12-14
+- Illinois Housing Development Authority - Software Engineer Intern (Chicago, IL) https://workforcenow.adp.com/job?cid=ee890b7a-c9a4-4880-b61b-79abf60f096e&jobId=9200948422178_23 · posted 2026-12-14
+- Ascend Learning - Software Engineer Intern (Leawood, KS) https://ascendlearning.jobs.hr.cloud.sap/job/Leawood-Intern-Software-Engineering-KS-66211/1433027500/?ats=successfactors · posted 2026-12-14
+- Scotiabank - Developer (Toronto, ON, Canada) https://jobs.scotiabank.com/job/Scarborough-Developer-ON-M1L4S2/606157917/?ats=successfactors · posted 2026-12-14
