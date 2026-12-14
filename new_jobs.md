@@ -7054,3 +7054,4 @@
 - Salesforce - Summer 2027 Intern - AI Builder (New York - New York) https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372293-1 · posted 2026-12-14
 - Accenture - Junior Fullstack Developer () https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Helsinki/Junior-Fullstack-Developer_R00377923 · posted 2026-12-14
 - Salesforce - Summer 2027 Intern - AI Builder (New York - New York) https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300-1 · posted 2026-12-14
+- Lockheed Martin - Classified Cyber Security Intern- Grand Prairie, TX (Grand Prairie, TX) https://lockheedmartin.eightfold.ai/careers/job/996478364978 · posted 2026-12-14
