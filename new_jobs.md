@@ -7012,3 +7012,7 @@
 - Johns Hopkins Applied Physics Laboratory - Quantum Software Engineer New Grad (Laurel, MD) https://careers.jhuapl.edu/jobs/61484?icims=1&lang=en-us · posted 2026-12-14
 - Intel - Firmware Development Undergraduate Engineer (3 Locations) https://intel.wd1.myworkdayjobs.com/External/job/US-California-Santa-Clara/Firmware-Development-Undergraduate-Engineer_JR0290066 · posted 2026-12-14
 - Fifth Third Bank - IT Leadership Program - 2027 (Cincinnati, OH) https://fifththird.wd5.myworkdayjobs.com/en-US/53careers/job/Cincinnati-OH/IT-Leadership-Program---2027_R67329 · posted 2026-07-30
+- T-Mobile - AI Engineer Intern (Bellevue, WA) https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384737 · posted 2026-12-14
+- T-Mobile - AI Engineering Intern - IntentCX AI Agents Team (Bellevue, WA) https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384639 · posted 2026-12-14
+- Mastercard - Software Engineer Intern (Vancouver, BC, Canada) https://mastercard.wd1.myworkdayjobs.com/Campus/job/Vancouver-Canada/Software-Engineer-Intern--Summer-2027---Vancouver--Canada_R-287620 · posted 2026-12-14
+- City of Greeley - AI Development and Testing Intern 2-3 (Greeley, CO) https://elvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2857 · posted 2026-12-14
