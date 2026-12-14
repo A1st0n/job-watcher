@@ -6974,3 +6974,4 @@
 - Amazon - SDE I Intern, Amazon University Talent Acquisition (Bengaluru, Karnataka, IND) https://www.amazon.jobs/en/jobs/10627794/sde-i-intern-amazon-university-talent-acquisition · posted 2026-12-14
 - Tesla - Software Engineer Intern (London, UK) https://www.tesla.com/careers/search/job/291816 · posted 2026-12-14
 - zaimler - Software Engineer - Query Engine (San Mateo, CA) https://jobs.lever.co/zaimler/28868c70-2d24-4446-9d9f-fa89f0649b02/apply · posted 2026-08-14
+- RTX - Graduate Embedded Software Engineer (GDP - September 2027 Start) (Harlow, Essex) https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/Harlow-Essex/Graduate-Embedded-Software-Engineer--GDP---September-2027-Start-_01891472 · posted 2026-12-14
