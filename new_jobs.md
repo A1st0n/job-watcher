@@ -7016,3 +7016,16 @@
 - T-Mobile - AI Engineering Intern - IntentCX AI Agents Team (Bellevue, WA) https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384639 · posted 2026-12-14
 - Mastercard - Software Engineer Intern (Vancouver, BC, Canada) https://mastercard.wd1.myworkdayjobs.com/Campus/job/Vancouver-Canada/Software-Engineer-Intern--Summer-2027---Vancouver--Canada_R-287620 · posted 2026-12-14
 - City of Greeley - AI Development and Testing Intern 2-3 (Greeley, CO) https://elvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2857 · posted 2026-12-14
+- Intel - Software Engineer Undergraduate Intern (US, Oregon, Hillsboro) https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Software-Engineer-Undergraduate-Intern_JR0290009 · posted 2026-12-14
+- Interactive Brokers - Software Developer Intern (Greenwich, CT) https://jobs.dayforcehcm.com/en-US/ibgllc/CANDIDATEPORTAL/jobs/2135 · posted 2026-08-19
+- Legence - Software Development Intern - Summer 2027 (Long Beach, CA) https://jobs.dayforcehcm.com/en-US/legence/studentportal/jobs/35127 · posted 2026-10-22
+- ASRC Federal - Software Development Intern - Data Applications (Aberdeen Proving Ground, MD) https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/31986 · posted 2026-11-23
+- Eclipse Automation - Software Developer Co-op (Cambridge, ON, Canada) https://jobs.dayforcehcm.com/en-US/eclipse/Studentportal/jobs/4225 · posted 2026-10-20
+- NetJets - Software Engineer Intern (Columbus, OH) https://netjets.jobs.hr.cloud.sap/us/job/Columbus-Software-Engineering-Intern-(NJUS)-OH-43219/1426878200/?ats=successfactors · posted 2026-12-14
+- Eclipse Automation - Software Design Co-op - Nuclear (Cambridge, ON, Canada) https://jobs.dayforcehcm.com/en-US/eclipse/CANDIDATEPORTAL/jobs/4199 · posted 2026-10-17
+- ASRC Federal - Associate Software Engineer (Moorestown, NJ) https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/30399 · posted 2026-10-22
+- ASRC Federal - Full Stack Developer (Egg Harbor Township, NJ) https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/32234 · posted 2026-12-01
+- New Jersey Resources - Associate Business Application Developer (Wall Township, NJ) https://jobs.dayforcehcm.com/en-US/njr/CANDIDATEPORTAL/jobs/8703 · posted 2026-12-10
+- NetJets - Software Engineer - Associate - Njus (Columbus, OH) https://netjets.jobs.hr.cloud.sap/us/job/Columbus-Software-Engineer,-Associate-(NJUS)-OH-43219/1438403200/?ats=successfactors · posted 2026-12-14
+- Eclipse Automation - Junior Omniverse Developer (Cambridge, ON, Canada) https://jobs.dayforcehcm.com/en-US/eclipse/CANDIDATEPORTAL/jobs/4345 · posted 2026-12-04
+- NetJets - Software Engineer (Columbus, OH) https://netjets.jobs.hr.cloud.sap/us/job/Columbus-Software-Engineer,-Associate-(NJUS)-OH-43219/1452541200/?ats=successfactors · posted 2026-12-14
