@@ -7043,3 +7043,7 @@
 - Aspida - IT Intern (Durham, NC) https://recruiting.paylocity.com/Recruiting/Jobs/Details/4478111 · posted 2026-09-04
 - Gravitate - Software Engineer Entry Level (Dallas, TX) https://recruiting.paylocity.com/Recruiting/Jobs/Details/4491069 · posted 2026-09-10
 - TOGA Technology - Junior AI Engineer (Naperville, IL) https://recruiting.paylocity.com/Recruiting/Jobs/Details/4697285 · posted 2026-11-30
+- Capital One - Intern, Full Stack Software Engineer - Team Integrated Storefront - Summer 2027 (Toronto, ON) https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Integrated-Storefront---Summer-2027_R1007266 · posted 2026-12-14
+- Capital One - Intern, Backend Software Engineer - Team Customer Acquisitions App Experience - Summer 2027 (Toronto, ON) https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-Customer-Acquisitions-App-Experience---Summer-2027_R1007201 · posted 2026-12-14
+- Capital One - Intern, Full Stack Software Engineer - Team Sprout - Summer 2027 (Toronto, ON) https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Sprout---Summer-2027_R1007268 · posted 2026-12-14
+- Sierra Nevada Corporation - Project Engineer I - Software (Lone Tree, CO) https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Lone-Tree-CO/Project-Engineer-I---Software_R0031562 · posted 2026-12-14
