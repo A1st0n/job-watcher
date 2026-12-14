@@ -6977,3 +6977,5 @@
 - RTX - Graduate Embedded Software Engineer (GDP - September 2027 Start) (Harlow, Essex) https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/Harlow-Essex/Graduate-Embedded-Software-Engineer--GDP---September-2027-Start-_01891472 · posted 2026-12-14
 - SAS - AI and Data Science Intern (Marlow, UK) https://global-sas.icims.com/jobs/43372/job?mobile=true&needsRedirect=false · posted 2026-12-02
 - RTX - Graduate Systems Engineer - Weapons (GDP - September 2027 Start) (Harlow, Essex) https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/Harlow-Essex/Graduate-Systems-Engineer---Weapons--GDP---September-2027-Start-_01892916 · posted 2026-12-14
+- Motorola Solutions - Intern Software Developer (React/JS) (Krakow, Poland) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Krakow-Poland/Intern-Software-Developer--React-JS-_R70757 · posted 2026-12-14
+- Frazer-Nash Consultancy - Data Science & Software Engineer Intern (Leatherhead, UK) https://apply.workable.com/frazer-nash-15/j/BD645E702D/apply · posted 2026-12-14
