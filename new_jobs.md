@@ -6975,3 +6975,4 @@
 - Tesla - Software Engineer Intern (London, UK) https://www.tesla.com/careers/search/job/291816 · posted 2026-12-14
 - zaimler - Software Engineer - Query Engine (San Mateo, CA) https://jobs.lever.co/zaimler/28868c70-2d24-4446-9d9f-fa89f0649b02/apply · posted 2026-08-14
 - RTX - Graduate Embedded Software Engineer (GDP - September 2027 Start) (Harlow, Essex) https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/Harlow-Essex/Graduate-Embedded-Software-Engineer--GDP---September-2027-Start-_01891472 · posted 2026-12-14
+- SAS - AI and Data Science Intern (Marlow, UK) https://global-sas.icims.com/jobs/43372/job?mobile=true&needsRedirect=false · posted 2026-12-02
