@@ -7034,3 +7034,12 @@
 - Illinois Housing Development Authority - Software Engineer Intern (Chicago, IL) https://workforcenow.adp.com/job?cid=ee890b7a-c9a4-4880-b61b-79abf60f096e&jobId=9200948422178_23 · posted 2026-12-14
 - Ascend Learning - Software Engineer Intern (Leawood, KS) https://ascendlearning.jobs.hr.cloud.sap/job/Leawood-Intern-Software-Engineering-KS-66211/1433027500/?ats=successfactors · posted 2026-12-14
 - Scotiabank - Developer (Toronto, ON, Canada) https://jobs.scotiabank.com/job/Scarborough-Developer-ON-M1L4S2/606157917/?ats=successfactors · posted 2026-12-14
+- Aptima - AI Engineer Intern (Woburn, MA) https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689571 · posted 2026-11-30
+- Propio Language Services - Software Engineer Intern (Overland Park, KS) https://recruiting.paylocity.com/Recruiting/Jobs/Details/4527240 · posted 2026-10-16
+- Aptima - Research Engineer Intern - Human-AI Systems (Woburn, MA) https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689641 · posted 2026-11-30
+- Propio Language Services - AI Engineering Intern (Overland Park, KS) https://recruiting.paylocity.com/Recruiting/Jobs/Details/4587542 · posted 2026-10-20
+- Aptima - Software Engineer Intern (Fairborn, OH) https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689662 · posted 2026-12-09
+- Alexander Group - Associate Commercial Data Scientist Intern (NYC) https://recruiting.paylocity.com/Recruiting/Jobs/Details/2165194 · posted 2026-12-03
+- Aspida - IT Intern (Durham, NC) https://recruiting.paylocity.com/Recruiting/Jobs/Details/4478111 · posted 2026-09-04
+- Gravitate - Software Engineer Entry Level (Dallas, TX) https://recruiting.paylocity.com/Recruiting/Jobs/Details/4491069 · posted 2026-09-10
+- TOGA Technology - Junior AI Engineer (Naperville, IL) https://recruiting.paylocity.com/Recruiting/Jobs/Details/4697285 · posted 2026-11-30
