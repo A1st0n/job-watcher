@@ -7222,3 +7222,4 @@
 - Lands' End - Master's Level Intern - Data Science & AI (Dodgeville, WI) https://recruiting2.ultipro.com/lan1015lande/JobBoard/0f579f73-6154-4f97-bd67-af9997c0dc18/OpportunityDetail?opportunityId=2b0dc50a-5138-4ca6-81bc-cd73b9e9e97e · posted 2026-12-15
 - MiniMed - Software Engineer 1 - Mobile Apps (San Diego, CA) https://mdtkangaroo.wd108.myworkdayjobs.com/MiniMedCareers/job/San-Diego-California-United-States-of-America/Software-Engineer-I---Mobile-Apps_R-802737 · posted 2026-12-15
 - Peraton - Physical Scientist/Software Developer (John C. Stennis Space Center, MS) https://careers-peraton.icims.com/jobs/184572/job?mobile=true&needsRedirect=false · posted 2026-12-15
+- Lockheed Martin - Data Engineer- Intern (Colorado Springs, CO, Virtual Two, CO) https://lockheedmartin.eightfold.ai/careers/job/996478360115 · posted 2026-12-15
