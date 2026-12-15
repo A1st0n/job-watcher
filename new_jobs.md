@@ -7270,3 +7270,13 @@
 - Roblox - [2027] Machine Learning Engineer, Early Career (San Mateo, CA, United States) https://careers.roblox.com/jobs/8486186?gh_jid=8486186 · posted 2026-12-15
 - Roblox - [2027] Security Software Engineer, Early Career (San Mateo, CA, United States) https://careers.roblox.com/jobs/8431693?gh_jid=8431693 · posted 2026-12-15
 - Roblox - [2027] Software Engineer, Rendering - Early Career (Vancouver, British Columbia, Canada) https://careers.roblox.com/jobs/8435829?gh_jid=8435829 · posted 2026-12-15
+- Motorola Solutions - Communications Systems Engineering Intern (2027 Internship) - In Office (Allen, TX (TX139)) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Allen-TX-TX139/Communications-Systems-Engineering-Intern--2027-Internship----In-Office_R70065 · posted 2026-12-15
+- Motorola Solutions - Internship Trainee - Data Infrastructure (Bangalore offsite, India) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-offsite-India/Internship-Trainee---Data-Infrastructure_R69295 · posted 2026-12-15
+- Ralliant - AI Product Quality & Innovation Intern (Beaverton, OR) https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11333 · posted 2026-12-15
+- Roblox - Machine Learning Engineer – Early Career (San Mateo, CA) https://careers.roblox.com/jobs/8486186?gh_jid=8486186 · posted 2026-12-15
+- Roblox - Software Engineer – Early Career - Rendering (Vancouver, BC, Canada) https://careers.roblox.com/jobs/8435829?gh_jid=8435829 · posted 2026-12-15
+- Roblox - Frontend Software Engineer – Early Career (San Mateo, CA) https://careers.roblox.com/jobs/8430269?gh_jid=8430269 · posted 2026-12-15
+- Roblox - Software Engineer – Early Career (San Mateo, CA) https://careers.roblox.com/jobs/8435831?gh_jid=8435831 · posted 2026-12-15
+- Oracle - Core Infrastructure Engineer 2 (Nashville, TN) https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352976 · posted 2026-12-15
+- Hewlett Packard Enterprise - Storage Systems/Software Engineer (Andover, MA) https://hpe.wd5.myworkdayjobs.com/WFMathpe/job/Andover-Massachusetts-United-States-of-America/Storage-Systems-Software-Engineer_1220196-1 · posted 2026-12-15
+- Haskell - Construction Technology Specialist - AI Researcher (Jacksonville, FL) https://haskell.jibeapply.com/jobs/8832?icims=1&lang=en-us · posted 2026-12-15
