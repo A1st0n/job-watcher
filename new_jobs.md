@@ -7170,3 +7170,4 @@
 - Hewlett Packard Enterprise - Linux Software Engineer (Roseville, CA) https://hpe.wd5.myworkdayjobs.com/WFMathpe/job/Roseville-California-United-States-of-America/Linux-Software-engineer_1217876-1 · posted 2026-11-18
 - Hewlett Packard Enterprise - Software Engineer - Block Storage UK (Bristol, UK) https://hpe.wd5.myworkdayjobs.com/WFMathpe/job/Bristol-Avon-United-Kingdom/Software-Engineer---Block-Storage-UK_1218994 · posted 2026-11-27
 - Hewlett Packard Enterprise - Cloud Software Developer (Sunnyvale, CA) https://hpe.wd5.myworkdayjobs.com/WFMathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Software-Developer_1216528-1 · posted 2026-12-06
+- Micron - Intern - Data Scientist (Fab 10N/X, Singapore) https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---Data-Scientist_JR118294-1 · posted 2026-12-15
