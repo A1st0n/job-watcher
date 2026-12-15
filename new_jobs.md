@@ -7180,3 +7180,9 @@
 - Red Bull - Data Science Intern (Morristown, NJ) https://jobs.smartrecruiters.com/RedBull/744000167090889 · posted 2026-12-15
 - Avanade - Data Engineer New Grad (Toronto, ON, Canada) https://accenture.wd103.myworkdayjobs.com/AvanadeCareers/job/Toronto-40-King-St-W-Corp/Data-Engineer--Graduate-Opportunity_R00381289 · posted 2026-12-11
 - Accenture - Software Developer (Hanover, MD) https://boards.greenhouse.io/accenturefederalservices/jobs/4720695006 · posted 2026-10-16
+- Intel - Software Engineering Intern (Poland, Gdansk) https://intel.wd1.myworkdayjobs.com/External/job/Poland-Gdansk/Software-Engineering-Intern_JR0289982 · posted 2026-12-15
+- Bosch - Internship IoT, Software & GenAI (München, BY) https://jobs.smartrecruiters.com/BoschGroup/744000167179938 · posted 2026-12-15
+- Radical Health - Software Engineer (SF) https://jobs.ashbyhq.com/radical-health/b45a4041-309a-4086-ad51-ecba054f2d9c/application?embed=true · posted 2026-12-15
+- Triple Point - Junior Developer (London, UK) https://job-boards.eu.greenhouse.io/triplepointllp/jobs/5073624101 · posted 2026-12-15
+- Accredited Insurance - Associate Data Engineer (London, UK) https://accredited.pinpointhq.com/en/postings/9ea49363-6e75-4929-80fa-ae4d42a4d857?ats=pinpointhq · posted 2026-12-15
+- Cirrus Logic - Graduate Product Test Engineer (Edinburgh, UK) https://jobs.eu.lever.co/cirrus/bc7ca5bc-a26b-4a49-91e8-101a954f3467/apply · posted 2026-12-15
