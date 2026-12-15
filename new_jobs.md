@@ -7217,3 +7217,8 @@
 - Actfore - Junior Data Scientist (Reston, VA) https://actfore.bamboohr.com/careers/58/ · posted 2026-12-15
 - PayPal - Data Science Intern (Chennai, Tamil Nadu, India) https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Data-Science-Intern_R0139639 · posted 2026-12-15
 - Accenture Federal - Junior Cloud Administrator (Hill AFB, UT) https://boards.greenhouse.io/accenturefederalservices/jobs/4735726006?gh_jid=4735726006 · posted 2026-12-15
+- Savannah River National Laboratory - Software Developer Undergraduate Intern (North Augusta, SC) https://ewvl.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2164 · posted 2026-07-28
+- General Dynamics Mission Systems - Software Engineer Intern (Dedham, MA) https://careers-gdms.icims.com/jobs/90612/job?mobile=true&needsRedirect=false · posted 2026-12-15
+- Lands' End - Master's Level Intern - Data Science & AI (Dodgeville, WI) https://recruiting2.ultipro.com/lan1015lande/JobBoard/0f579f73-6154-4f97-bd67-af9997c0dc18/OpportunityDetail?opportunityId=2b0dc50a-5138-4ca6-81bc-cd73b9e9e97e · posted 2026-12-15
+- MiniMed - Software Engineer 1 - Mobile Apps (San Diego, CA) https://mdtkangaroo.wd108.myworkdayjobs.com/MiniMedCareers/job/San-Diego-California-United-States-of-America/Software-Engineer-I---Mobile-Apps_R-802737 · posted 2026-12-15
+- Peraton - Physical Scientist/Software Developer (John C. Stennis Space Center, MS) https://careers-peraton.icims.com/jobs/184572/job?mobile=true&needsRedirect=false · posted 2026-12-15
