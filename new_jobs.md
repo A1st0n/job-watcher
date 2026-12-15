@@ -7191,3 +7191,12 @@
 - Motorola Solutions - Sales Cloud Intern (Bangalore offsite, India) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-offsite-India/Sales-Cloud-Intern_R69626 · posted 2026-12-15
 - Motorola Solutions - GenAI & Machine Learning Intern (Bangalore offsite, India) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-offsite-India/GenAI---Machine-Learning-Intern_R69256 · posted 2026-12-15
 - Vermeer - IT Software Engineer (Remote in USA) https://vermeer.wd5.myworkdayjobs.com/externalcareersite/job/USA---Remote/IT-Software-Engineer_REQ-22659 · posted 2026-12-15
+- Leidos - Helpdesk IT Support Intern (Washington, DC) https://leidos.wd5.myworkdayjobs.com/External/job/Washington-DC/Helpdesk-IT-Support-Intern_R-00199072 · posted 2026-12-15
+- CACI - Software Development/Engineer Intern - Summer 2027 (Remote (Any State)) https://caci.wd1.myworkdayjobs.com/External/job/Remote-Any-State/Software-Development-Engineer-Intern---Summer-2027_334752 · posted 2026-12-15
+- Honeywell - Intern Bachelors Cyber Sec (Bengaluru, Karnataka, India) https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/163962 · posted 2026-12-15
+- CoW DAO - Software/Data Engineer (Remote in Portugal, Remote in Germany, Remote in UK, Remote in Italy) https://jobs.ashbyhq.com/cow-dao/c4e8320d-9032-4777-84d5-95abc29f8ad8/application?embed=true · posted 2026-12-15
+- RFA Engineering - Systems Engineer (Dubuque, IA) https://recruiting2.ultipro.com/RFA1000RFAE/JobBoard/c6360fd1-bd6a-45b8-984f-6d7b65050c8b/OpportunityDetail?opportunityId=91136134-b3e5-41a8-8514-d25755be0dcc · posted 2026-12-15
+- RFA Engineering - Application Software Engineer 1 (Eden Prairie, MN) https://recruiting2.ultipro.com/RFA1000RFAE/JobBoard/c6360fd1-bd6a-45b8-984f-6d7b65050c8b/OpportunityDetail?opportunityId=2b5688b9-4ce8-4da8-9909-5a8c783c9d03 · posted 2026-12-15
+- RFA Engineering - Embedded Software Engineer (Dubuque, IA) https://recruiting2.ultipro.com/RFA1000RFAE/JobBoard/c6360fd1-bd6a-45b8-984f-6d7b65050c8b/OpportunityDetail?opportunityId=82cfbe4e-b3cf-46d9-bb79-a18a9d08c42b · posted 2026-12-15
+- RFA Engineering - Entry Level Software Engineer (Dubuque, IA) https://recruiting2.ultipro.com/RFA1000RFAE/JobBoard/c6360fd1-bd6a-45b8-984f-6d7b65050c8b/OpportunityDetail?opportunityId=209c7b7f-cd94-47ce-854c-e9be9df91db1 · posted 2026-12-15
+- Peraton - Physical Scientist/Software Developer (John C. Stennis Space Center, MS) https://peraton.jibeapply.com/jobs/184572?icims=1&lang=en-us · posted 2026-12-15
