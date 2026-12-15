@@ -7215,3 +7215,5 @@
 - Motorola Solutions - Software Developer Intern (Utah) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Utah-Remote-Work/Software-Development-Intern---Summer-2027-Internship_R70446 · posted 2026-12-15
 - Renesas Electronics - Embedded Electronics Intern (Bourne End, UK) https://jobs.smartrecruiters.com/RenesasElectronics/744000167214530 · posted 2026-12-15
 - Actfore - Junior Data Scientist (Reston, VA) https://actfore.bamboohr.com/careers/58/ · posted 2026-12-15
+- PayPal - Data Science Intern (Chennai, Tamil Nadu, India) https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Data-Science-Intern_R0139639 · posted 2026-12-15
+- Accenture Federal - Junior Cloud Administrator (Hill AFB, UT) https://boards.greenhouse.io/accenturefederalservices/jobs/4735726006?gh_jid=4735726006 · posted 2026-12-15
