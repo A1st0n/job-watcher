@@ -7226,3 +7226,5 @@
 - GE Aerospace - R5041604 Data Science and AI Digital Technology Intern (Queretaro) https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite/job/Queretaro/R5041604-Data-Science-and-AI-Digital-Technology-Intern_R5044686-2 · posted 2026-12-15
 - RTX - Systems Engineer I - AMRAAM (US-AZ-TUCSON-848 ~ 1151 E Hermans Rd ~ BLDG 848) https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-AZ-TUCSON-848--1151-E-Hermans-Rd--BLDG-848/Systems-Engineer-I---AMRAAM_01894379 · posted 2026-12-15
 - Fannie Mae - Campus – Data Science Intern (Analytics & Modeling Program) (Washington, DC) https://fanniemae.wd1.myworkdayjobs.com/FannieMaeCareers/job/Washington-DC/Campus---Data-Science-Intern--Analytics---Modeling-Program-_JR2815 · posted 2026-12-15
+- CACI - Application Developer Intern - Summer 2027 (King George, VA, US) https://caci.wd1.myworkdayjobs.com/External/job/King-George-VA-US/Application-Developer-Intern---Summer-2027_336149 · posted 2026-12-15
+- RAVE Aerospace - Manufacturing Software Engineering Intern (Brea, CA) https://apply.workable.com/raveaerospace/j/D583C1C288/apply · posted 2026-12-15
