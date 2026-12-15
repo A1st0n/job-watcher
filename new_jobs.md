@@ -7172,3 +7172,4 @@
 - Hewlett Packard Enterprise - Cloud Software Developer (Sunnyvale, CA) https://hpe.wd5.myworkdayjobs.com/WFMathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Software-Developer_1216528-1 · posted 2026-12-06
 - Micron - Intern - Data Scientist (Fab 10N/X, Singapore) https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---Data-Scientist_JR118294-1 · posted 2026-12-15
 - eBay - Intern SWE, Cloud DB & Storage (Dublin) https://ebay.wd5.myworkdayjobs.com/apply/job/Dublin/Intern-SWE--Cloud-DB---Storage_R0077961 · posted 2026-12-15
+- Rockwell Automation - Software Engineering Intern (Singapore, Singapore) https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Singapore-Singapore/Software-Engineering-Intern_R26-6296 · posted 2026-12-15
