@@ -7236,3 +7236,17 @@
 - Draper - Hardware Embedded Software Engineer (Cambridge, MA) https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Hardware-Embedded-Software-Engineer_JR003251 · posted 2026-12-15
 - L3Harris Technologies - Associate Software Engineer New Grad (Salt Lake City, UT) https://jobs.l3harris.com/job/Salt-Lake-City-Associate,-Software-Engineer-UT-84116/1458805500/?ats=successfactors · posted 2026-12-15
 - Caterpillar - IT Generalist Apprentice (Nashville, TN) https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Nashville-Tennessee/IT-Generalist-Apprentice_R0000409729 · posted 2026-12-15
+- Shield AI - Software Engineer Co-op - Hardware Test (Seattle, WA) https://jobs.ashbyhq.com/shield/489116f1-7611-4c12-949e-b03bfc36b333/application?embed=true · posted 2026-12-15
+- Metropolitan Transportation Authority - Open Data Engineer Intern (NYC) https://jobs.jobvite.com/metropolitantransportationauthority/job/otDdBfwE?nl=1&nl=1&fr=false · posted 2026-12-15
+- Corcept Therapeutics - Data Science & Engineering Intern - Market Planning & Operations (Redwood City, CA) https://www.corcept.com/careers/current-opportunities/?gh_jid=6290310004 · posted 2026-12-15
+- Air Space Intelligence - Software Engineer Intern (Boston, MA) https://jobs.ashbyhq.com/airspace-intelligence.com/210a7893-d9e1-4f75-9efb-cbe7879ed018/application?embed=true · posted 2026-12-15
+- Businessolver - Software Engineer Intern (Remote in USA) https://www.businessolver.com/careers/openings/?gh_jid=8487756 · posted 2026-12-15
+- Motorola Solutions - Embedded Software Engineer (Schaumburg, IL) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Embedded-Software-Engineer_R71727 · posted 2026-12-15
+- DMC Engineering - Entry Level Software Engineer (Seattle, WA, Chicago, IL) https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5511361008 · posted 2026-12-15
+- Hewlett Packard Enterprise - Storage Systems/Software Engineer (Andover, MA) https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Andover-Massachusetts-United-States-of-America/Storage-Systems-Software-Engineer_1220196-2 · posted 2026-12-15
+- SEI - AI & Data Decision Analyst (Oaks, PA) https://seic.wd1.myworkdayjobs.com/SEI_Global_Services/job/USA---PA---Oaks/AI---Data-Decision-Analyst_R0039465 · posted 2026-12-15
+- Nordson - Software Engineer 1 (Carlsbad, CA) https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/USA---California---Carlsbad/Software-Engineer-I_REQ54101 · posted 2026-12-15
+- Trinzic - Junior Software Engineer (Beavercreek, OH) https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Beavercreek-Ohio/Junior-Software-Engineer_R3002261 · posted 2026-12-15
+- KLA - Full Stack Software Engineer (Ann Arbor, MI) https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Full-Stack-Software-Engineer_2644649 · posted 2026-12-15
+- Newell Brands - AI Solutions Analyst (Atlanta, GA) https://jobs.newellbrands.com/job/Atlanta-AI-Talent-Development-Program,-Analyst-Geor/1458817100/?ats=successfactors · posted 2026-12-15
+- KLA - AI Deep Learning and Image Processing Engineer (Milpitas, CA) https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/AI-Deep-Learning-and-Image-Processing-Engineer_2638582 · posted 2026-12-15
