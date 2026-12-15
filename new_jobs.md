@@ -7186,3 +7186,4 @@
 - Triple Point - Junior Developer (London, UK) https://job-boards.eu.greenhouse.io/triplepointllp/jobs/5073624101 · posted 2026-12-15
 - Accredited Insurance - Associate Data Engineer (London, UK) https://accredited.pinpointhq.com/en/postings/9ea49363-6e75-4929-80fa-ae4d42a4d857?ats=pinpointhq · posted 2026-12-15
 - Cirrus Logic - Graduate Product Test Engineer (Edinburgh, UK) https://jobs.eu.lever.co/cirrus/bc7ca5bc-a26b-4a49-91e8-101a954f3467/apply · posted 2026-12-15
+- Unisys - Software Engineer Intern (Eagan, MN) https://unisys.wd5.myworkdayjobs.com/en-US/External/job/Eagan-MN-United-States-of-America/Software-Engineer-Intern_REQ575422 · posted 2026-12-15
