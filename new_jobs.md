@@ -7187,3 +7187,7 @@
 - Accredited Insurance - Associate Data Engineer (London, UK) https://accredited.pinpointhq.com/en/postings/9ea49363-6e75-4929-80fa-ae4d42a4d857?ats=pinpointhq · posted 2026-12-15
 - Cirrus Logic - Graduate Product Test Engineer (Edinburgh, UK) https://jobs.eu.lever.co/cirrus/bc7ca5bc-a26b-4a49-91e8-101a954f3467/apply · posted 2026-12-15
 - Unisys - Software Engineer Intern (Eagan, MN) https://unisys.wd5.myworkdayjobs.com/en-US/External/job/Eagan-MN-United-States-of-America/Software-Engineer-Intern_REQ575422 · posted 2026-12-15
+- Motorola Solutions - AI Automation - Intern (Bangalore, India) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/AI-Automation---Intern_R71000 · posted 2026-12-15
+- Motorola Solutions - Sales Cloud Intern (Bangalore offsite, India) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-offsite-India/Sales-Cloud-Intern_R69626 · posted 2026-12-15
+- Motorola Solutions - GenAI & Machine Learning Intern (Bangalore offsite, India) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-offsite-India/GenAI---Machine-Learning-Intern_R69256 · posted 2026-12-15
+- Vermeer - IT Software Engineer (Remote in USA) https://vermeer.wd5.myworkdayjobs.com/externalcareersite/job/USA---Remote/IT-Software-Engineer_REQ-22659 · posted 2026-12-15
