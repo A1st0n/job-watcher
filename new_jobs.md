@@ -7228,3 +7228,11 @@
 - Fannie Mae - Campus – Data Science Intern (Analytics & Modeling Program) (Washington, DC) https://fanniemae.wd1.myworkdayjobs.com/FannieMaeCareers/job/Washington-DC/Campus---Data-Science-Intern--Analytics---Modeling-Program-_JR2815 · posted 2026-12-15
 - CACI - Application Developer Intern - Summer 2027 (King George, VA, US) https://caci.wd1.myworkdayjobs.com/External/job/King-George-VA-US/Application-Developer-Intern---Summer-2027_336149 · posted 2026-12-15
 - RAVE Aerospace - Manufacturing Software Engineering Intern (Brea, CA) https://apply.workable.com/raveaerospace/j/D583C1C288/apply · posted 2026-12-15
+- Fannie Mae - Data Science Intern - Analytics & Modeling Program (Washington, DC) https://fanniemae.wd1.myworkdayjobs.com/FannieMaeCareers/job/Washington-DC/Campus---Data-Science-Intern--Analytics---Modeling-Program-_JR2815 · posted 2026-08-20
+- Scotiabank - GBM Trade Floor Technology Consultant Full Stack Developer Co-op Intern (Toronto, ON, Canada) https://jobs.scotiabank.com/job/Toronto-GBM-Trade-Floor-Technology-Consultant-InternshipCo-op-Summer-2027-(12-16-Months)-ON/605898017/?ats=successfactors · posted 2026-12-15
+- Silna Health - Applied AI Engineer Intern (NYC) https://jobs.ashbyhq.com/silnahealth.com/46da25e7-e7c7-48e2-9973-4df9fe1bcd5f/application?embed=true · posted 2026-12-15
+- Meta - Research Science Intern - Optimization and ML (Redmond, WA) https://www.metacareers.com/jobs/1209043004893414 · posted 2026-12-15
+- TriNet - Software Engineer (Remote in USA, Atlanta, GA) https://fa-etgw-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3004087 · posted 2026-10-12
+- Draper - Hardware Embedded Software Engineer (Cambridge, MA) https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Hardware-Embedded-Software-Engineer_JR003251 · posted 2026-12-15
+- L3Harris Technologies - Associate Software Engineer New Grad (Salt Lake City, UT) https://jobs.l3harris.com/job/Salt-Lake-City-Associate,-Software-Engineer-UT-84116/1458805500/?ats=successfactors · posted 2026-12-15
+- Caterpillar - IT Generalist Apprentice (Nashville, TN) https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Nashville-Tennessee/IT-Generalist-Apprentice_R0000409729 · posted 2026-12-15
