@@ -7139,3 +7139,16 @@
 - Skydio - Camera Systems Engineering Intern (San Mateo, CA) https://jobs.ashbyhq.com/skydio/d0434556-f668-45f5-a20f-8cebc9565a52/application?embed=true · posted 2026-12-15
 - Carnival Corporation - Casino Marketing Analytics & AI Automation Intern (Seattle, WA, Miami, FL, Doral, FL, Fort Lauderdale, FL) https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14624 · posted 2026-12-15
 - Leidos - Software Developer (Eagan, MN) https://leidos.wd5.myworkdayjobs.com/External/job/Eagan-MN/Software-Developer_R-00199173 · posted 2026-12-14
+- Sun Life - Associate Software Engineer (Waterloo, ON, Canada) https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Waterloo-Ontario/Student--Associate-Software-Engineer--Winter-2027-_JR00127614 · posted 2026-09-03
+- Celestica - Engineering AI Development Intern (Toronto, ON, Canada) https://careers.celestica.com/job/Toronto-Student-Intern,-Engineering-AI-Development-ON/1460691233/?ats=successfactors · posted 2026-12-15
+- AMETEK - Software Engineer Intern (Leicester, UK) https://jobs.ametek.com/job/Leicester-Student-Placement-Software-Engineer-LEC-LE49JD/1457508400/?ats=successfactors · posted 2026-12-15
+- Celestica - Student Intern - Software & Hardware Engineer (Austin, TX) https://careers.celestica.com/job/Austin-Student-Intern,-Software-&-Hardware-Engineer-TX-73301/1450863433/?ats=successfactors · posted 2026-12-15
+- Celestica - AI Agent Developer and Sales Enablement Intern - Growth Enablement / Commercial Excellence (Ontario, Canada) https://careers.celestica.com/job/Remote-Employee-Canada-Student-Intern,-AI-Agent-Developer-and-Sales-Enablement-ON/1460765233/?ats=successfactors · posted 2026-12-15
+- AMETEK - Engineering Automation and AI Intern (San Diego, CA) https://jobs.ametek.com/job/San-Diego-Engineering-Automation-and-AI-Intern-CA-92121/1457438800/?ats=successfactors · posted 2026-12-15
+- AMETEK - AI & Analytics Intern (Houston, TX) https://jobs.ametek.com/job/Houston-AI-&-Analytics-Intern-TX-77064/1454377600/?ats=successfactors · posted 2026-12-15
+- AMETEK - AI Automation Intern (Orange, CA, Irvine, CA) https://jobs.ametek.com/job/Orange-AI-Automation-Intern-CA-92865/1420689600/?ats=successfactors · posted 2026-12-15
+- Tahoe Therapeutics - Machine Learning Research Intern (South SF) https://jobs.lever.co/tahoebio-ai/8c201ed5-7ee1-4fdf-aa6b-fa8efb43c336/apply · posted 2026-12-15
+- WSP - Data Science Intern (Exton, PA) https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-27074 · posted 2026-12-15
+- Celestica - Software Engineer Graduate Development Program - Software (Austin, TX) https://careers.celestica.com/job/Austin-Engineer,-Software-Graduate-Development-Program-TX-73301/1458031533/?ats=successfactors · posted 2026-12-15
+- Super Micro Computer - Software Engineer - Switch Design (San Jose, CA) https://jobs.supermicro.com/job/San-Jose-Software-Engineer-Switch-Design-Cali/1458631000/?ats=successfactors · posted 2026-12-15
+- Super Micro Computer - Software Engineer (San Jose, CA) https://jobs.supermicro.com/job/San-Jose-Software-Engineer-Cali/1458633100/?ats=successfactors · posted 2026-12-15
