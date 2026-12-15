@@ -7135,3 +7135,7 @@
 - Capgemini - Junior AI-Native Software Engineer (NYC, Atlanta, GA) https://careers.capgemini.com/job/New-York-Junior-AI-Native-Software-Engineer/1466031033/?ats=successfactors · posted 2026-12-15
 - LabCorp - Associate Data Scientist (Remote in USA) https://labcorp.wd1.myworkdayjobs.com/external/job/USA---Remote---Michigan---Eastern-Time/Associate-Data-Scientist_2642402 · posted 2026-12-14
 - Apple - Embedded Systems Engineer (Austin, TX) https://jobs.apple.com/en-us/details/200698884 · posted 2026-12-15
+- Airbus - Engineering Applications Developer Intern (Wichita, KS) https://ag.wd3.myworkdayjobs.com/Airbus/job/Wichita-KS/Long-term-Internship---Engineering-Applications-Developer_JR10458337 · posted 2026-12-14
+- Skydio - Camera Systems Engineering Intern (San Mateo, CA) https://jobs.ashbyhq.com/skydio/d0434556-f668-45f5-a20f-8cebc9565a52/application?embed=true · posted 2026-12-15
+- Carnival Corporation - Casino Marketing Analytics & AI Automation Intern (Seattle, WA, Miami, FL, Doral, FL, Fort Lauderdale, FL) https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14624 · posted 2026-12-15
+- Leidos - Software Developer (Eagan, MN) https://leidos.wd5.myworkdayjobs.com/External/job/Eagan-MN/Software-Developer_R-00199173 · posted 2026-12-14
