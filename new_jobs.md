@@ -7152,3 +7152,4 @@
 - Celestica - Software Engineer Graduate Development Program - Software (Austin, TX) https://careers.celestica.com/job/Austin-Engineer,-Software-Graduate-Development-Program-TX-73301/1458031533/?ats=successfactors · posted 2026-12-15
 - Super Micro Computer - Software Engineer - Switch Design (San Jose, CA) https://jobs.supermicro.com/job/San-Jose-Software-Engineer-Switch-Design-Cali/1458631000/?ats=successfactors · posted 2026-12-15
 - Super Micro Computer - Software Engineer (San Jose, CA) https://jobs.supermicro.com/job/San-Jose-Software-Engineer-Cali/1458633100/?ats=successfactors · posted 2026-12-15
+- HP - Software Internship Roles - HP Solutions (HPS) (3 Locations) https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Spring-Texas-United-States/Software-Internship-Roles---HP-Solutions--HPS-_3167906-1 · posted 2026-12-15
