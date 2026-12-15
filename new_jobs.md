@@ -7153,3 +7153,6 @@
 - Super Micro Computer - Software Engineer - Switch Design (San Jose, CA) https://jobs.supermicro.com/job/San-Jose-Software-Engineer-Switch-Design-Cali/1458631000/?ats=successfactors · posted 2026-12-15
 - Super Micro Computer - Software Engineer (San Jose, CA) https://jobs.supermicro.com/job/San-Jose-Software-Engineer-Cali/1458633100/?ats=successfactors · posted 2026-12-15
 - HP - Software Internship Roles - HP Solutions (HPS) (3 Locations) https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Spring-Texas-United-States/Software-Internship-Roles---HP-Solutions--HPS-_3167906-1 · posted 2026-12-15
+- Infleqtion - Embedded Systems Intern - Hardware Acceleration for QEC (Madison, WI, Chicago, IL, Louisville, CO) https://apply.workable.com/coldquanta/j/588EF5FDD7/apply · posted 2026-12-15
+- Infleqtion - Embedded Systems Intern - Time-Sensitive Networks (Madison, WI, Chicago, IL, Louisville, CO) https://apply.workable.com/coldquanta/j/08C5925B21/apply · posted 2026-12-15
+- Infleqtion - Embedded Systems Intern - Distributed Online Decoders (Madison, WI, Chicago, IL, Louisville, CO) https://apply.workable.com/coldquanta/j/27D1E1EC6A/apply · posted 2026-12-15
