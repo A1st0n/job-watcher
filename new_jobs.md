@@ -7250,3 +7250,12 @@
 - KLA - Full Stack Software Engineer (Ann Arbor, MI) https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Full-Stack-Software-Engineer_2644649 · posted 2026-12-15
 - Newell Brands - AI Solutions Analyst (Atlanta, GA) https://jobs.newellbrands.com/job/Atlanta-AI-Talent-Development-Program,-Analyst-Geor/1458817100/?ats=successfactors · posted 2026-12-15
 - KLA - AI Deep Learning and Image Processing Engineer (Milpitas, CA) https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/AI-Deep-Learning-and-Image-Processing-Engineer_2638582 · posted 2026-12-15
+- Oregon State University - EECS Graduate Student Web Developer Intern (Corvallis, OR) https://oregonstate.wd501.myworkdayjobs.com/OSU_Careers_Site/job/Corvallis-Main-Campus/EECS-Graduate-Student-Web-Developer_JR0002215 · posted 2026-12-15
+- APEX Analytix - AI Engineer Intern (Greensboro, NC) https://ats.rippling.com/apexanalytix-careers/jobs/bf0a87a4-6760-454e-adad-3c6164cfacc7 · posted 2026-12-15
+- Microsoft - Research Intern - AI GPU Optimization for Inference (Redmond, WA) https://apply.careers.microsoft.com/careers/job/1970393557138831 · posted 2026-12-15
+- AbbVie - Global Patient Safety Advanced Capabilities & AI Acceleration Intern (North Chicago, IL) https://jobs.smartrecruiters.com/AbbVie/3743990017463056 · posted 2026-12-15
+- CACI - Application Developer Intern (King George, VA) https://caci.wd1.myworkdayjobs.com/external/job/King-George-VA-US/Application-Developer-Intern---Summer-2027_336149 · posted 2026-12-15
+- Tesla - Software Engineer Intern - SI Infrastructure (Palo Alto, CA) https://www.tesla.com/careers/search/job/293013 · posted 2026-12-15
+- Accenture - AI Native Engineer - Technology (Boston, MA, Seattle, WA, Houston, TX, SF, Austin, TX, Detroit, MI, LA, Morristown, NJ, Dallas, TX, Philadelphia, PA, Chicago, IL, Charlotte, NC, Arlington County, Arlington, VA, Minneapolis, MN, Atlanta, GA) https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/IL---Chicago/Entry-Level-Technology-Development-Program---Full-Time-AI-Native-Analyst---NAELFY27_R00372691 · posted 2026-12-15
+- Stuller - Digital Systems Engineer (Lafayette, LA) https://secure4.saashr.com/ta/6052029.careers?ShowJob=1057276932&lang=en-US · posted 2026-12-15
+- Amentum - Entry Level Software Engineer (Dahlgren, VA) https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0177710 · posted 2026-12-15
