@@ -7263,3 +7263,10 @@
 - Home Depot - 2027 Summer Internship - Data Science & Analytics (STORE SUPPORT CENTER, ATLANTA - 9090) https://homedepot.wd5.myworkdayjobs.com/CareerDepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/XMLNAME-2027-Summer-Internship---Data-Science---Analytics_Req191968 · posted 2026-12-15
 - Lockheed Martin - Data Engineer-Intern (Virtual Two, CO) https://lockheedmartin.eightfold.ai/careers/job/996478360352 · posted 2026-12-15
 - GE Vernova - Software Intern (Chennai) https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Chennai/Intern_R5061434-2 · posted 2026-12-15
+- Intel - Agentic AI - Data Science & Analytics (Graduate Intern) (US, Oregon, Hillsboro) https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Agentic-AI---Data-Science---Analytics--Graduate-Intern-_JR0290044 · posted 2026-12-15
+- Lockheed Martin - Flight Test Engineering Intern (Patuxent River, MD) https://lockheedmartin.eightfold.ai/careers/job/996477358272 · posted 2026-12-15
+- Roblox - [2027] Engine Software Engineer, Early Career (San Mateo, CA, United States) https://careers.roblox.com/jobs/8435831?gh_jid=8435831 · posted 2026-12-15
+- Roblox - [2027] Frontend Software Engineer, Early Career (San Mateo, CA, United States) https://careers.roblox.com/jobs/8430269?gh_jid=8430269 · posted 2026-12-15
+- Roblox - [2027] Machine Learning Engineer, Early Career (San Mateo, CA, United States) https://careers.roblox.com/jobs/8486186?gh_jid=8486186 · posted 2026-12-15
+- Roblox - [2027] Security Software Engineer, Early Career (San Mateo, CA, United States) https://careers.roblox.com/jobs/8431693?gh_jid=8431693 · posted 2026-12-15
+- Roblox - [2027] Software Engineer, Rendering - Early Career (Vancouver, British Columbia, Canada) https://careers.roblox.com/jobs/8435829?gh_jid=8435829 · posted 2026-12-15
