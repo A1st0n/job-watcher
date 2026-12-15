@@ -7121,3 +7121,17 @@
 - Kafene - Revenue Operations Automation Engineer (Remote in USA) https://jobs.ashbyhq.com/kafene/31972f87-adeb-482f-a44e-1af758ff1d7c/application?embed=true · posted 2026-12-14
 - FirstCash - IT Hardware Repair Technician (Fort Worth, TX) https://jobs.jobvite.com/firstcash-holdings-inc/job/otzXAfwj?nl=1&nl=1&fr=false · posted 2026-11-17
 - York Space Systems - SkillBridge - Flight Software (Greenwood Village, CO) https://jobs.dayforcehcm.com/en-US/yss/CANDIDATEPORTAL/jobs/3960 · posted 2026-09-17
+- Skydio - Camera Systems Engineering Intern - Summer 2027 (San Mateo, California, United States) https://jobs.ashbyhq.com/skydio/d0434556-f668-45f5-a20f-8cebc9565a52 · posted 2026-12-15
+- Robinhood - Software Engineer Intern - Android - Summer 2027 (Menlo Park, CA, NYC) https://boards.greenhouse.io/robinhood/jobs/8142961 · posted 2026-09-14
+- Lilly USA - Embodied AI Engineer Intern - Advanced Intelligence - Real-World Manufacturing (Indianapolis, IN) https://lilly.wd115.myworkdayjobs.com/cmp/job/US-Indianapolis-IN/Advanced-Intelligence-PhD-Embodied-AI-for-Real-World-Manufacturing-Internship_R-116771 · posted 2026-12-07
+- Intel - Firmware Development Undergraduate Engineer Intern (Santa Clara, CA, Hillsboro, OR, Folsom, CA) https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-California-Santa-Clara/Firmware-Development-Undergraduate-Engineer_JR0290066 · posted 2026-12-14
+- Intel - Software Engineer Intern (Hillsboro, OR) https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/Software-Engineer-Undergraduate-Intern_JR0290009 · posted 2026-12-14
+- KLA - Software Engineer Intern - Tooling Analytics & Automation (Ann Arbor, MI, Phoenix, AZ) https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Software-Engineering-Intern---Tooling-Analytics---Automation_2643517 · posted 2026-12-14
+- Panasonic Holdings - Legal Technology & AI Intern (New Jersey) https://careers.na.panasonic.com/jobs/56136?icims=1&lang=en-us · posted 2026-12-14
+- Workday - Data Scientist Intern (Pleasanton, CA) https://workday.wd5.myworkdayjobs.com/Workday_Early_Career/job/USA-CA-Pleasanton/Data-Scientist-Intern_JR-0112541 · posted 2026-12-14
+- Commonwealth of Massachusetts - IT Application Business Analyst Developer Co-op (Boston, MA) https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007U0 · posted 2026-12-14
+- Commonwealth of Massachusetts - GIS AI Data Engineer Co-op (Boston, MA) https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007TM · posted 2026-12-14
+- Commonwealth of Massachusetts - AI Engineering Co-op Intern (Boston, MA) https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007U1 · posted 2026-12-14
+- Capgemini - Junior AI-Native Software Engineer (NYC, Atlanta, GA) https://careers.capgemini.com/job/New-York-Junior-AI-Native-Software-Engineer/1466031033/?ats=successfactors · posted 2026-12-15
+- LabCorp - Associate Data Scientist (Remote in USA) https://labcorp.wd1.myworkdayjobs.com/external/job/USA---Remote---Michigan---Eastern-Time/Associate-Data-Scientist_2642402 · posted 2026-12-14
+- Apple - Embedded Systems Engineer (Austin, TX) https://jobs.apple.com/en-us/details/200698884 · posted 2026-12-15
