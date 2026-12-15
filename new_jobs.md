@@ -7177,3 +7177,6 @@
 - Judi Health - AI Solutions Intern (NYC) https://job-boards.greenhouse.io/judihealth/jobs/5477146008 · posted 2026-11-10
 - Johnson & Johnson - Junior SAP Datasphere Developer (2 Locations) https://jj.wd5.myworkdayjobs.com/Jj/job/PENJERLA-Telangana-India/Junior-SAP-Datasphere-Developer_R-116331 · posted 2026-12-15
 - Akamai Technologies - Software Engineer (United States) https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3505 · posted 2026-12-15
+- Red Bull - Data Science Intern (Morristown, NJ) https://jobs.smartrecruiters.com/RedBull/744000167090889 · posted 2026-12-15
+- Avanade - Data Engineer New Grad (Toronto, ON, Canada) https://accenture.wd103.myworkdayjobs.com/AvanadeCareers/job/Toronto-40-King-St-W-Corp/Data-Engineer--Graduate-Opportunity_R00381289 · posted 2026-12-11
+- Accenture - Software Developer (Hanover, MD) https://boards.greenhouse.io/accenturefederalservices/jobs/4720695006 · posted 2026-10-16
