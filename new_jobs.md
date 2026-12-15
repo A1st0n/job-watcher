@@ -7223,3 +7223,4 @@
 - MiniMed - Software Engineer 1 - Mobile Apps (San Diego, CA) https://mdtkangaroo.wd108.myworkdayjobs.com/MiniMedCareers/job/San-Diego-California-United-States-of-America/Software-Engineer-I---Mobile-Apps_R-802737 · posted 2026-12-15
 - Peraton - Physical Scientist/Software Developer (John C. Stennis Space Center, MS) https://careers-peraton.icims.com/jobs/184572/job?mobile=true&needsRedirect=false · posted 2026-12-15
 - Lockheed Martin - Data Engineer- Intern (Colorado Springs, CO, Virtual Two, CO) https://lockheedmartin.eightfold.ai/careers/job/996478360115 · posted 2026-12-15
+- GE Aerospace - R5041604 Data Science and AI Digital Technology Intern (Queretaro) https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite/job/Queretaro/R5041604-Data-Science-and-AI-Digital-Technology-Intern_R5044686-2 · posted 2026-12-15
