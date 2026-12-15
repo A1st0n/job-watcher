@@ -7090,3 +7090,34 @@
 - Amplitude - Software Engineer 1 - Session Replay - Infrastructure (Vancouver, BC, Canada) https://jobs.ashbyhq.com/amplitude/6188144e-15cc-4044-aba8-6f5e9e33291f/application?embed=true · posted 2026-12-14
 - Adobe - Software Development Engineer (Seattle, WA) https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/Software-Development-Engineer---2027-University-Graduate_R173579 · posted 2026-12-14
 - Amplitude - Software Engineer 1 - Session Replay - Product Engineering (Vancouver, BC, Canada) https://jobs.ashbyhq.com/amplitude/7b701a7d-c084-4688-9952-ae69981ab9bc/application?embed=true · posted 2026-12-14
+- Leidos - Cybersecurity Intern (Camp Springs, MD) https://leidos.wd5.myworkdayjobs.com/External/job/Camp-Springs-MD/Cybersecurity-Intern_R-00199155-1 · posted 2026-12-15
+- Bombardier - Software Engineer Intern (Wichita, KS) https://jobs.bombardier.com/job/Wichita-Software-Engineering-Intern-(Year-round)-KS-67209/1459029933/?ats=successfactors · posted 2026-12-14
+- Crocs - Applied AI Intern (Broomfield, CO) https://careers-crocsinc.jobs.hr.cloud.sap/job/Broomfield-Applied-AI-Intern-CO-80021/1458018500/?ats=successfactors · posted 2026-12-14
+- Synopsys - AI Engineer Intern (Sunnyvale, CA) https://synopsys.avature.net/careers/JobDetail/20050 · posted 2026-12-14
+- Salesforce - AI Builder Intern (NYC) https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300 · posted 2026-12-14
+- Kyowa Kirin - Data & AI Intern (Marlow, UK) https://careers-kyowa-kirin.icims.com/jobs/3801/job?mobile=true&needsRedirect=false · posted 2026-12-14
+- Analog Devices - AI/ML Research Intern (Boston, MA, San Jose, CA) https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Boston/AI-ML-Research-Intern--Physical-Intelligence--PhD-_R269545 · posted 2026-12-14
+- Royal Bank of Canada - AI Engineer Intern - HR (Toronto, ON, Canada) https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---HR--AI-Engineer-Intern--4-Months-_R-0000194607-1 · posted 2026-12-14
+- Staples - Marketing Technology Software Engineer Intern (Framingham, MA) https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/77119 · posted 2026-12-14
+- Starkey - Software Engineer Intern (Eden Prairie, MN) https://recruiting2.ultipro.com/sta1003stark/JobBoard/aa9d7813-93e5-4731-9f45-8ccb56bea5fd/OpportunityDetail?opportunityId=cc2cedc6-691e-44b7-8e24-b950320792f7 · posted 2026-12-14
+- Heron Power - Software Engineer Intern - Connected Systems (Scotts Valley, CA) http://jobs.ashbyhq.com/heron-power/db650c10-6375-4fdf-a246-6e32f47c819f/application?embed=true · posted 2026-12-14
+- Skydio - Wireless Software Engineer Intern (San Mateo, CA) https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639/application?embed=true · posted 2026-12-14
+- York Space Systems - Flight Software Engineer Intern (Greenwood Village, CO) https://jobs.dayforcehcm.com/en-US/yss/CANDIDATEPORTAL/jobs/3805 · posted 2026-09-02
+- CNX Resources - AI Intern (Canonsburg, PA) https://jobs.dayforcehcm.com/en-US/cnx/cnxcandidateportal/jobs/1630 · posted 2026-12-07
+- York Space Systems - Ground Software Engineer Intern (Greenwood Village, CO) https://jobs.dayforcehcm.com/en-US/yss/CANDIDATEPORTAL/jobs/4902 · posted 2026-11-24
+- HiArc - Software Engineering Intern (Merrimack, NH) https://jobs.dayforcehcm.com/en-US/twentysixd/KMCAREERSITE/jobs/10123 · posted 2026-11-11
+- Farm Credit Bank of Texas - Data Engineer Intern - Cloud Data Platform - ML & AI (Austin, TX) https://job-boards.greenhouse.io/farmcreditbankoftexas/jobs/4551802009 · posted 2026-12-14
+- Global Partners - IT Retail Level 2 Support Intern (Newton, MA) https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/IT-Retail-L2-Support-Intern_R0032295-1 · posted 2026-12-14
+- DMC Engineering - Test Systems Engineer Intern (Seattle, WA) https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5510719008 · posted 2026-12-14
+- Guardify - Software Engineer Intern (Omaha, NE) https://guardify.recruitee.com/o/software-engineering-intern-1 · posted 2026-12-14
+- Pekin Insurance - Data Engineer 1 (Pekin, IL) https://recruiting.ultipro.com/PEK1000PEKIN/JobBoard/f50c3047-3e5f-4b04-8da7-b988adac0b54/OpportunityDetail?opportunityId=4261ebac-0628-477a-ae44-c75b12c3837a · posted 2026-12-14
+- Qualcomm - Engineer – Modem Technologies - Modem Technologies Software (San Diego, CA) https://qualcomm.eightfold.ai/careers/job/446722650952 · posted 2026-12-14
+- Ryan - Full Stack AI Engineer (Washington, Houston, TX, Plano, TX, Atlanta, GA) https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Plano/Full-Stack-AI-Engineer_R0019979-1 · posted 2026-12-14
+- Northrop Grumman - Associate Software Systems Engineer - Engineering Knowledge Systems (Linthicum Heights, MD) https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Associate-Software-Systems-Engineer---Engineering-Knowledge-Systems---Linthicum-MD_R10264117 · posted 2026-12-14
+- TXSE - Core Exchange Developer (Dallas, TX) https://jobs.lever.co/txse/5853e3e9-24d2-4c36-b23f-d527fa911a21/apply · posted 2026-12-14
+- January - Applied Scientist - Machine Learning (NYC) https://jobs.ashbyhq.com/january/26901465-0cd7-4d2d-a201-318b46037c90/application?embed=true · posted 2026-12-14
+- Wolverine Trading - Entry Level C++ Software Engineer (Chicago, IL) https://wolve.pinpointhq.com/en/postings/942c46cb-5ba6-4902-b2e2-b982335603f7?ats=pinpointhq · posted 2026-12-14
+- Coats - Embedded Software Engineer 1 (La Vergne, TN) https://coatscompany.applytojob.com/apply/xmIXUT9gOS/Embedded-Software-Engineer-I · posted 2026-12-14
+- Kafene - Revenue Operations Automation Engineer (Remote in USA) https://jobs.ashbyhq.com/kafene/31972f87-adeb-482f-a44e-1af758ff1d7c/application?embed=true · posted 2026-12-14
+- FirstCash - IT Hardware Repair Technician (Fort Worth, TX) https://jobs.jobvite.com/firstcash-holdings-inc/job/otzXAfwj?nl=1&nl=1&fr=false · posted 2026-11-17
+- York Space Systems - SkillBridge - Flight Software (Greenwood Village, CO) https://jobs.dayforcehcm.com/en-US/yss/CANDIDATEPORTAL/jobs/3960 · posted 2026-09-17
