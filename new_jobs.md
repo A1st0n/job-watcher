@@ -7262,3 +7262,4 @@
 - Nvidia - Systems Software Engineer - New College Grad 2026 (US, OR, Hillsboro) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-OR-Hillsboro/Systems-Software-Engineer---New-College-Grad-2026_JR2017083 · posted 2026-12-15
 - Home Depot - 2027 Summer Internship - Data Science & Analytics (STORE SUPPORT CENTER, ATLANTA - 9090) https://homedepot.wd5.myworkdayjobs.com/CareerDepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/XMLNAME-2027-Summer-Internship---Data-Science---Analytics_Req191968 · posted 2026-12-15
 - Lockheed Martin - Data Engineer-Intern (Virtual Two, CO) https://lockheedmartin.eightfold.ai/careers/job/996478360352 · posted 2026-12-15
+- GE Vernova - Software Intern (Chennai) https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Chennai/Intern_R5061434-2 · posted 2026-12-15
