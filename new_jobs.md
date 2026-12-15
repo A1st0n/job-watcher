@@ -7200,3 +7200,18 @@
 - RFA Engineering - Embedded Software Engineer (Dubuque, IA) https://recruiting2.ultipro.com/RFA1000RFAE/JobBoard/c6360fd1-bd6a-45b8-984f-6d7b65050c8b/OpportunityDetail?opportunityId=82cfbe4e-b3cf-46d9-bb79-a18a9d08c42b · posted 2026-12-15
 - RFA Engineering - Entry Level Software Engineer (Dubuque, IA) https://recruiting2.ultipro.com/RFA1000RFAE/JobBoard/c6360fd1-bd6a-45b8-984f-6d7b65050c8b/OpportunityDetail?opportunityId=209c7b7f-cd94-47ce-854c-e9be9df91db1 · posted 2026-12-15
 - Peraton - Physical Scientist/Software Developer (John C. Stennis Space Center, MS) https://peraton.jibeapply.com/jobs/184572?icims=1&lang=en-us · posted 2026-12-15
+- CACI - Cyber Security Intern - Summer 2027 (Sterling, VA, US) https://caci.wd1.myworkdayjobs.com/External/job/Sterling-VA-US/Cyber-Security-Intern---Summer-2027_336141 · posted 2026-12-15
+- Motorola Solutions - Software Development Intern - Summer 2027 Internship (Utah Remote Work) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Utah-Remote-Work/Software-Development-Intern---Summer-2027-Internship_R70446 · posted 2026-12-15
+- Barclays - Customer and Digital Data Science Intern (London, UK) https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Canary-Wharf-1-Churchill-Place/XMLNAME-2027-Customer-and-Digital---Data-Science-Summer-Internship-Programme-London_JR-0000129301 · posted 2026-12-15
+- Whisker - Machine Learning Engineer Intern (Auburn Hills, MI) https://recruiting.paylocity.com/Recruiting/Jobs/Details/4734206 · posted 2026-12-15
+- Siemens - Graduate Research and Software Development Intern - Ops-Sw (Livonia, MI) https://siemens.avature.net/en_US/externaljobs/JobDetail/533027 · posted 2026-12-15
+- RFA Engineering - Software Engineer Intern (Dubuque, IA) https://recruiting2.ultipro.com/RFA1000RFAE/JobBoard/c6360fd1-bd6a-45b8-984f-6d7b65050c8b/OpportunityDetail?opportunityId=1037753a-6f29-4796-93b0-ca64925643cc · posted 2026-12-15
+- CACI - Software Development/Engineer Intern (Remote in USA) https://caci.wd1.myworkdayjobs.com/external/job/Remote-Any-State/Software-Development-Engineer-Intern---Summer-2027_334752 · posted 2026-12-15
+- Mackenzie Investments - Investment Management Intern - AI Fixed Income (Montreal, QC, Canada) https://careersen-mackenzieinvestments.icims.com/jobs/6844/job?mobile=true&needsRedirect=false · posted 2026-12-15
+- Ribbon - Software Engineering Co-op - Cloud SaaS Applications (Westford, MA) https://vhr-genband.wd1.myworkdayjobs.com/ribboncareers/job/USA-MA-Westford/Software-Engineering-Co-op---Cloud-SaaS-Applications_REQ-2026-3090 · posted 2026-12-15
+- Bloomberg - Digital Technology Solutions Level 6 Apprentice - Software Engineering (London, UK) https://bloomberg.avature.net/careers/JobDetail/46587 · posted 2026-12-15
+- Acumatica - Developer Intern (Montreal, QC, Canada) https://jobs.smartrecruiters.com/Acumatica/744000167242234 · posted 2026-12-15
+- University of Arkansas - Student Cloud Data Integration and Infrastructure Analytics Intern (Fayetteville, AR) https://uasys.wd5.myworkdayjobs.com/uasys/job/Fayetteville-AR/Student-Cloud-Data-Integration-and-Infrastructure-Analytics---Hourly_R0094768-1 · posted 2026-12-15
+- Motorola Solutions - Software Developer Intern (Utah) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Utah-Remote-Work/Software-Development-Intern---Summer-2027-Internship_R70446 · posted 2026-12-15
+- Renesas Electronics - Embedded Electronics Intern (Bourne End, UK) https://jobs.smartrecruiters.com/RenesasElectronics/744000167214530 · posted 2026-12-15
+- Actfore - Junior Data Scientist (Reston, VA) https://actfore.bamboohr.com/careers/58/ · posted 2026-12-15
