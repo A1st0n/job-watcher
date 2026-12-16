@@ -7319,3 +7319,8 @@
 - Lockheed Martin - Software Engineer Intern - Summer 2027 (Huntsville, AL) https://lockheedmartin.eightfold.ai/careers/job/996477783255 · posted 2026-12-16
 - RWS - AI Data Quality Rater (Remote in USA) https://jobs.lever.co/rws/b9b1b466-3df3-4ed8-9c6c-9fd894ce2369/apply · posted 2026-11-04
 - Fortinet - Software Engineer (Santa Clara, CA) https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/23620 · posted 2026-07-22
+- Motorola Solutions - Intern Frontend Developer (Krakow, Poland) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Krakow-Poland/Intern-Frontend-Developer_R71621 · posted 2026-12-16
+- Rockwell Automation - AI Agent & System Test Automation Intern (Singapore, Singapore) https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Singapore-Singapore/AI-Agent---System-Test-Automation-Intern_R26-6228 · posted 2026-12-16
+- Helsing - AI Research Intern - 3D Computer Vision - Spatial Intelligence Team (London, UK, Barcelona, Spain, Paris, France, Berlin, Germany, Munich, Germany) https://jobs.ashbyhq.com/282fac21-5bf2-4821-b2e2-c3b80daa375d/6fc5dcac-5449-493b-af25-2dfd90646c60/application?embed=true · posted 2026-07-30
+- Amazon - Software Development Engineer Apprentice (Edinburgh, UK) https://amazon.jobs/en/jobs/10598611/software-development-engineer-apprentice-48-month-fixed-term-contract · posted 2026-11-06
+- E-Space - DSP Software Engineer (Santa Clara, CA) https://jobs.lever.co/espace/134f3928-5b13-41dd-af7e-83a5436a10be/apply · posted 2026-09-24
