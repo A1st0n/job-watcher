@@ -7308,3 +7308,7 @@
 - Nvidia - Software Engineering Intern, Cosmos Engineering - 2027 (2 Locations) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Vietnam-Hanoi/Software-Engineering-Intern--Cosmos-Engineering---2027_JR2031549 · posted 2026-12-16
 - Lucid - Intern, IT Applications Engineering, Summer 2027 (Newark, CA) https://lucidmotors.com/careers/search/5290760007?gh_jid=5290760007 · posted 2026-12-15
 - Intuitive Surgical - Manufacturing Software Engineering Intern (Sunnyvale, CA) https://jobs.smartrecruiters.com/Intuitive/744000167342199 · posted 2026-12-16
+- Collaborative Robotics - Software Engineer Intern - Agentic Robotics (Santa Clara, CA) https://jobs.ashbyhq.com/cobot/dccda7eb-ecb0-4b68-ad18-cc974c6904a5/application?embed=true · posted 2026-12-16
+- Collaborative Robotics - AI Research Engineer Intern (Seattle, WA) https://jobs.ashbyhq.com/cobot/4ebb8088-8efe-4944-b8fd-08747ef7db27/application?embed=true · posted 2026-12-16
+- Collaborative Robotics - Software Engineer Intern - Autonomy (Santa Clara, CA) https://jobs.ashbyhq.com/cobot/bd756ea5-7cd6-4c43-b9ea-2fc3bce3cca0/application?embed=true · posted 2026-12-16
+- Intuitive Surgical - Manufacturing Software Engineer Intern (Sunnyvale, CA) https://jobs.smartrecruiters.com/Intuitive/744000167342199 · posted 2026-12-16
