@@ -7280,3 +7280,20 @@
 - Oracle - Core Infrastructure Engineer 2 (Nashville, TN) https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352976 · posted 2026-12-15
 - Hewlett Packard Enterprise - Storage Systems/Software Engineer (Andover, MA) https://hpe.wd5.myworkdayjobs.com/WFMathpe/job/Andover-Massachusetts-United-States-of-America/Storage-Systems-Software-Engineer_1220196-1 · posted 2026-12-15
 - Haskell - Construction Technology Specialist - AI Researcher (Jacksonville, FL) https://haskell.jibeapply.com/jobs/8832?icims=1&lang=en-us · posted 2026-12-15
+- Amazon - Software Engineering Intern (San Francisco, California, USA) https://www.amazon.jobs/en/jobs/10622146/software-engineering-intern · posted 2026-12-15
+- DXC - Junior Software Developer (SVK - BL - BRATISLAVA) https://dxctechnology.wd1.myworkdayjobs.com/dxcjobs/job/SVK---BL---BRATISLAVA/Junior-Software-Developer_51596573 · posted 2026-12-16
+- The Home Depot - Data Science & Analytics Intern (Atlanta, GA) https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/XMLNAME-2027-Summer-Internship---Data-Science---Analytics_Req191968 · posted 2026-08-31
+- 7-Eleven - Fuel Pricing Data Scientist Intern (Irving, TX) https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Fuel-Pricing-Data-Scientist-Intern_R26_6022 · posted 2026-10-13
+- Bright Machines - Robotics Engineer Intern (Burlingame, CA) https://jobs.lever.co/brightmachines/0e8e9262-0597-4068-ac9d-42d06664fff9/apply · posted 2026-12-15
+- Neptune Medical - FPGA and Embedded Vision Engineer Co-op (Burlingame, CA) https://job-boards.greenhouse.io/neptunemedical/jobs/4764895005 · posted 2026-12-15
+- Meta - Optical Engineer Intern - Display Systems Engineering (Redmond, WA) https://www.metacareers.com/jobs/1468763265366666 · posted 2026-12-15
+- Micron Technology - ATE Test Engineer Intern - DRAM (Boise, ID) https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---TSE--DRAM_JR120137 · posted 2026-12-15
+- CSL - Data Engineering Co-op (King of Prussia, PA) https://csl.wd1.myworkdayjobs.com/CSL_External/job/Americas-US-PA-King-of-Prussia-CSL-Behring/ECP-Co-Op---Data-Engineering_R-294916 · posted 2026-12-15
+- Angi - AI Data Engineering Intern (Remote in USA) https://jobs.ashbyhq.com/angi/e8e186ed-5d32-4783-9c6a-7d5ad706a531/application?embed=true · posted 2026-12-15
+- Intel - Agentic AI Graduate Intern - Data Science & Analytics (Hillsboro, OR) https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/Agentic-AI---Data-Science---Analytics--Graduate-Intern-_JR0290044 · posted 2026-12-15
+- Tandem Diabetes Care - Embedded Software Engineer 1 (United States) https://tandemdiabetes.wd12.myworkdayjobs.com/tandemdiabetes/job/California---High-Bluff/Embedded-Software-Engineer-I_JR101820-1 · posted 2026-12-15
+- SpaceX - Full Stack Software Engineer (CI/CD) - CI/CD (Hawthorne, CA) https://boards.greenhouse.io/spacex/jobs/8987261002 · posted 2026-12-15
+- Impiricus - Software Engineer (Remote in USA, NYC, Atlanta, GA) https://job-boards.greenhouse.io/impiricus/jobs/5511994008 · posted 2026-12-15
+- Innodata - Generative AI Associate Japanese Speaking (Remote in Canada) https://job-boards.greenhouse.io/innodatainc/jobs/4554946009 · posted 2026-12-15
+- Haskell - Construction Technology Specialist - AI Researcher (Jacksonville, FL) https://careers.haskell.com/jobs/8832?icims=1&lang=en-us · posted 2026-12-15
+- ManTech - Associate Software Engineer (Fort Meade, MD) https://mantech.avature.net/en_US/careers/JobDetail/67589 · posted 2026-12-15
