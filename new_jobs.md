@@ -7324,3 +7324,8 @@
 - Helsing - AI Research Intern - 3D Computer Vision - Spatial Intelligence Team (London, UK, Barcelona, Spain, Paris, France, Berlin, Germany, Munich, Germany) https://jobs.ashbyhq.com/282fac21-5bf2-4821-b2e2-c3b80daa375d/6fc5dcac-5449-493b-af25-2dfd90646c60/application?embed=true · posted 2026-07-30
 - Amazon - Software Development Engineer Apprentice (Edinburgh, UK) https://amazon.jobs/en/jobs/10598611/software-development-engineer-apprentice-48-month-fixed-term-contract · posted 2026-11-06
 - E-Space - DSP Software Engineer (Santa Clara, CA) https://jobs.lever.co/espace/134f3928-5b13-41dd-af7e-83a5436a10be/apply · posted 2026-09-24
+- Keyfactor - Software Development Intern - Analytics & AI (Remote in USA) https://job-boards.greenhouse.io/keyfactorinccampusrecruiting/jobs/6290647004 · posted 2026-12-14
+- ProfileTree - Entry Level Web Developer (WordPress) - WordPress (Belfast, UK) https://profiletree.bamboohr.com/careers/92/ · posted 2026-12-16
+- Quantium - Graduate Data Engineer (Manchester, UK) https://job-boards.anz.greenhouse.io/quantiumgrad/jobs/4008786201 · posted 2026-12-11
+- Quantium - Graduate Data & AI Analyst (London, UK) https://job-boards.anz.greenhouse.io/quantiumgrad/jobs/4008785201 · posted 2026-12-11
+- Quantium - Software Engineer New Grad (Manchester, UK) https://job-boards.anz.greenhouse.io/quantiumgrad/jobs/4010049201 · posted 2026-12-11
