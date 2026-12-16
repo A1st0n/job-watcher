@@ -7334,3 +7334,10 @@
 - Crane Co. - Test Engineer Intern - Electrical Test (Burbank, CA) https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Burbank-California/Test-Engineering-Intern--Electrical-Test-_JR103012 · posted 2026-12-16
 - Barclays - Customer and Digital Data Science New Grad (Glasgow, UK) https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Glasgow-Campus/XMLNAME-2027-Customer-and-Digital---Data-Science-Graduate-Programme-Glasgow_JR-0000129328 · posted 2026-12-16
 - Johnson & Johnson - Quality Data Science Co-Op , Summer 2027 (Cincinnati, Ohio, United States of America) https://jj.wd5.myworkdayjobs.com/Jj/job/Cincinnati-Ohio-United-States-of-America/Quality-Data-Science-Co-Op---Summer-2027_R-103629 · posted 2026-12-16
+- JPMorgan - Consumer and Community Banking  - United States - Software Engineers - 2027 ReEntry Program (New York, NY, United States) https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817924 · posted 2026-12-16
+- Johnson & Johnson - Quality Data Science Co-op (Cincinnati, OH) https://jj.wd5.myworkdayjobs.com/JJ/job/Cincinnati-Ohio-United-States-of-America/Quality-Data-Science-Co-Op---Summer-2027_R-103629 · posted 2026-10-19
+- CareSource - AI Healthcare Operations Intern (Remote in USA) https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126 · posted 2026-12-16
+- T-Mobile - AI Engineering Intern (Overland Park, KS) https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-AI-Engineering-Intern_REQ385419 · posted 2026-12-16
+- T-Mobile - AI Product Innovation Intern (Bellevue, WA) https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Product-Innovation-Internship_REQ385135 · posted 2026-12-16
+- Synopsys - AI Engineering Intern (Mississauga, ON, Canada) https://synopsys.avature.net/careers/JobDetail/20043 · posted 2026-12-16
+- Cencora - IT Software Development Intern (Conshohocken, PA) https://myhrabc.wd5.myworkdayjobs.com/Global/job/Conshohocken-PA/IT-Software-Development-Intern_R2614039 · posted 2026-12-16
