@@ -7312,3 +7312,5 @@
 - Collaborative Robotics - AI Research Engineer Intern (Seattle, WA) https://jobs.ashbyhq.com/cobot/4ebb8088-8efe-4944-b8fd-08747ef7db27/application?embed=true · posted 2026-12-16
 - Collaborative Robotics - Software Engineer Intern - Autonomy (Santa Clara, CA) https://jobs.ashbyhq.com/cobot/bd756ea5-7cd6-4c43-b9ea-2fc3bce3cca0/application?embed=true · posted 2026-12-16
 - Intuitive Surgical - Manufacturing Software Engineer Intern (Sunnyvale, CA) https://jobs.smartrecruiters.com/Intuitive/744000167342199 · posted 2026-12-16
+- Western Digital - Intern, Firmware Engineering (Petaling Jaya, Selangor) https://jobs.smartrecruiters.com/WesternDigital/744000167364669 · posted 2026-12-16
+- Bosch - Hardware Internship for High-Performance Computing Platform (3–6 Months) (Ho Chi Minh) https://jobs.smartrecruiters.com/BoschGroup/744000167365129 · posted 2026-12-16
