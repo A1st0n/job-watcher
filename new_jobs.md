@@ -7305,3 +7305,6 @@
 - Hewlett Packard Enterprise - Storage Systems/Software Engineer (Andover, MA) https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Andover-Massachusetts-United-States-of-America/Storage-Systems-Software-Engineer_1220196 · posted 2026-12-15
 - General Dynamics Mission Systems - AI Innovator (Pittsfield, MA) https://careers-gdms.icims.com/jobs/91570/job?mobile=true&needsRedirect=false · posted 2026-12-15
 - Barclays - Customer and Digital Data Science Graduate Programme (London, UK) https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Canary-Wharf-1-Churchill-Place/XMLNAME-2027-Customer-and-Digital---Data-Science-Graduate-Programme-London_JR-0000129330 · posted 2026-12-15
+- Nvidia - Software Engineering Intern, Cosmos Engineering - 2027 (2 Locations) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Vietnam-Hanoi/Software-Engineering-Intern--Cosmos-Engineering---2027_JR2031549 · posted 2026-12-16
+- Lucid - Intern, IT Applications Engineering, Summer 2027 (Newark, CA) https://lucidmotors.com/careers/search/5290760007?gh_jid=5290760007 · posted 2026-12-15
+- Intuitive Surgical - Manufacturing Software Engineering Intern (Sunnyvale, CA) https://jobs.smartrecruiters.com/Intuitive/744000167342199 · posted 2026-12-16
