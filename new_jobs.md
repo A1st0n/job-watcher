@@ -7329,3 +7329,5 @@
 - Quantium - Graduate Data Engineer (Manchester, UK) https://job-boards.anz.greenhouse.io/quantiumgrad/jobs/4008786201 · posted 2026-12-11
 - Quantium - Graduate Data & AI Analyst (London, UK) https://job-boards.anz.greenhouse.io/quantiumgrad/jobs/4008785201 · posted 2026-12-11
 - Quantium - Software Engineer New Grad (Manchester, UK) https://job-boards.anz.greenhouse.io/quantiumgrad/jobs/4010049201 · posted 2026-12-11
+- Lowe's - IND_Associate Software Engineer (Bengaluru) https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Bengaluru/Software-Engineer-Java-Springboot-Kotlin_JR-02707710-1 · posted 2026-12-16
+- NVIDIA - Research Scientist New Grad - Autonomous Systems and Physical AI Research (Canada, Santa Clara, CA, United States) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Autonomous-Systems-and-Physical-AI-Research---PhD-New-College-Grad-2027_JR2031336-1 · posted 2026-12-15
