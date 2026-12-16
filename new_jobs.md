@@ -7373,3 +7373,4 @@
 - Barracuda Networks - Data Engineer Intern (Campbell, CA) https://jobs.jobvite.com/barracuda-networks-inc/job/otqcBfwq?nl=1&nl=1&fr=false · posted 2026-12-16
 - Anduril - 2027 Software Engineer Intern - Connected Warfare (Washington, District of Columbia, United States) https://boards.greenhouse.io/andurilindustries/jobs/5275839007?gh_jid=5275839007 · posted 2026-12-16
 - Rockwell Automation - Paid Embedded Software, Intern (Katowice, Poland) https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Katowice-Poland/Paid-Embedded-Software--Intern_R26-7772 · posted 2026-12-16
+- PTC - Onshape Security Engineering Intern (Summer 2027) (Boston, MA, USA) https://ptc.wd1.myworkdayjobs.com/Ptc/job/Boston-MA-USA/Onshape-Security-Engineering-Intern--Summer-2027-_JR113303 · posted 2026-12-16
