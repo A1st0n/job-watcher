@@ -7346,3 +7346,5 @@
 - Peraton - Summer 2027 Business Information Technology Intern () https://careers-peraton.icims.com/jobs/170088/summer-2027-business-information-technology-intern/job
 - Arthrex - 3D Application Developer Intern (Naples, FL) https://careers.arthrex.com/NorthAmerica/job/Naples-3D-Application-Developer-Intern-FL-34108/1373643257/?ats=successfactors · posted 2026-12-16
 - Winklevoss Capital - Software Engineer Intern (NYC) https://jobs.ashbyhq.com/winklevosscapital/7f79d424-610f-4948-8582-f4fc353a5b58/application?embed=true · posted 2026-12-16
+- Cisco - Data Engineer I (Intern) - United States (RTP, North Carolina, US) https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/RTP-North-Carolina-US/Data-Engineer-I--Intern----United-States_2030131 · posted 2026-12-16
+- Merck - Junior Data Scientist, Computer Vision (CZE - Central Bohemian - Prague (Five)) https://msd.wd5.myworkdayjobs.com/SearchJobs/job/CZE---Central-Bohemian---Prague-Five/Junior-Data-Scientist--Computer-Vision_R428374-1 · posted 2026-12-16
