@@ -7368,3 +7368,6 @@
 - NVIDIA - Research Scientist - Robotics Research (Seattle, WA) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2027_JR2031792 · posted 2026-12-16
 - Microsoft - Software Engineer Security (Redmond, WA) https://apply.careers.microsoft.com/careers/job/1970393557054037 · posted 2026-12-16
 - RTX - Embedded Software Engineer (Cedar Rapids, IA) https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-137--855-35Th-St-NE--BLDG-137/Embedded-Software-Engineer--Onsite_01895095 · posted 2026-12-16
+- Edwards Lifesciences - Warehouse Intern (IT focused) (Costa Rica-Cartago-Wet Plant) https://edwards.wd5.myworkdayjobs.com/EdwardsCareers/job/Costa-Rica-Cartago-Wet-Plant/Warehouse-Intern--IT-focused-_Req-53109 · posted 2026-12-16
+- Nokia - Machine Learning & AI Intern (New Providence, NJ) https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42732 · posted 2026-12-16
+- Barracuda Networks - Data Engineer Intern (Campbell, CA) https://jobs.jobvite.com/barracuda-networks-inc/job/otqcBfwq?nl=1&nl=1&fr=false · posted 2026-12-16
