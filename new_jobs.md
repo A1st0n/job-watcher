@@ -7315,3 +7315,4 @@
 - Western Digital - Intern, Firmware Engineering (Petaling Jaya, Selangor) https://jobs.smartrecruiters.com/WesternDigital/744000167364669 · posted 2026-12-16
 - Bosch - Hardware Internship for High-Performance Computing Platform (3–6 Months) (Ho Chi Minh) https://jobs.smartrecruiters.com/BoschGroup/744000167365129 · posted 2026-12-16
 - Microsoft - Research Intern - AI GPU Optimization for Inference (United States, Washington, Redmond) https://apply.careers.microsoft.com/careers/job/1970393557138831 · posted 2026-12-15
+- Emerson - Machine Learning Engineer Intern (Holon) (Israel) https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015700 · posted 2026-12-16
