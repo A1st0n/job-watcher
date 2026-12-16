@@ -7341,3 +7341,8 @@
 - T-Mobile - AI Product Innovation Intern (Bellevue, WA) https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Product-Innovation-Internship_REQ385135 · posted 2026-12-16
 - Synopsys - AI Engineering Intern (Mississauga, ON, Canada) https://synopsys.avature.net/careers/JobDetail/20043 · posted 2026-12-16
 - Cencora - IT Software Development Intern (Conshohocken, PA) https://myhrabc.wd5.myworkdayjobs.com/Global/job/Conshohocken-PA/IT-Software-Development-Intern_R2614039 · posted 2026-12-16
+- T-Mobile - Summer 2027 AI Engineering Intern (Overland Park, Kansas) https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-AI-Engineering-Intern_REQ385419 · posted 2026-12-16
+- T-Mobile - Summer 2027 AI Product Innovation Internship (Bellevue, Washington) https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Product-Innovation-Internship_REQ385135 · posted 2026-12-16
+- Peraton - Summer 2027 Business Information Technology Intern () https://careers-peraton.icims.com/jobs/170088/summer-2027-business-information-technology-intern/job
+- Arthrex - 3D Application Developer Intern (Naples, FL) https://careers.arthrex.com/NorthAmerica/job/Naples-3D-Application-Developer-Intern-FL-34108/1373643257/?ats=successfactors · posted 2026-12-16
+- Winklevoss Capital - Software Engineer Intern (NYC) https://jobs.ashbyhq.com/winklevosscapital/7f79d424-610f-4948-8582-f4fc353a5b58/application?embed=true · posted 2026-12-16
