@@ -7361,3 +7361,10 @@
 - Red Arch Solutions - Junior Cloud Software Engineer (Laurel, MD) https://redarchsolutions.applytojob.com/apply/X7PoG03C5V/Jr-Cloud-Software-Engineer · posted 2026-12-16
 - Tyler Technologies - Software Developer (Yarmouth, ME) https://jobs.jobvite.com/tylertech/job/oSKaBfw7?nl=1&nl=1&fr=false · posted 2026-12-16
 - Booz Allen - Data Scientist (Annapolis Junction, MD, Fort Meade, MD) https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Fort-Meade-MD/Data-Scientist_R0255287 · posted 2026-12-14
+- Apple - Machine Learning Engineer Intern - Speech Synthesis and Audio Understanding (Zurich) https://jobs.apple.com/en-us/details/200698170/machine-learning-engineer-intern-speech-synthesis-and-audio-understanding · posted 2026-12-16
+- Microsoft - Research Intern - Efficient AI (Redmond, WA) https://apply.careers.microsoft.com/careers/job/1970393557139312 · posted 2026-12-16
+- Microsoft - Applied Scientist Intern - AI Agent Safety (Cambridge, UK) https://apply.careers.microsoft.com/careers/job/1970393557138802 · posted 2026-12-16
+- TikTok - Software Engineer Intern - Video-on-Demand Algorithm (San Jose, CA) https://lifeattiktok.com/search/7670281449669790005 · posted 2026-12-16
+- NVIDIA - Research Scientist - Robotics Research (Seattle, WA) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2027_JR2031792 · posted 2026-12-16
+- Microsoft - Software Engineer Security (Redmond, WA) https://apply.careers.microsoft.com/careers/job/1970393557054037 · posted 2026-12-16
+- RTX - Embedded Software Engineer (Cedar Rapids, IA) https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-137--855-35Th-St-NE--BLDG-137/Embedded-Software-Engineer--Onsite_01895095 · posted 2026-12-16
