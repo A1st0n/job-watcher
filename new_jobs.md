@@ -7371,3 +7371,5 @@
 - Edwards Lifesciences - Warehouse Intern (IT focused) (Costa Rica-Cartago-Wet Plant) https://edwards.wd5.myworkdayjobs.com/EdwardsCareers/job/Costa-Rica-Cartago-Wet-Plant/Warehouse-Intern--IT-focused-_Req-53109 · posted 2026-12-16
 - Nokia - Machine Learning & AI Intern (New Providence, NJ) https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42732 · posted 2026-12-16
 - Barracuda Networks - Data Engineer Intern (Campbell, CA) https://jobs.jobvite.com/barracuda-networks-inc/job/otqcBfwq?nl=1&nl=1&fr=false · posted 2026-12-16
+- Anduril - 2027 Software Engineer Intern - Connected Warfare (Washington, District of Columbia, United States) https://boards.greenhouse.io/andurilindustries/jobs/5275839007?gh_jid=5275839007 · posted 2026-12-16
+- Rockwell Automation - Paid Embedded Software, Intern (Katowice, Poland) https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Katowice-Poland/Paid-Embedded-Software--Intern_R26-7772 · posted 2026-12-16
