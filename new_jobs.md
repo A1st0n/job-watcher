@@ -7351,3 +7351,13 @@
 - Motorola Solutions - Systems Engineering Intern - 2027 Internship (Hybrid) / Stagiaire en ingénierie des systèmes - Stage pratique 2027 (Hybride) (Gatineau, Canada, More...) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Gatineau-Canada/Systems-Engineering-Intern---2027-Internship--Hybrid----Stagiaire-en-ingnierie-des-systmes---Stage-pratique-2027--Hybride-_R70706 · posted 2026-12-16
 - Motorola Solutions - Internship for Oracle CPQ Cloud (Bangalore offsite, India) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-offsite-India/Internship-for-Oracle-CPQ-Cloud_R69490 · posted 2026-12-16
 - Edwards Lifesciences - Engineer I, AI/ML (Costa Rica-Cartago-BSC) https://edwards.wd5.myworkdayjobs.com/EdwardsCareers/job/Costa-Rica-Cartago-BSC/Engineer-I--AI-ML_Req-52948 · posted 2026-12-16
+- Nightwing Intelligence Solutions - Software Developer Intern/Co-op (Huntsville, AL) https://nwis.wd12.myworkdayjobs.com/NW/job/AL600-600-Boulevard-South-Huntsville-AL/Software-Developer-Intern-Coop_JR102348 · posted 2026-12-16
+- Superhuman - Machine Learning Research Intern (Toronto, ON, Canada, NYC) https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/51d219e3-94fa-469e-a47a-5b5e485b9f81/application?embed=true · posted 2026-12-16
+- Meta - Robotics Intern (Menlo Park, CA) https://www.metacareers.com/jobs/1019098644606906 · posted 2026-12-16
+- Genentech - 2027 Summer Intern - AI Biology & Translation (South SF) https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AI-Biology---Translation--AIBT-_202612-130999 · posted 2026-12-16
+- Trimble - AI Agentic Software Engineer (Westminster, CO) https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/AI-Agentic-Software-Engineer_R57806 · posted 2026-12-16
+- Cummins - Electronic Systems Engineer - Software (Columbus, IN) https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2441628 · posted 2026-12-16
+- neurohire.ai - AI & ML Engineer (Remote in USA) https://apply.workable.com/neurohire-dot-a-i/j/05C3F4EF3F/apply · posted 2026-12-16
+- Red Arch Solutions - Junior Cloud Software Engineer (Laurel, MD) https://redarchsolutions.applytojob.com/apply/X7PoG03C5V/Jr-Cloud-Software-Engineer · posted 2026-12-16
+- Tyler Technologies - Software Developer (Yarmouth, ME) https://jobs.jobvite.com/tylertech/job/oSKaBfw7?nl=1&nl=1&fr=false · posted 2026-12-16
+- Booz Allen - Data Scientist (Annapolis Junction, MD, Fort Meade, MD) https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Fort-Meade-MD/Data-Scientist_R0255287 · posted 2026-12-14
