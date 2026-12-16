@@ -7374,3 +7374,4 @@
 - Anduril - 2027 Software Engineer Intern - Connected Warfare (Washington, District of Columbia, United States) https://boards.greenhouse.io/andurilindustries/jobs/5275839007?gh_jid=5275839007 · posted 2026-12-16
 - Rockwell Automation - Paid Embedded Software, Intern (Katowice, Poland) https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Katowice-Poland/Paid-Embedded-Software--Intern_R26-7772 · posted 2026-12-16
 - PTC - Onshape Security Engineering Intern (Summer 2027) (Boston, MA, USA) https://ptc.wd1.myworkdayjobs.com/Ptc/job/Boston-MA-USA/Onshape-Security-Engineering-Intern--Summer-2027-_JR113303 · posted 2026-12-16
+- Figure AI - Developer Productivity Intern [Summer 2027] (San Jose, CA) https://job-boards.greenhouse.io/figureai/jobs/4736955006 · posted 2026-12-16
