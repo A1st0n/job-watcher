@@ -7375,3 +7375,14 @@
 - Rockwell Automation - Paid Embedded Software, Intern (Katowice, Poland) https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Katowice-Poland/Paid-Embedded-Software--Intern_R26-7772 · posted 2026-12-16
 - PTC - Onshape Security Engineering Intern (Summer 2027) (Boston, MA, USA) https://ptc.wd1.myworkdayjobs.com/Ptc/job/Boston-MA-USA/Onshape-Security-Engineering-Intern--Summer-2027-_JR113303 · posted 2026-12-16
 - Figure AI - Developer Productivity Intern [Summer 2027] (San Jose, CA) https://job-boards.greenhouse.io/figureai/jobs/4736955006 · posted 2026-12-16
+- Figure AI - Embedded Software Engineering Intern [Summer 2027] (San Jose, CA) https://job-boards.greenhouse.io/figureai/jobs/4736969006 · posted 2026-12-16
+- Edwards Lifesciences - Finance Intern (IT Focused) (Costa Rica-Cartago-Wet Plant) https://edwards.wd5.myworkdayjobs.com/EdwardsCareers/job/Costa-Rica-Cartago-Wet-Plant/Finance-Intern--IT-Focused-_Req-53111 · posted 2026-12-16
+- NetraDyne - AI Research & Engineering Intern (San Diego, CA) https://www.netradyne.com/company/careers?gh_jid=4763270005 · posted 2026-12-16
+- Schneider Electric - Software Engineer Intern (Irvine, CA) https://se.jibeapply.com/jobs/149665?icims=1&lang=en-us · posted 2026-12-16
+- Planet Labs - Machine Learning & AI Intern (SF) https://job-boards.greenhouse.io/planetlabs/jobs/8458657 · posted 2026-12-16
+- Leidos - Software Engineer (Bethesda, MD) https://leidos.wd5.myworkdayjobs.com/External/job/Bethesda-MD/Software-Engineer_R-00199385 · posted 2026-12-16
+- Red Hawk Technologies - AI Engineer Entry Level (Remote in USA) https://redhawktechnologies.applytojob.com/apply/uZB7hQfY5F/AI-Engineer-Entry-Level · posted 2026-12-16
+- Hewlett Packard Enterprise - Embedded Software Developer (Spring, TX, Chippewa Falls, WI, Fort Collins, CO) https://hpe.wd5.myworkdayjobs.com/WFMathpe/job/Spring-Texas-United-States-of-America/Embedded-Software-Developer---Entry_1218679-1 · posted 2026-12-16
+- Arista Networks - Hardware Design Engineer - High Speed Networking (Nashua, NH) https://jobs.smartrecruiters.com/AristaNetworks/744000167532719 · posted 2026-12-16
+- McDonald's - Software Engineer 1 (Chicago, IL) https://jobs.mcdonalds.com/job/Chicago-Software-Engineer-I-IL-60607/1459354800/?ats=successfactors · posted 2026-12-16
+- RTX - Software Engineer 1 (Cedar Rapids, IA) https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-131--5450-C-Ave-NE--BLDG-131/AGS-Software-Engineer-1_01895312 · posted 2026-12-16
