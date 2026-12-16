@@ -7297,3 +7297,11 @@
 - Innodata - Generative AI Associate Japanese Speaking (Remote in Canada) https://job-boards.greenhouse.io/innodatainc/jobs/4554946009 · posted 2026-12-15
 - Haskell - Construction Technology Specialist - AI Researcher (Jacksonville, FL) https://careers.haskell.com/jobs/8832?icims=1&lang=en-us · posted 2026-12-15
 - ManTech - Associate Software Engineer (Fort Meade, MD) https://mantech.avature.net/en_US/careers/JobDetail/67589 · posted 2026-12-15
+- Amazon - Software Engineer Intern (SF) https://amazon.jobs/en/jobs/10622146/software-engineering-intern · posted 2026-12-16
+- NVIDIA - Applied Physics ML Research Intern - Summer 2027 (Canada, Santa Clara, CA, United States) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-Physics-ML-Research-Intern---Summer-2027_JR2031239 · posted 2026-12-15
+- Empire State Realty Trust - AI Intern (NYC) https://jobs.lever.co/esrtreit/86ac6ccc-33d8-4130-8cf2-969a9a78c18d/apply · posted 2026-12-15
+- Amii - Machine Learning Resident (Edmonton, AB, Canada) https://amii.bamboohr.com/careers/258/ · posted 2026-12-15
+- NVIDIA - Systems Software Engineer New Grad (Hillsboro, OR) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-OR-Hillsboro/Systems-Software-Engineer---New-College-Grad-2026_JR2017083 · posted 2026-05-12
+- Hewlett Packard Enterprise - Storage Systems/Software Engineer (Andover, MA) https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Andover-Massachusetts-United-States-of-America/Storage-Systems-Software-Engineer_1220196 · posted 2026-12-15
+- General Dynamics Mission Systems - AI Innovator (Pittsfield, MA) https://careers-gdms.icims.com/jobs/91570/job?mobile=true&needsRedirect=false · posted 2026-12-15
+- Barclays - Customer and Digital Data Science Graduate Programme (London, UK) https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Canary-Wharf-1-Churchill-Place/XMLNAME-2027-Customer-and-Digital---Data-Science-Graduate-Programme-London_JR-0000129330 · posted 2026-12-15
