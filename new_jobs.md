@@ -7317,3 +7317,5 @@
 - Microsoft - Research Intern - AI GPU Optimization for Inference (United States, Washington, Redmond) https://apply.careers.microsoft.com/careers/job/1970393557138831 · posted 2026-12-15
 - Emerson - Machine Learning Engineer Intern (Holon) (Israel) https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015700 · posted 2026-12-16
 - Lockheed Martin - Software Engineer Intern - Summer 2027 (Huntsville, AL) https://lockheedmartin.eightfold.ai/careers/job/996477783255 · posted 2026-12-16
+- RWS - AI Data Quality Rater (Remote in USA) https://jobs.lever.co/rws/b9b1b466-3df3-4ed8-9c6c-9fd894ce2369/apply · posted 2026-11-04
+- Fortinet - Software Engineer (Santa Clara, CA) https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/23620 · posted 2026-07-22
