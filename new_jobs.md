@@ -7553,3 +7553,4 @@
 - Paccar - Software Development Intern (McKinney, TX) https://jobs.paccar.com/job/McKinney-Software-Development-Summer-2027-TX-75069/1467454833/?ats=successfactors · posted 2026-12-17
 - Nike - Software Engineer 1 (Beaverton, OR) https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-99041 · posted 2026-12-17
 - Leidos - SharePoint & Systems Engineering Intern (6314 Remote/Teleworker US) https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/SharePoint---Systems-Engineering-Intern_R-00199414 · posted 2026-12-17
+- Twitch - Software Engineer I, Creator Monetization (San Francisco, CA) https://job-boards.greenhouse.io/twitch/jobs/8986120002 · posted 2026-12-17
