@@ -7472,3 +7472,6 @@
 - Lockheed Martin - Software Engineer (Cyber) - Intern (Hanover, MD) https://lockheedmartin.eightfold.ai/careers/job/996478571656 · posted 2026-12-16
 - Accenture - iOS Developer Internship Program (She/He/They) () https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/iOS-Developer-Internship-Program--She-He-They-_R00382594 · posted 2026-12-17
 - StudyFetch - AI Research Assistant - Machine Learning & AI (Beverly Hills, CA) https://ats.rippling.com/studyfetch/jobs/ae12be8f-32a4-469f-8d71-452c8409a92a · posted 2026-08-20
+- Amazon - 2027 Software Dev Engineer Intern - Cairo, Egypt (Cairo, EGY) https://www.amazon.jobs/en/jobs/10631742/2027-software-dev-engineer-intern-cairo-egypt · posted 2026-12-17
+- Nvidia - Technical Marketing Engineering Intern, OpenShell for Robotics on Jetson - Summer 2027 (US, CA, Santa Clara) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineering-Intern--OpenShell-for-Robotics-on-Jetson---Summer-2027_JR2031938 · posted 2026-12-16
+- Exponential Security Labs - Research Intern - AI Security (London, UK, Tübingen, Germany, Zürich, Switzerland) https://jobs.ashbyhq.com/exponential/8e3653a1-c168-4926-ac21-9f2c6e2d7074/application?embed=true · posted 2026-10-05
