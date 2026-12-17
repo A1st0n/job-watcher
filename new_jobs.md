@@ -7465,3 +7465,4 @@
 - HP Inc. - Enterprise Operations Software Intern (Spring, TX) https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Spring-Texas-United-States-of-America/Enterprise-Operations-Software-Internship_3167271-2 · posted 2026-08-11
 - Rivian and Volkswagen Group Technologies - Software Engineering Intern - Applications, Infotainment & Mobile (Toronto, ON, Canada, Vancouver, BC, Canada) https://jobs.ashbyhq.com/rivianvw.tech/b142f138-e300-4e84-8aa5-50ed506d288b/application?embed=true · posted 2026-10-23
 - HP Inc. - Software and Engineering Intern - Imaging and Print (Corvallis, OR) https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Corvallis-Oregon-United-States-of-America/Software-and-Engineering-Intern-Roles---Imaging-and-Print_3168142-1 · posted 2026-08-28
+- AMD - 2027 Taiwan Summer Intern - AI and Data for Semiconductor Manufacturing and Test (Hsinchu, Taiwan) https://globalcampus-amd.icims.com/jobs/114903/login · posted 2026-12-17
