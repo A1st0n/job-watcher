@@ -7486,3 +7486,10 @@
 - GE Vernova - AI Partner Assistant Intern (SuZhou) https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/SuZhou/AI-Partner-Assistant-Intern_R5062212-2 · posted 2026-12-17
 - Q-Block Computing - Embedded Systems Developer Intern (Ottawa, ON, Canada) https://q-block-computing.breezy.hr/p/6d13d3d6cc7e/apply · posted 2026-12-17
 - Western & Southern Financial Group - Software Developer 1 (Cincinnati, OH) https://careers-westernsouthern.icims.com/jobs/25098/job?mobile=true&needsRedirect=false · posted 2026-11-05
+- Marvell - Test Engineer Intern (Santa Clara, CA) https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Test-Engineering-Intern--MS---Summer-2027_2604002 · posted 2026-09-30
+- Steelhead Technologies - Software Engineer Co-op (Calumet, MI) https://ats.rippling.com/steelhead-technologies-inc/jobs/00cf1198-1670-4fb0-a5b9-aa2a744e4fe0 · posted 2026-12-17
+- Cyngyn - Software Engineer - Multiple Teams (Mountain View, CA) https://ats.rippling.com/cyngn/jobs/97edf572-a9ef-4ea6-a643-ee7b30226b6a · posted 2026-12-17
+- Steelhead Technologies - Software Engineer (Calumet, MI) https://ats.rippling.com/steelhead-technologies-inc/jobs/c21fa91c-1028-4442-9319-617d84ef64ed · posted 2026-12-17
+- Nucleus Group - Junior AI Developer (Remote in UK) https://nucleusfinancial.careers.hibob.com/jobs/df7847b0-a4a1-4e11-b860-4337769f73a9 · posted 2026-12-17
+- Mistral AI - AI Scientist - Recursive Self-Improvement (Palo Alto, CA, London, UK, Île-de-France, France, SF, Warsaw, Poland, Zürich, Switzerland) https://jobs.ashbyhq.com/mistral.ai/992cfe47-486d-419d-8e73-baf78b34e48d/application?embed=true · posted 2026-12-17
+- Helvar - Junior Embedded Software Engineer - IoT (Dartford, UK) https://helvarhelvarc-690395.careers.hibob.com/jobs/5d93b607-224f-4dcf-b471-62d71c0a33e6 · posted 2026-12-17
