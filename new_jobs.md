@@ -7502,3 +7502,5 @@
 - Bosch - Extracurricular Internship: EMC Test engineer (f/m/div.) (Aveiro) https://jobs.smartrecruiters.com/BoschGroup/744000167698280 · posted 2026-12-17
 - Genentech - Machine Learning Scientist - Frontier Research, AI for Drug Discovery (NYC) https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Machine-Learning-Scientist--Frontier-Research--AI-for-Drug-Discovery_202612-132458 · posted 2026-12-17
 - Weekday AI - Generalist AI Trainer - Visual Evaluator (Remote in USA) https://apply.workable.com/weekday-1/j/B479FCC76D/apply · posted 2026-12-17
+- Caterpillar - Electronic Control Systems Engineering Graduate (Peterborough, United Kingdom) https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Peterborough-United-Kingdom/Machine-Systems---Solutions---CAT-Technology-Graduate_R0000402783 · posted 2026-12-17
+- Symbotic - New Grad- Software Engineer, Integrated Testing (USA Wilmington, MA - ITC) https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington-MA---ITC/Software-Engineer--Integrated-Testing_R8497 · posted 2026-12-17
