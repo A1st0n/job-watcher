@@ -7417,3 +7417,16 @@
 - Tesla - Machine Learning Software Engineer Intern - Information Security (Bellevue, WA) https://www.tesla.com/careers/search/job/293242 · posted 2026-12-17
 - Royal Bank of Canada - Capital Markets Co-op - QTS, Software Developer (Bedford, NS, Canada) https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/90-WESTERN-PKYBEDFORD/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months--Halifax_R-0000195037-1 · posted 2026-12-16
 - CoorsTek - Data Engineer 1 (Golden, CO) https://coorstek.wd1.myworkdayjobs.com/CoorsTekCareers/job/Golden-CO/Data-Engineer-I_R-114845 · posted 2026-12-16
+- RTX - Systems Engineering Internship (US-IA-CEDAR RAPIDS-130 ~ 5350 C Ave NE ~ BLDG 130) https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-IA-CEDAR-RAPIDS-130--5350-C-Ave-NE--BLDG-130/Systems-Engineering-Internship_01895101 · posted 2026-12-17
+- Lucid - Intern, IT Strategy Analyst, Summer 2027 (Newark, CA) https://lucidmotors.com/careers/search/5290756007?gh_jid=5290756007 · posted 2026-12-16
+- Apple - AI/ML Resident - Human Centered Machine Learning (Pittsburgh, PA) https://jobs.apple.com/en-us/details/200700397 · posted 2026-12-17
+- Apple - AIML Resident - Proactive AI (Cupertino, CA) https://jobs.apple.com/en-us/details/200700423 · posted 2026-12-17
+- Apple - AI/ML Resident - Machine Intelligence Neural Design (Cupertino, CA) https://jobs.apple.com/en-us/details/200700015 · posted 2026-12-17
+- Apple - AI/ML Resident - Multimodal Intelligence (Cupertino, CA) https://jobs.apple.com/en-us/details/200700448 · posted 2026-12-17
+- Apple - AIML Resident - Cellular Software AIML (Sunnyvale, CA) https://jobs.apple.com/en-us/details/200700440 · posted 2026-12-17
+- Handshake - Software Engineer Intern (SF) https://jobs.ashbyhq.com/handshake/6741d7db-47e5-4ccf-835c-0abb2d03d774/application?embed=true · posted 2026-12-17
+- Amazon - Data Scientist Intern (Seattle, WA) https://amazon.jobs/en/jobs/10631567/data-scientist · posted 2026-12-17
+- Applied Materials - AI/Machine Learning Engineering Intern (Santa Clara, CA) https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-AI-Machine-Learning-Engineering-Intern--Master-s-PhD--Santa-Clara--CA-_R2635961 · posted 2026-12-16
+- Northrop Grumman - Associate Software Engineer/Software Engineer (Manhattan Beach, CA) https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Manhattan-Beach/Associate-Software-Engineer-Software-Engineer---Manhattan-Beach-CA--AHT-_R10264670 · posted 2026-12-16
+- Apple - AI and Machine Learning Resident - Siri Speech (Cupertino, CA) https://jobs.apple.com/en-us/details/200700430 · posted 2026-12-17
+- Apple - AI/ML Resident - Machine Learning Research (SF) https://jobs.apple.com/en-us/details/200700410 · posted 2026-12-17
