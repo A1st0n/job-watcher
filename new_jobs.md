@@ -7436,3 +7436,4 @@
 - Motional - Software Engineering Internship, Remote Vehicle Assistance (RVA) (Singapore, Central, Singapore) https://motional.com/open-positions/?gh_jid=8236919003#/8236919003 · posted 2026-12-16
 - Qualcomm - FY27 Intern - Firmware Engineer Intern | 5G/6G Modem FW/RF - Hod Hasharon (Hod Hasharon, Haifa District, Israel) https://qualcomm.eightfold.ai/careers/job/446722756792 · posted 2026-12-16
 - Dell - AI Engineering Undergraduate Intern (Singapore) https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/D11245 · posted 2026-12-17
+- Texas Instruments - Magnetics Systems Engineering Intern (Dallas, TX, United States) https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020908 · posted 2026-12-16
