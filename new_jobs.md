@@ -7409,3 +7409,4 @@
 - Mackenzie Investments - AI Program Intern (Ontario, Canada) https://careersen-mackenzieinvestments.icims.com/jobs/6877/job?mobile=true&needsRedirect=false · posted 2026-12-16
 - Republic Services - Full Stack Engineer 1 (Remote in USA) https://republic.wd5.myworkdayjobs.com/Republic/job/Remote---USA/Full-Stack-Engineer-I_R-190283 · posted 2026-12-16
 - Multiply Labs - Software Engineer - Planning (SF) https://jobs.lever.co/multiplylabs/09a94738-a6cc-443a-82c3-b878d0e1d198/apply · posted 2026-12-16
+- Microsoft - Research Intern - Efficient AI (United States, Washington, Redmond) https://apply.careers.microsoft.com/careers/job/1970393557139312 · posted 2026-12-16
