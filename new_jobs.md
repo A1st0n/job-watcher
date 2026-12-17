@@ -7554,3 +7554,4 @@
 - Nike - Software Engineer 1 (Beaverton, OR) https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-99041 · posted 2026-12-17
 - Leidos - SharePoint & Systems Engineering Intern (6314 Remote/Teleworker US) https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/SharePoint---Systems-Engineering-Intern_R-00199414 · posted 2026-12-17
 - Twitch - Software Engineer I, Creator Monetization (San Francisco, CA) https://job-boards.greenhouse.io/twitch/jobs/8986120002 · posted 2026-12-17
+- Nvidia - Software Verification Engineer - New College Grad 2027 (US, MA, Westford) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-MA-Westford/Software-Verification-Engineer---New-College-Grad-2027_JR2031657 · posted 2026-12-17
