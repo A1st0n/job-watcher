@@ -7496,3 +7496,4 @@
 - Google - Technical Solutions Engineer I, Infrastructure, Compute, Google Cloud (Kirkland, WA, USA) https://www.google.com/about/careers/applications/jobs/results/138280387280282310 · posted 2026-11-25
 - Accenture - Java Developer Internship Program (She/He/They) () https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/Java-Developer-Internship-Program--She-He-They-_R00382587 · posted 2026-12-17
 - Motorola Solutions - Intern Linux Platform Engineer (Krakow, Poland) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Krakow-Poland/Intern-Linux-Platform-Engineer_R71531 · posted 2026-12-17
+- GE HealthCare - Internship Software Engineering (Zipf) https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Zipf/Internship-Software-Engineering_R4050564-1 · posted 2026-12-17
