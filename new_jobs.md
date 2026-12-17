@@ -7555,3 +7555,12 @@
 - Leidos - SharePoint & Systems Engineering Intern (6314 Remote/Teleworker US) https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/SharePoint---Systems-Engineering-Intern_R-00199414 · posted 2026-12-17
 - Twitch - Software Engineer I, Creator Monetization (San Francisco, CA) https://job-boards.greenhouse.io/twitch/jobs/8986120002 · posted 2026-12-17
 - Nvidia - Software Verification Engineer - New College Grad 2027 (US, MA, Westford) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-MA-Westford/Software-Verification-Engineer---New-College-Grad-2027_JR2031657 · posted 2026-12-17
+- Boeing - Associate Software Engineer (USA - Huntsville, AL) https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Huntsville-AL/Associate-Software-Engineer_JR2026527390-1 · posted 2026-12-17
+- Boeing - Spacecraft Systems Engineer (Early Career) - Millennium Space Systems (USA - El Segundo, CA) https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---El-Segundo-CA/Spacecraft-Systems-Engineer--Early-Career----Millennium-Space-Systems_JR2026523814-1 · posted 2026-12-17
+- Nike - Software Engineer I (Beaverton, Oregon) https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-99041 · posted 2026-12-17
+- McGill University - Back-End Research Assistant Intern (Québec City, QC, Canada) https://mcgill.wd3.myworkdayjobs.com/McGill_Careers/job/Bronfman-Building/DataSphere-Lab---Back-End-Student-RA_JR0000084350 · posted 2026-12-17
+- McGill University - Front-End Developer Intern (Québec City, QC, Canada) https://mcgill.wd3.myworkdayjobs.com/McGill_Careers/job/Bronfman-Building/DataSphere-Lab---Front-End-Student-RA_JR0000084345 · posted 2026-12-17
+- Regal Rexnord - Information Technology Co-op (Lincoln, MO) https://regalrexnord.wd1.myworkdayjobs.com/careers/job/Lincoln-Missouri-United-States/Information-Technology-Co-Op_R26_06650 · posted 2026-12-17
+- SpaceX - Software Engineer (Washington, DC) https://boards.greenhouse.io/spacex/jobs/8980338002 · posted 2026-12-17
+- Tyson Foods - Data Engineer 1 (Springdale, AR) https://tysonfoods.wd5.myworkdayjobs.com/TSN/job/Tyson-on-Thompson---Springdale-Arkansas/Data-Engineer-I_R0501358 · posted 2026-12-17
+- Northwestern Medicine - Software Developer Associate (Chicago, IL) https://jobs.smartrecruiters.com/NorthwesternMedicine/744000167761005 · posted 2026-12-17
