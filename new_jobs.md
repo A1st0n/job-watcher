@@ -7475,3 +7475,10 @@
 - Amazon - 2027 Software Dev Engineer Intern - Cairo, Egypt (Cairo, EGY) https://www.amazon.jobs/en/jobs/10631742/2027-software-dev-engineer-intern-cairo-egypt · posted 2026-12-17
 - Nvidia - Technical Marketing Engineering Intern, OpenShell for Robotics on Jetson - Summer 2027 (US, CA, Santa Clara) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineering-Intern--OpenShell-for-Robotics-on-Jetson---Summer-2027_JR2031938 · posted 2026-12-16
 - Exponential Security Labs - Research Intern - AI Security (London, UK, Tübingen, Germany, Zürich, Switzerland) https://jobs.ashbyhq.com/exponential/8e3653a1-c168-4926-ac21-9f2c6e2d7074/application?embed=true · posted 2026-10-05
+- Epic Games - Machine Learning Intern (Canada, United Kingdom, United States) https://epicgames.com/careers/jobs/6138134004?gh_jid=6138134004 · posted 2026-08-07
+- GreenLancer - Software Engineer Intern - Summer 2027 Internship (Detroit, MI) https://ats.rippling.com/greenlancer/jobs/2881d279-dd39-48d8-a046-e970829c6bdc · posted 2026-12-17
+- NationsBenefits - Data Engineer 1 (Plantation, FL) https://nationsbenefits.breezy.hr/p/d667fdca1c59/apply · posted 2026-12-17
+- WhiteMatter - AI Field Developer (Remote in USA) https://ats.rippling.com/quilr-inc/jobs/86a88386-f1a3-4179-b408-08a9bf6148ae · posted 2026-12-17
+- Gournay Consulting - Systems Engineer 1 (New Hope, PA) https://ats.rippling.com/gournay-consulting/jobs/1e56ca8d-f574-445f-96c6-a318c30c1cfc · posted 2026-12-17
+- K2 Space - Ground Software Engineer (Torrance, CA) https://job-boards.greenhouse.io/k2spacecorporation/jobs/5470597008 · posted 2026-11-03
+- Fogsphere - Junior Software Engineer - With Site Reliability Engineering Influences (London, UK) https://ats.rippling.com/fogsphere/jobs/0adaa747-0dd7-49ba-8514-7cd01438c5f5 · posted 2026-07-21
