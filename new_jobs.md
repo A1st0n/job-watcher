@@ -7506,3 +7506,6 @@
 - Symbotic - New Grad- Software Engineer, Integrated Testing (USA Wilmington, MA - ITC) https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington-MA---ITC/Software-Engineer--Integrated-Testing_R8497 · posted 2026-12-17
 - Honeywell - Full Stack Software Engineer (Masters Co-op) (Atlanta, GA, United States) https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159306 · posted 2026-12-17
 - Gauntlet Networks - Software Engineer – Early Career (SF, LA, Remote in USA, NYC, Remote in Canada) https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565/apply · posted 2026-12-17
+- Vertiv - AI Intern (Westerville, OH, Fort Lauderdale, FL, Huntsville, AL) https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20293061 · posted 2026-12-17
+- G-Research - Architecture and Innovation Software Engineer Intern (London, UK) https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Architecture-and-Innovation-Software-Engineering-Internship_R3891 · posted 2026-12-17
+- Clarius Mobile Health - Software Development Co-op (Vancouver, BC, Canada) https://www.comeet.com/jobs/clarius/D7.009/software-development-coop/A7.578 · posted 2026-12-17
