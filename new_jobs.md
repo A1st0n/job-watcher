@@ -7400,3 +7400,12 @@
 - SDI Presence - Junior Data Engineer (United States) https://jobs.jobvite.com/sdipresence/job/oQkeBfwJ?nl=1&nl=1&fr=false · posted 2026-12-16
 - Martin Sprocket & Gear - Analytics Developer 1 (Arlington, TX) https://recruiting2.ultipro.com/MAR1022/JobBoard/7db9926f-7564-3521-4a93-13c1764fdae3/OpportunityDetail?opportunityId=95aa08d2-a291-4403-adfb-6c8d571e8e61 · posted 2026-12-16
 - Disco - Junior AI Product Engineer (NYC) https://ats.rippling.com/careers-at-disco/jobs/d4636dcb-0baf-47dc-8715-082616b3a288 · posted 2026-12-16
+- Northrop Grumman - Associate Software Engineer/Software Engineer - Manhattan Beach CA (AHT) (United States-California-Manhattan Beach) https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Manhattan-Beach/Associate-Software-Engineer-Software-Engineer---Manhattan-Beach-CA--AHT-_R10264670 · posted 2026-12-17
+- Northrop Grumman - 2027 Associate Software Engineer / Software Engineer (United States-Florida-Melbourne) https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Florida-Melbourne/XMLNAME-2027-Associate-Software-Engineer---Software-Engineer_R10264636-1 · posted 2026-12-17
+- RTX - IMAT Systems Engineering Co-op (Summer/Fall 2027) (US-IA-CEDAR RAPIDS-105 ~ 400 Collins Rd NE ~ BLDG 105) https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-IA-CEDAR-RAPIDS-105--400-Collins-Rd-NE--BLDG-105/IMAT-Systems-Engineering-Co-op--Summer-Fall-2027-_01895078 · posted 2026-12-17
+- University of Phoenix - Data Engineer Intern (Remote in USA) https://uop.avature.net/careers/JobDetail/26122 · posted 2026-12-17
+- WPS Health Solutions - Data & AI Governance Analyst Intern (Madison, WI) https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=63d9146b-6588-450f-9b4f-10dd8fc1bdfc · posted 2026-12-17
+- Copart - AI Engineer Intern (Dallas, TX) https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/AI-Engineer-Intern_JR113247 · posted 2026-12-16
+- Mackenzie Investments - AI Program Intern (Ontario, Canada) https://careersen-mackenzieinvestments.icims.com/jobs/6877/job?mobile=true&needsRedirect=false · posted 2026-12-16
+- Republic Services - Full Stack Engineer 1 (Remote in USA) https://republic.wd5.myworkdayjobs.com/Republic/job/Remote---USA/Full-Stack-Engineer-I_R-190283 · posted 2026-12-16
+- Multiply Labs - Software Engineer - Planning (SF) https://jobs.lever.co/multiplylabs/09a94738-a6cc-443a-82c3-b878d0e1d198/apply · posted 2026-12-16
