@@ -7495,3 +7495,4 @@
 - Helvar - Junior Embedded Software Engineer - IoT (Dartford, UK) https://helvarhelvarc-690395.careers.hibob.com/jobs/5d93b607-224f-4dcf-b471-62d71c0a33e6 · posted 2026-12-17
 - Google - Technical Solutions Engineer I, Infrastructure, Compute, Google Cloud (Kirkland, WA, USA) https://www.google.com/about/careers/applications/jobs/results/138280387280282310 · posted 2026-11-25
 - Accenture - Java Developer Internship Program (She/He/They) () https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/Java-Developer-Internship-Program--She-He-They-_R00382587 · posted 2026-12-17
+- Motorola Solutions - Intern Linux Platform Engineer (Krakow, Poland) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Krakow-Poland/Intern-Linux-Platform-Engineer_R71531 · posted 2026-12-17
