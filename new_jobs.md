@@ -7499,3 +7499,6 @@
 - GE HealthCare - Internship Software Engineering (Zipf) https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Zipf/Internship-Software-Engineering_R4050564-1 · posted 2026-12-17
 - GE HealthCare - Internship Software Engineer (Zipf) https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Zipf/Internship-Software-Engineer_R4050795-1 · posted 2026-12-17
 - Amazon - Software Dev Engineer Intern (Berlin, Berlin, DEU) https://www.amazon.jobs/en/jobs/10631867/software-dev-engineer-intern · posted 2026-12-17
+- Bosch - Extracurricular Internship: EMC Test engineer (f/m/div.) (Aveiro) https://jobs.smartrecruiters.com/BoschGroup/744000167698280 · posted 2026-12-17
+- Genentech - Machine Learning Scientist - Frontier Research, AI for Drug Discovery (NYC) https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Machine-Learning-Scientist--Frontier-Research--AI-for-Drug-Discovery_202612-132458 · posted 2026-12-17
+- Weekday AI - Generalist AI Trainer - Visual Evaluator (Remote in USA) https://apply.workable.com/weekday-1/j/B479FCC76D/apply · posted 2026-12-17
