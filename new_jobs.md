@@ -7386,3 +7386,17 @@
 - Arista Networks - Hardware Design Engineer - High Speed Networking (Nashua, NH) https://jobs.smartrecruiters.com/AristaNetworks/744000167532719 · posted 2026-12-16
 - McDonald's - Software Engineer 1 (Chicago, IL) https://jobs.mcdonalds.com/job/Chicago-Software-Engineer-I-IL-60607/1459354800/?ats=successfactors · posted 2026-12-16
 - RTX - Software Engineer 1 (Cedar Rapids, IA) https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-131--5450-C-Ave-NE--BLDG-131/AGS-Software-Engineer-1_01895312 · posted 2026-12-16
+- Medtronic - Software Development Engineer I in Test (SDET)- Onsite (Fridley, Minnesota, United States of America) https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Fridley-Minnesota-United-States-of-America/Software-Development-Engineer-I-in-Test--SDET---Onsite_R83967-2 · posted 2026-12-17
+- Accenture Federal - Junior Cloud Infrastructure Engineer (Colorado Springs, CO) https://boards.greenhouse.io/accenturefederalservices/jobs/4736930006?gh_jid=4736930006 · posted 2026-12-16
+- Anduril - Software Engineer Intern - Connected Warfare (Washington, DC) https://boards.greenhouse.io/andurilindustries/jobs/5275839007 · posted 2026-12-16
+- Figure - Embedded Software Engineer Intern (San Jose, CA) https://job-boards.greenhouse.io/figureai/jobs/4736969006 · posted 2026-12-16
+- RLI - Data Scientist Intern (Peoria, IL) https://wd1.myworkdaysite.com/recruiting/rlicorp/RLI_Corp_Careers/job/Peoria-IL/Data-Scientist-Intern---Peoria--IL--Summer-2027-_R1935 · posted 2026-12-16
+- TerraPower - AI Developer Intern (Bellevue, WA) https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009 · posted 2026-12-16
+- Toyota Research Institute - Robotics Intern - Interactive Robot Policy Learning (Cambridge, MA) https://jobs.lever.co/tri/4a6abfed-56c9-49ea-9e06-27b0bdddd0ab/apply · posted 2026-12-16
+- ASML - Engineering Intern - Data Science & Computer Vision (San Diego, CA) https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Data-Science---Computer-Vision_J-00361796 · posted 2026-12-16
+- Panasonic Holdings - Data Analytics and AI Intern - Cloud Applications (Newark, NJ) https://careers.na.panasonic.com/jobs/56831?icims=1&lang=en-us · posted 2026-12-16
+- Keysight Technologies - R&D Software Engineer Intern (Santa Rosa, CA) https://jobs.keysight.com/jobs/63801?icims=1&lang=en-us · posted 2026-12-16
+- PetSafe Brands - Data Engineer 1 (Knoxville, TN) https://radiosystemscorporation.wd501.myworkdayjobs.com/psbcareers/job/RSC-Knoxville/Data-Engineer-I_JR101119 · posted 2026-12-16
+- SDI Presence - Junior Data Engineer (United States) https://jobs.jobvite.com/sdipresence/job/oQkeBfwJ?nl=1&nl=1&fr=false · posted 2026-12-16
+- Martin Sprocket & Gear - Analytics Developer 1 (Arlington, TX) https://recruiting2.ultipro.com/MAR1022/JobBoard/7db9926f-7564-3521-4a93-13c1764fdae3/OpportunityDetail?opportunityId=95aa08d2-a291-4403-adfb-6c8d571e8e61 · posted 2026-12-16
+- Disco - Junior AI Product Engineer (NYC) https://ats.rippling.com/careers-at-disco/jobs/d4636dcb-0baf-47dc-8715-082616b3a288 · posted 2026-12-16
