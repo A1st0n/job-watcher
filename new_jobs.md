@@ -7509,3 +7509,18 @@
 - Vertiv - AI Intern (Westerville, OH, Fort Lauderdale, FL, Huntsville, AL) https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20293061 · posted 2026-12-17
 - G-Research - Architecture and Innovation Software Engineer Intern (London, UK) https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Architecture-and-Innovation-Software-Engineering-Internship_R3891 · posted 2026-12-17
 - Clarius Mobile Health - Software Development Co-op (Vancouver, BC, Canada) https://www.comeet.com/jobs/clarius/D7.009/software-development-coop/A7.578 · posted 2026-12-17
+- Motorola Solutions - Android Platform Software Engineering Intern - Summer 2027 (Plantation, FL, More...) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Android-Platform-Software-Engineering-Intern---Summer-2027_R68365 · posted 2026-12-17
+- Camping World - Junior AI Engineer Intern (Chicago, IL) https://campingworld.wd5.myworkdayjobs.com/en-US/Jobs/job/Chicago-IL/Junior-AI-Engineering-Intern_26_09290 · posted 2026-12-17
+- Honeywell - Full Stack Software Engineer Co-op (Atlanta, GA) https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159306 · posted 2026-12-17
+- Global Partners - Data Engineer Intern (Newton, MA) https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/Data-Engineering-Intern_R0032318 · posted 2026-12-17
+- Pearson - Associate AI Scientist Intern - Corporate Functions (London, UK) https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/27043 · posted 2026-12-17
+- NinjaHoldings - Software Engineer Intern (Chicago, IL) https://ninjaholdings.breezy.hr/p/23a015fea536/apply · posted 2026-12-17
+- NinjaHoldings - Data Science Intern (Chicago, IL) https://ninjaholdings.breezy.hr/p/85be8c78a2ba/apply · posted 2026-12-17
+- Northrop Grumman - Associate Simulation Software Engineer / Simulation Software Engineer (Melbourne, FL, Oklahoma City, OK) https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Florida-Melbourne/Associate-Simulation-Software-Engineer---Simulation-Software-Engineer_R10238808 · posted 2026-07-02
+- Smartodds - Junior / Mid-level Quant Developer - Quant Research & Execution (London, UK) https://smartodds.applytojob.com/apply/8PrM0z30YJ/Junior-Midlevel-Quant-Developer-Quant-Research-Execution · posted 2026-12-17
+- Helvar - Junior Embedded Software Engineer - IoT (Dartford, UK) https://helvarhelvarc-690395.careers.hibob.com/jobs/70bf68a9-df8b-4385-8c27-b8765507b66b · posted 2026-12-17
+- Sherwin-Williams - Associate Full Stack Application Developer - Industrial Automation (Cleveland, OH) https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631559 · posted 2026-12-17
+- CLEAR - Data Engineer 1 (NYC) https://job-boards.greenhouse.io/clear/jobs/8486476 · posted 2026-12-17
+- Micron Technology - AI Engineer New Grad (Boise, ID) https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---ID1/AI-Engineer_JR108949 · posted 2026-12-17
+- Booz Allen - AI/ML Engineer (Arlington County, Arlington, VA) https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Arlington-VA/AI-ML-Engineer_R0255454-1 · posted 2026-12-17
+- Boston Engineering - Embedded Software Engineer (Waltham, MA) https://jobs.smartrecruiters.com/BostonEngineeringCorporation/744000167692629 · posted 2026-12-17
