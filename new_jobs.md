@@ -7438,3 +7438,4 @@
 - Dell - AI Engineering Undergraduate Intern (Singapore) https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/D11245 · posted 2026-12-17
 - Texas Instruments - Magnetics Systems Engineering Intern (Dallas, TX, United States) https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020908 · posted 2026-12-16
 - Apple - AI Developer Intern - LLM (Shanghai) https://jobs.apple.com/en-us/details/200698698/ai-developer-intern-llm · posted 2026-12-17
+- Bosch - AI-Native Software Engineering Intern  (Tranås, Jönköpings län) https://jobs.smartrecruiters.com/BoschGroup/744000167596321 · posted 2026-12-17
