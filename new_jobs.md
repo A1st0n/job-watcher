@@ -7493,3 +7493,4 @@
 - Nucleus Group - Junior AI Developer (Remote in UK) https://nucleusfinancial.careers.hibob.com/jobs/df7847b0-a4a1-4e11-b860-4337769f73a9 · posted 2026-12-17
 - Mistral AI - AI Scientist - Recursive Self-Improvement (Palo Alto, CA, London, UK, Île-de-France, France, SF, Warsaw, Poland, Zürich, Switzerland) https://jobs.ashbyhq.com/mistral.ai/992cfe47-486d-419d-8e73-baf78b34e48d/application?embed=true · posted 2026-12-17
 - Helvar - Junior Embedded Software Engineer - IoT (Dartford, UK) https://helvarhelvarc-690395.careers.hibob.com/jobs/5d93b607-224f-4dcf-b471-62d71c0a33e6 · posted 2026-12-17
+- Google - Technical Solutions Engineer I, Infrastructure, Compute, Google Cloud (Kirkland, WA, USA) https://www.google.com/about/careers/applications/jobs/results/138280387280282310 · posted 2026-11-25
