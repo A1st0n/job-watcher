@@ -7498,3 +7498,4 @@
 - Motorola Solutions - Intern Linux Platform Engineer (Krakow, Poland) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Krakow-Poland/Intern-Linux-Platform-Engineer_R71531 · posted 2026-12-17
 - GE HealthCare - Internship Software Engineering (Zipf) https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Zipf/Internship-Software-Engineering_R4050564-1 · posted 2026-12-17
 - GE HealthCare - Internship Software Engineer (Zipf) https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Zipf/Internship-Software-Engineer_R4050795-1 · posted 2026-12-17
+- Amazon - Software Dev Engineer Intern (Berlin, Berlin, DEU) https://www.amazon.jobs/en/jobs/10631867/software-dev-engineer-intern · posted 2026-12-17
