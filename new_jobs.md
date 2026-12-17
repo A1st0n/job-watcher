@@ -7546,3 +7546,9 @@
 - Auto-Owners Insurance - Business Intelligence Developer (Lansing, MI) https://aoins.wd5.myworkdayjobs.com/AutoOwners/job/Lansing-MI/Business-Intelligence-Developer_R_15099 · posted 2026-12-17
 - Ciena - Software Engineer New Grad (Edinburgh, UK) https://ciena.wd5.myworkdayjobs.com/Careers/job/UK--Edinburgh---19A-Canning-St/Software-Engineer---New-Grad--UK-_R032270 · posted 2026-12-17
 - Evio - Associate AI Software Engineer (Remote in USA) https://job-boards.greenhouse.io/evio/jobs/4765515005 · posted 2026-12-17
+- RTX - Networking Research Graduate Intern (Onsite) (US-MA-CAMBRIDGE-BBN06 ~ 10 & 50 Moulton St ~ MOULTON B6) https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-MA-CAMBRIDGE-BBN06--10--50-Moulton-St--MOULTON-B6/Networking-Research-Graduate-Intern--Onsite-_01892577 · posted 2026-12-17
+- RTX - Networking and Machine Learning Research Intern (Onsite) (US-MA-CAMBRIDGE-BBN06 ~ 10 & 50 Moulton St ~ MOULTON B6) https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-MA-CAMBRIDGE-BBN06--10--50-Moulton-St--MOULTON-B6/Networking-and-Machine-Learning-Research-Intern--Onsite-_01892566 · posted 2026-12-17
+- Honeywell - Cybersecurity Data Engineering & AI/Analytics Intern (Charlotte, NC, United States) https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/156200 · posted 2026-12-17
+- Sierra Nevada Corporation - Test Engineer I (Sparks, NV) https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Sparks-NV/Test-Engineer-I_R0031465 · posted 2026-12-17
+- Paccar - Software Development Intern (McKinney, TX) https://jobs.paccar.com/job/McKinney-Software-Development-Summer-2027-TX-75069/1467454833/?ats=successfactors · posted 2026-12-17
+- Nike - Software Engineer 1 (Beaverton, OR) https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-99041 · posted 2026-12-17
