@@ -7528,3 +7528,21 @@
 - Intuitive Surgical - Software Engineering Intern (Sunnyvale, CA) https://jobs.smartrecruiters.com/Intuitive/744000167742699 · posted 2026-12-17
 - EXL - Junior Software Developer (Remote in USA) https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23855 · posted 2026-12-17
 - Triumph Labs - Data Engineer (SF) https://jobs.ashbyhq.com/triumph-arcade/ab36ef22-3fbc-48bd-9cc5-bcd9a17a8a88/application?embed=true · posted 2026-12-17
+- Skyworks - AI Engineering Co-op (United States) https://careers.skyworksinc.com/job/Woburn-AI-Engineering-SummerFall-Co-Op-MA-01801/1459638700/?ats=successfactors · posted 2026-12-17
+- Motorola Solutions - Android Platform Software Engineer Intern (Schaumburg, IL, Plantation, FL) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Android-Platform-Software-Engineering-Intern---Summer-2027_R68365 · posted 2026-12-17
+- RTX - Networking and Machine Learning Research Intern (Cambridge, MA) https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-CAMBRIDGE-BBN06--10--50-Moulton-St--MOULTON-B6/Networking-and-Machine-Learning-Research-Intern--Onsite-_01892566 · posted 2026-12-17
+- RTX - Software Engineer Intern (Cedar Rapids, IA) https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-121--350-Collins-Rd-NE--BLDG-121/Software-Engineering-Intern--Summer-2027-_01888146-1 · posted 2026-12-17
+- Nokia - Applied AI/ML Research Solutions Intern (New Providence, NJ) https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42941 · posted 2026-12-17
+- Nokia - AI-RAN Systems Intern (New Jersey) https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42891 · posted 2026-12-17
+- Oregon State University - Student Linux Foundation Vendor Firmware Service Web Developer Intern - CASS Software Development Group (Corvallis, OR) https://oregonstate.wd501.myworkdayjobs.com/OSU_Careers_Site/job/Corvallis-Main-Campus/Student-LVFS-Web-Developer----CASS-Software-Development-Group_JR0002266 · posted 2026-12-17
+- Kontoor Brands - Data Science Intern - Demand Planning (Greensboro, NC) https://kbi.wd5.myworkdayjobs.com/Kontoor/job/Greensboro-NC/Summer-Intern---Data-Scientist--Demand-Planning_R-20261216-0011 · posted 2026-12-17
+- Planet Labs - Radiometry Software Engineering Intern - Calibration & Validation (SF) https://job-boards.greenhouse.io/planetlabs/jobs/8496900 · posted 2026-12-17
+- Boston Dynamics - Systems Test Engineer Intern (Waltham, MA) https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Systems-Test-Engineer-Intern_R3543 · posted 2026-12-17
+- Intuitive Surgical - Software Engineer Intern (Sunnyvale, CA) https://jobs.smartrecruiters.com/Intuitive/744000167742699 · posted 2026-12-17
+- Amazon - Software Development Engineer - SoC HAL (Cupertino, CA) https://amazon.jobs/en/jobs/10613807/software-development-engineer-soc-hal · posted 2026-12-17
+- Rocscience - Software Developer (Toronto, ON, Canada) https://rocscience.bamboohr.com/careers/146/ · posted 2026-12-17
+- Lloyd's - Junior AI Engineers (London, UK) https://lloyds.wd3.myworkdayjobs.com/Lloyds-of-London/job/Lloyds-UK-London/Junior-AI-Engineer-2_R5367 · posted 2026-12-17
+- Honeywell Aerospace - Software Engineer 1 (Clearwater, FL) https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/131499 · posted 2026-12-17
+- Auto-Owners Insurance - Business Intelligence Developer (Lansing, MI) https://aoins.wd5.myworkdayjobs.com/AutoOwners/job/Lansing-MI/Business-Intelligence-Developer_R_15099 · posted 2026-12-17
+- Ciena - Software Engineer New Grad (Edinburgh, UK) https://ciena.wd5.myworkdayjobs.com/Careers/job/UK--Edinburgh---19A-Canning-St/Software-Engineer---New-Grad--UK-_R032270 · posted 2026-12-17
+- Evio - Associate AI Software Engineer (Remote in USA) https://job-boards.greenhouse.io/evio/jobs/4765515005 · posted 2026-12-17
