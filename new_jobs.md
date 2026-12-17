@@ -7410,3 +7410,10 @@
 - Republic Services - Full Stack Engineer 1 (Remote in USA) https://republic.wd5.myworkdayjobs.com/Republic/job/Remote---USA/Full-Stack-Engineer-I_R-190283 · posted 2026-12-16
 - Multiply Labs - Software Engineer - Planning (SF) https://jobs.lever.co/multiplylabs/09a94738-a6cc-443a-82c3-b878d0e1d198/apply · posted 2026-12-16
 - Microsoft - Research Intern - Efficient AI (United States, Washington, Redmond) https://apply.careers.microsoft.com/careers/job/1970393557139312 · posted 2026-12-16
+- Smartsheet - Software Engineer Intern - Create, Onboarding & Learning Team (Bellevue, WA) https://job-boards.greenhouse.io/smartsheetjobads/jobs/8497149 · posted 2026-12-16
+- Royal Bank of Canada - Capital Markets Intern - Quantitative Technology Services, Software Developer (Bedford, NS, Canada) https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/90-WESTERN-PKYBEDFORD/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months--Halifax_R-0000195037 · posted 2026-12-16
+- Tesla - Embedded Software Engineer Intern - Silicon Development (Palo Alto, CA) https://www.tesla.com/careers/search/job/289496 · posted 2026-12-17
+- Tesla - Software Engineer Intern - Service Engineering Toolbox Team (Palo Alto, CA) https://www.tesla.com/careers/search/job/293239 · posted 2026-12-17
+- Tesla - Machine Learning Software Engineer Intern - Information Security (Bellevue, WA) https://www.tesla.com/careers/search/job/293242 · posted 2026-12-17
+- Royal Bank of Canada - Capital Markets Co-op - QTS, Software Developer (Bedford, NS, Canada) https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/90-WESTERN-PKYBEDFORD/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months--Halifax_R-0000195037-1 · posted 2026-12-16
+- CoorsTek - Data Engineer 1 (Golden, CO) https://coorstek.wd1.myworkdayjobs.com/CoorsTekCareers/job/Golden-CO/Data-Engineer-I_R-114845 · posted 2026-12-16
