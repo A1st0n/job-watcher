@@ -7468,3 +7468,7 @@
 - AMD - 2027 Taiwan Summer Intern - AI and Data for Semiconductor Manufacturing and Test (Hsinchu, Taiwan) https://globalcampus-amd.icims.com/jobs/114903/login · posted 2026-12-17
 - AMD - 2027 Summer Intern - Enterprise AI Internship (Taipei, Taiwan) https://globalcampus-amd.icims.com/jobs/89966/login · posted 2026-12-17
 - AMD - 2027 Summer Intern - Firmware Engineer (Taipei, Taiwan) https://globalcampus-amd.icims.com/jobs/89609/login · posted 2026-12-17
+- Boeing - Associate Software Engineer - Data Analytics (IND - Bangalore, India) https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/IND---Bangalore-India/Associate-Software-Engineer---Data-Analytics_JR2026529970-1 · posted 2026-12-17
+- Lockheed Martin - Software Engineer (Cyber) - Intern (Hanover, MD) https://lockheedmartin.eightfold.ai/careers/job/996478571656 · posted 2026-12-16
+- Accenture - iOS Developer Internship Program (She/He/They) () https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/iOS-Developer-Internship-Program--She-He-They-_R00382594 · posted 2026-12-17
+- StudyFetch - AI Research Assistant - Machine Learning & AI (Beverly Hills, CA) https://ats.rippling.com/studyfetch/jobs/ae12be8f-32a4-469f-8d71-452c8409a92a · posted 2026-08-20
