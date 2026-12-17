@@ -7524,3 +7524,4 @@
 - Micron Technology - AI Engineer New Grad (Boise, ID) https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---ID1/AI-Engineer_JR108949 · posted 2026-12-17
 - Booz Allen - AI/ML Engineer (Arlington County, Arlington, VA) https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Arlington-VA/AI-ML-Engineer_R0255454-1 · posted 2026-12-17
 - Boston Engineering - Embedded Software Engineer (Waltham, MA) https://jobs.smartrecruiters.com/BostonEngineeringCorporation/744000167692629 · posted 2026-12-17
+- RTX - Software Engineering Intern (Summer 2027) (US-IA-CEDAR RAPIDS-121 ~ 350 Collins Rd NE ~ BLDG 121) https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-IA-CEDAR-RAPIDS-121--350-Collins-Rd-NE--BLDG-121/Software-Engineering-Intern--Summer-2027-_01888146-1 · posted 2026-12-17
