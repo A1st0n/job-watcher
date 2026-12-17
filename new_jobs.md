@@ -7525,3 +7525,6 @@
 - Booz Allen - AI/ML Engineer (Arlington County, Arlington, VA) https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Arlington-VA/AI-ML-Engineer_R0255454-1 · posted 2026-12-17
 - Boston Engineering - Embedded Software Engineer (Waltham, MA) https://jobs.smartrecruiters.com/BostonEngineeringCorporation/744000167692629 · posted 2026-12-17
 - RTX - Software Engineering Intern (Summer 2027) (US-IA-CEDAR RAPIDS-121 ~ 350 Collins Rd NE ~ BLDG 121) https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-IA-CEDAR-RAPIDS-121--350-Collins-Rd-NE--BLDG-121/Software-Engineering-Intern--Summer-2027-_01888146-1 · posted 2026-12-17
+- Intuitive Surgical - Software Engineering Intern (Sunnyvale, CA) https://jobs.smartrecruiters.com/Intuitive/744000167742699 · posted 2026-12-17
+- EXL - Junior Software Developer (Remote in USA) https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23855 · posted 2026-12-17
+- Triumph Labs - Data Engineer (SF) https://jobs.ashbyhq.com/triumph-arcade/ab36ef22-3fbc-48bd-9cc5-bcd9a17a8a88/application?embed=true · posted 2026-12-17
