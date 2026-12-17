@@ -7430,3 +7430,7 @@
 - Northrop Grumman - Associate Software Engineer/Software Engineer (Manhattan Beach, CA) https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Manhattan-Beach/Associate-Software-Engineer-Software-Engineer---Manhattan-Beach-CA--AHT-_R10264670 · posted 2026-12-16
 - Apple - AI and Machine Learning Resident - Siri Speech (Cupertino, CA) https://jobs.apple.com/en-us/details/200700430 · posted 2026-12-17
 - Apple - AI/ML Resident - Machine Learning Research (SF) https://jobs.apple.com/en-us/details/200700410 · posted 2026-12-17
+- Lockheed Martin - Systems Engineer (Modeling & Simulation) - Intern (Moorestown, NJ) https://lockheedmartin.eightfold.ai/careers/job/996478382525 · posted 2026-12-16
+- Lockheed Martin - Systems Engineer (Design) - Intern (Moorestown, NJ) https://lockheedmartin.eightfold.ai/careers/job/996478247774 · posted 2026-12-16
+- Lockheed Martin - Systems Engineer (Integration & Test) - Intern (Moorestown, NJ) https://lockheedmartin.eightfold.ai/careers/job/996478257452 · posted 2026-12-16
+- Motional - Software Engineering Internship, Remote Vehicle Assistance (RVA) (Singapore, Central, Singapore) https://motional.com/open-positions/?gh_jid=8236919003#/8236919003 · posted 2026-12-16
