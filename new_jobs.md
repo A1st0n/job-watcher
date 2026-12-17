@@ -7494,3 +7494,4 @@
 - Mistral AI - AI Scientist - Recursive Self-Improvement (Palo Alto, CA, London, UK, Île-de-France, France, SF, Warsaw, Poland, Zürich, Switzerland) https://jobs.ashbyhq.com/mistral.ai/992cfe47-486d-419d-8e73-baf78b34e48d/application?embed=true · posted 2026-12-17
 - Helvar - Junior Embedded Software Engineer - IoT (Dartford, UK) https://helvarhelvarc-690395.careers.hibob.com/jobs/5d93b607-224f-4dcf-b471-62d71c0a33e6 · posted 2026-12-17
 - Google - Technical Solutions Engineer I, Infrastructure, Compute, Google Cloud (Kirkland, WA, USA) https://www.google.com/about/careers/applications/jobs/results/138280387280282310 · posted 2026-11-25
+- Accenture - Java Developer Internship Program (She/He/They) () https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/Java-Developer-Internship-Program--She-He-They-_R00382587 · posted 2026-12-17
