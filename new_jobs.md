@@ -7482,3 +7482,7 @@
 - Gournay Consulting - Systems Engineer 1 (New Hope, PA) https://ats.rippling.com/gournay-consulting/jobs/1e56ca8d-f574-445f-96c6-a318c30c1cfc · posted 2026-12-17
 - K2 Space - Ground Software Engineer (Torrance, CA) https://job-boards.greenhouse.io/k2spacecorporation/jobs/5470597008 · posted 2026-11-03
 - Fogsphere - Junior Software Engineer - With Site Reliability Engineering Influences (London, UK) https://ats.rippling.com/fogsphere/jobs/0adaa747-0dd7-49ba-8514-7cd01438c5f5 · posted 2026-07-21
+- Global Payments - Associate Software Engineer (PUNE, , INDIA) https://tsys.wd1.myworkdayjobs.com/Tsys/job/PUNE--INDIA/Associate-Software-Engineer_R0078567-1 · posted 2026-12-17
+- GE Vernova - AI Partner Assistant Intern (SuZhou) https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/SuZhou/AI-Partner-Assistant-Intern_R5062212-2 · posted 2026-12-17
+- Q-Block Computing - Embedded Systems Developer Intern (Ottawa, ON, Canada) https://q-block-computing.breezy.hr/p/6d13d3d6cc7e/apply · posted 2026-12-17
+- Western & Southern Financial Group - Software Developer 1 (Cincinnati, OH) https://careers-westernsouthern.icims.com/jobs/25098/job?mobile=true&needsRedirect=false · posted 2026-11-05
