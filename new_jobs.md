@@ -7679,3 +7679,4 @@
 - Moog - Design Engineer Intern - Embedded Systems (Blacksburg, VA) https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Blacksburg-VA/Intern--Design-Engineering---Embedded-Systems_R-26-22086 · posted 2026-12-18
 - CSL - Data Science / Analytics Co-op (King of Prussia, PA) https://csl.wd1.myworkdayjobs.com/CSL_External/job/Americas-US-PA-King-of-Prussia-CSL-Behring/Co-Op-Data-Science---Analytics---Spring-2027_R-294682 · posted 2026-12-18
 - Tokio Marine North America Services - Software Engineer Intern - Application Development (Bala Cynwyd, PA) https://tmnas.wd5.myworkdayjobs.com/externalcareerstmnas/job/Bala-Cynwyd-PA/SW_10001236 · posted 2026-12-18
+- Twitch - Software Engineer I, Product Engineering - Discovery & Recommendations (San Francisco, CA) https://job-boards.greenhouse.io/twitch/jobs/8993679002 · posted 2026-12-18
