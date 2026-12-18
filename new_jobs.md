@@ -7638,3 +7638,5 @@
 - CACI - Cyber Engineering Intern - Summer 2027 (Aberdeen Proving Ground, MD, US) https://caci.wd1.myworkdayjobs.com/External/job/Aberdeen-Proving-Ground-MD-US/Cyber-Engineering-Intern---Summer-2027_336283 · posted 2026-12-18
 - BNY - Associate Full-Stack Engineer (Jersey City, NJ) https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/84367 · posted 2026-12-18
 - Motorola Solutions - Intern C# Developer (Glasgow, UK (ZUK118)) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Glasgow-UK-ZUK118/Intern-C--Developer_R70541 · posted 2026-12-18
+- Apple - Internship - Data Science and Evaluation Methods, Siri Agentic Evaluation (Cambridge) https://jobs.apple.com/en-us/details/200701681/internship-data-science-and-evaluation-methods-siri-agentic-evaluation · posted 2026-12-18
+- Aurora - Systems Test Engineer I (Pittsburgh, PA) https://jobs.ashbyhq.com/aurora-operations-inc/c21e036b-8e48-4882-8951-92c19122d39f · posted 2026-12-18
