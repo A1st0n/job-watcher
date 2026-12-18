@@ -7587,3 +7587,5 @@
 - Leidos - Early Career Air Defense Systems Engineer (Huntsville, AL) https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Early-Career-Air-Defense-Systems-Engineer_R-00199484 · posted 2026-12-18
 - Nvidia - Developer Technology Engineer, AI - New College Grad 2026 (6 Locations) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1 · posted 2026-12-18
 - Pika - Growth Analytics Intern, Applied AI (Palo Alto HQ) https://jobs.ashbyhq.com/pika/07a2b29b-2b3e-49ab-8faf-83a63b796153 · posted 2026-12-18
+- Amazon - Software Dev Engineer Intern - AI (Summer 2027), Amazon Devices & Services (Taipei City, TWN) https://www.amazon.jobs/en/jobs/10632879/software-dev-engineer-intern-ai-summer-2027-amazon-devices-services · posted 2026-12-18
+- SpaceX - AI Tutor – Maltese (Remote in USA) https://boards.greenhouse.io/spacex/jobs/8946178002 · posted 2026-12-02
