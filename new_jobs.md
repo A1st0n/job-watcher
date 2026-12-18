@@ -7637,3 +7637,4 @@
 - Mastercard - Software Engineer I (O'Fallon, Missouri) https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/OFallon-Missouri/Software-Engineer-I_R-296725 · posted 2026-12-18
 - CACI - Cyber Engineering Intern - Summer 2027 (Aberdeen Proving Ground, MD, US) https://caci.wd1.myworkdayjobs.com/External/job/Aberdeen-Proving-Ground-MD-US/Cyber-Engineering-Intern---Summer-2027_336283 · posted 2026-12-18
 - BNY - Associate Full-Stack Engineer (Jersey City, NJ) https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/84367 · posted 2026-12-18
+- Motorola Solutions - Intern C# Developer (Glasgow, UK (ZUK118)) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Glasgow-UK-ZUK118/Intern-C--Developer_R70541 · posted 2026-12-18
