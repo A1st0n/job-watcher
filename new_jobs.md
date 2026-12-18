@@ -7597,3 +7597,4 @@
 - NVIDIA - Developer Technology Engineer New Grad - AI (Salt Lake City, UT, Austin, TX, Redmond, WA, Santa Clara, CA, Durham, NC, Boulder, CO) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1 · posted 2026-12-18
 - Motorola Solutions - Intern - Applications Engineer I - Software (Spring 2027) (Los Angeles, CA) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Los-Angeles-CA/Intern---Applications-Engineer-I---Software--Spring-2027-_R71752 · posted 2026-12-18
 - Lux Aeterna - Software Engineer Intern - Ground & Operations (Denver, CO) https://luxaeterna.applytojob.com/apply/ooNs6gfpcW/Summer-Internship-Software-Engineering-Intern-Ground-Operations · posted 2026-12-18
+- American Express - Data Engineer I (Chennai, TN, India) https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018335 · posted 2026-12-18
