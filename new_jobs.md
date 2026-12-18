@@ -7624,3 +7624,4 @@
 - SAIC - Software Engineer (Chantilly, VA) https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620073 · posted 2026-12-16
 - Analog Devices - Embedded Intern (India, Bangalore, Nova) https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Embedded-Intern_R269117 · posted 2026-12-18
 - Amazon - Software Dev Engineer Internship, Amazon Linux (Dresden, Saxony, DEU) https://www.amazon.jobs/en/jobs/10631868/software-dev-engineer-internship-amazon-linux · posted 2026-12-17
+- Rocket Lab - Test Engineer I (Middle River, MD) https://job-boards.greenhouse.io/rocketlab/jobs/8238645003 · posted 2026-12-18
