@@ -7598,3 +7598,4 @@
 - Motorola Solutions - Intern - Applications Engineer I - Software (Spring 2027) (Los Angeles, CA) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Los-Angeles-CA/Intern---Applications-Engineer-I---Software--Spring-2027-_R71752 · posted 2026-12-18
 - Lux Aeterna - Software Engineer Intern - Ground & Operations (Denver, CO) https://luxaeterna.applytojob.com/apply/ooNs6gfpcW/Summer-Internship-Software-Engineering-Intern-Ground-Operations · posted 2026-12-18
 - American Express - Data Engineer I (Chennai, TN, India) https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018335 · posted 2026-12-18
+- US Bank - Software Engineer 1 2026-0034153 Associate Software Engineer (Back-end Distributed systems) (Atlanta, GA) https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Atlanta-GA/Software-Engineer-1-2026-0034153-Associate-Software-Engineer--Back-end-Distributed-systems-_2026-0038960 · posted 2026-12-18
