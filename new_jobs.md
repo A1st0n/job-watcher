@@ -7589,3 +7589,9 @@
 - Pika - Growth Analytics Intern, Applied AI (Palo Alto HQ) https://jobs.ashbyhq.com/pika/07a2b29b-2b3e-49ab-8faf-83a63b796153 · posted 2026-12-18
 - Amazon - Software Dev Engineer Intern - AI (Summer 2027), Amazon Devices & Services (Taipei City, TWN) https://www.amazon.jobs/en/jobs/10632879/software-dev-engineer-intern-ai-summer-2027-amazon-devices-services · posted 2026-12-18
 - SpaceX - AI Tutor – Maltese (Remote in USA) https://boards.greenhouse.io/spacex/jobs/8946178002 · posted 2026-12-02
+- Corsair - Data Scientist Intern (Milpitas, CA) https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9061 · posted 2026-12-18
+- Tesla - Software Engineer Intern - Module Infrastructure, Terafab (Austin, TX) https://www.tesla.com/careers/search/job/293401 · posted 2026-12-18
+- Tesla - Software Engineer Intern - Cell Data Engineering (Palo Alto, CA) https://www.tesla.com/careers/search/job/293227 · posted 2026-12-18
+- SpaceX - AI Tutor – Maltese (Remote in UK) https://job-boards.greenhouse.io/spacexglobal/jobs/8991346002 · posted 2026-12-18
+- InstaLILY - Software Engineer 1 (Toronto, ON, Canada) https://job-boards.greenhouse.io/instalilyai/jobs/4421635009 · posted 2026-12-17
+- NVIDIA - Developer Technology Engineer New Grad - AI (Salt Lake City, UT, Austin, TX, Redmond, WA, Santa Clara, CA, Durham, NC, Boulder, CO) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1 · posted 2026-12-18
