@@ -7684,3 +7684,4 @@
 - Boston Dynamics - Software Intern, Controls — Logistics Robotics, Stretch Team (Waltham Office (POST)) https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--Controls---Logistics-Robotics--Stretch-Team_R3549
 - Boston Dynamics - Software Intern, AI/ML — Logistics Robotics, Stretch Team (Waltham Office (POST)) https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--AI-ML---Logistics-Robotics--Stretch-Team_R3547
 - Boston Dynamics - Software Intern, AI/ML — Logistics Robotics, Atlas Team (Waltham Office (POST)) https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--AI-ML---Logistics-Robotics--Atlas-Team_R3546-1
+- Evolve Technology - Front-End Software Engineer Intern (Waltham, MA) https://apply.workable.com/evolv-technology/j/164E81E772/apply · posted 2026-12-18
