@@ -7650,3 +7650,23 @@
 - Proofpoint - AI Engineer Intern (Washington, Toronto, ON, Canada, California, Texas, Florida, NYC, Illinois) https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/California/AI-Engineer-Intern-Role_R15172-1 · posted 2026-12-18
 - Dell Technologies - Applied Data Scientist - User Insights (Austin, TX) https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/302093 · posted 2026-12-18
 - Royal Bank of Canada - Applied AI Scientist - Investment Analytics (Toronto, ON, Canada) https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/Applied-AI-Scientist--Investment-Analytics_R-0000194891-2 · posted 2026-12-18
+- Cisco - Software Engineer Full Stack / Backend I (Intern) – United States (4 Locations) https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/San-Jose-California-US/Software-Engineer-Full-Stack---Backend-I--Intern----United-States_2025924 · posted 2026-12-18
+- Emerson - Operational Technology Cybersecurity Engineer I (Escazú, San José, Costa Rica) https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014992 · posted 2026-12-18
+- Airbus - Flight Physics Data Science Engineer (Filton, Bristol, UK) https://ag.wd3.myworkdayjobs.com/Airbus/job/Filton/Flight-Physics-Data-Science-Engineer-Placement--125-months-_JR10430147 · posted 2026-09-07
+- MillerKnoll - AI Solutions Engineering Intern (Holland, MI) https://millerknoll.wd1.myworkdayjobs.com/MillerKnoll/job/MI---Holland/AI-Solutions-Engineering-Intern_JR110132-2 · posted 2026-12-18
+- Motorola Solutions - C# Developer Intern (Glasgow, UK) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Glasgow-UK-ZUK118/Intern-C--Developer_R70541 · posted 2026-12-18
+- Investure - Software Engineer Intern (Charlottesville, VA) https://investure.bamboohr.com/careers/87/ · posted 2026-12-18
+- Eaton - Software Engineering Intern - Research & Development Engineering (Burlington, ON, Canada) https://eaton.eightfold.ai/careers/job/687240420337 · posted 2026-12-18
+- Apple - Data Science Intern - Data Science and Evaluation Methods, Siri Agentic Evaluation (Cambridge, UK) https://jobs.apple.com/en-us/details/200701681 · posted 2026-12-18
+- Kira Learning - AI Research Engineer Intern - Summer (SF, NYC) https://jobs.ashbyhq.com/kira/d2bdaa5d-e8b1-4605-b23c-e34019611e5e/application?embed=true · posted 2026-12-18
+- Boston Dynamics - Software Engineer Intern - Multiple Teams (Waltham, MA) https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--Controls---Logistics-Robotics--Stretch-Team_R3549 · posted 2026-12-18
+- Tanium - AI Data Scientist Intern (Emeryville, CA, Durham, NC) https://job-boards.greenhouse.io/tanium/jobs/8176472 · posted 2026-12-18
+- Scotiabank - Associate AI Engineer (Dallas, TX) https://jobs.scotiabank.com/job/Dallas-Associate-AI-Engineer-TX-75219/609123917/?ats=successfactors · posted 2026-12-18
+- Procter & Gamble - Data Engineer (Cincinnati, OH) https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Data-Engineer_R000165031 · posted 2026-12-18
+- Jack Henry - Software Engineer (Allen, TX, Louisville, KY, Birmingham, AL, Cedar Falls, IA, Charlotte, NC, Monett, MO, Springfield, MO, Overland Park, KS) https://jackhenry.avature.net/careers/JobDetail/17794 · posted 2026-12-18
+- Amazon - Software Development Engineer – Early Career - Robotics (Toronto, ON, Canada) https://amazon.jobs/en/jobs/10633466/software-development-engineer-robotics-early-career-2027 · posted 2026-12-18
+- Johnson Controls - Nextgen Software Engineer (Milwaukee, WI, Westford, MA) https://jci.wd5.myworkdayjobs.com/JCI/job/Westford-Massachusetts-United-States-of-America/NextGen-Software-Engineer_WD30288273 · posted 2026-12-18
+- WME Express - Vehicle Robotics Data Collection Operator (San Carlos, CA) https://wmeexpress.applytojob.com/apply/fzKr1yQAwb/Vehicle-Data-Collection-Operator · posted 2026-12-18
+- Aggreko - Graduate Data Engineer (Glasgow, UK) https://aggreko.wd3.myworkdayjobs.com/aggreko_careers_1/job/Glasgow/Graduate-Data-Engineer---Glasgow_JR22787 · posted 2026-12-18
+- Mastercard - Software Engineer 1 (O'Fallon, MO) https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/OFallon-Missouri/Software-Engineer-I_R-296725 · posted 2026-12-18
+- Anthropic - Associate Applied AI - Rotational Program (SF) https://job-boards.greenhouse.io/anthropic/jobs/5446014008 · posted 2026-12-18
