@@ -7603,3 +7603,4 @@
 - Northrop Grumman - 2027 Systems Engineering Intern – Buffalo NY (United States-New York-Buffalo) https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-Systems-Engineering-Intern---Buffalo-NY_R10264797 · posted 2026-12-18
 - Boeing - Entry level Software DevOps Engineer (POL - Gdansk, Poland) https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/POL---Gdansk-Poland/Entry-level-Software-DevOps-Engineer_JR2026532189-1 · posted 2026-12-18
 - Qualcomm - New Grad - Product and Test Engineer (Hsinchu City, Hsinchu City, Taiwan) https://qualcomm.eightfold.ai/careers/job/446722802397 · posted 2026-12-18
+- Cigna - Software Engineering Intern (Bengaluru, India) https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Bengaluru-India/Software-Engineering-Intern_26014915 · posted 2026-12-18
