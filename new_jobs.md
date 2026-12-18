@@ -7633,3 +7633,7 @@
 - GM Financial - Data Engineer Intern (Fort Worth, TX) https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261488 · posted 2026-12-18
 - Medical Associates Clinic & Health Plans - IT AI Development Intern (Dubuque, IA) https://jobs.jobvite.com/mahealthcare/job/oxadBfwf?nl=1&nl=1&fr=false · posted 2026-12-18
 - SharkNinja - Applied AI & Analytics New Grad (London, UK) https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4736129006 · posted 2026-12-18
+- HP - Graduate Software Robotics Engineer (Sant Cugat del Valles, Barcelona, Spain) https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Graduate-Software-Robotics-Engineer_UNI2670 · posted 2026-12-18
+- Mastercard - Software Engineer I (O'Fallon, Missouri) https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/OFallon-Missouri/Software-Engineer-I_R-296725 · posted 2026-12-18
+- CACI - Cyber Engineering Intern - Summer 2027 (Aberdeen Proving Ground, MD, US) https://caci.wd1.myworkdayjobs.com/External/job/Aberdeen-Proving-Ground-MD-US/Cyber-Engineering-Intern---Summer-2027_336283 · posted 2026-12-18
+- BNY - Associate Full-Stack Engineer (Jersey City, NJ) https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/84367 · posted 2026-12-18
