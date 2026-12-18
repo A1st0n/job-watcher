@@ -7613,3 +7613,12 @@
 - Corsair - AI Innovation Intern (Milpitas, CA) https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9043 · posted 2026-12-18
 - Corsair - Junior Front-End Developer Intern (Milpitas, CA) https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9042 · posted 2026-12-18
 - Dataiku - Fullstack Software Engineer - Core (Remote in Germany, Remote in UK, Remote in Spain, Remote in France) https://job-boards.greenhouse.io/dataiku/jobs/5420293004 · posted 2026-09-01
+- Northrop Grumman - Embedded Software Engineer Intern (Buffalo, NY) https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-S-W-Embedded-Engineering-Intern---Buffalo-NY_R10264765 · posted 2026-12-18
+- Northrop Grumman - Software Digital Engineering Intern (Buffalo, NY) https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-S-W-Digital-Intern---Buffalo-NY_R10264805 · posted 2026-12-18
+- Veolia - Manufacturing Software Engineer Intern (Boulder, CO) https://jobs.smartrecruiters.com/Veolia/744000167701749 · posted 2026-12-17
+- Infleqtion - Software Engineer Intern (Boulder, CO) https://apply.workable.com/infleqtion/j/C9C9A6A200/apply · posted 2026-12-18
+- Infleqtion - Embedded Systems Intern - Hardware Acceleration for QEC (Madison, WI, Chicago, IL, Louisville, CO) https://apply.workable.com/infleqtion/j/588EF5FDD7/apply · posted 2026-12-18
+- Infleqtion - Embedded Systems Intern - Distributed Online Decoders (Madison, WI, Chicago, IL, Louisville, CO) https://apply.workable.com/infleqtion/j/27D1E1EC6A/apply · posted 2026-12-18
+- Infleqtion - Embedded Systems Intern - Time-Sensitive Networks (Madison, WI, Chicago, IL, Louisville, CO) https://apply.workable.com/infleqtion/j/08C5925B21/apply · posted 2026-12-18
+- Infleqtion - Quantum Software Engineer - Compiler & Control Systems (Chicago, IL) https://apply.workable.com/infleqtion/j/DA0D4B3975/apply · posted 2026-12-18
+- SAIC - Software Engineer (Chantilly, VA) https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620073 · posted 2026-12-16
