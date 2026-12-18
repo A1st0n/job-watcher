@@ -7625,3 +7625,5 @@
 - Analog Devices - Embedded Intern (India, Bangalore, Nova) https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Embedded-Intern_R269117 · posted 2026-12-18
 - Amazon - Software Dev Engineer Internship, Amazon Linux (Dresden, Saxony, DEU) https://www.amazon.jobs/en/jobs/10631868/software-dev-engineer-internship-amazon-linux · posted 2026-12-17
 - Rocket Lab - Test Engineer I (Middle River, MD) https://job-boards.greenhouse.io/rocketlab/jobs/8238645003 · posted 2026-12-18
+- Copart - Software Engineer Intern - ERP (Dallas, TX) https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineer-Intern_JR113397 · posted 2026-12-18
+- Harwood International - AI & Business Solutions Analyst (Dallas, TX) https://recruiting2.ultipro.com/HAR1031HARW/JobBoard/c9aeaa76-492e-433b-9455-1daa0f53557f/OpportunityDetail?opportunityId=b6bfe62d-463f-480d-b5e4-4709c0ed435e · posted 2026-12-18
