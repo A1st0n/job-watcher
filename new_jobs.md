@@ -7623,3 +7623,4 @@
 - Infleqtion - Quantum Software Engineer - Compiler & Control Systems (Chicago, IL) https://apply.workable.com/infleqtion/j/DA0D4B3975/apply · posted 2026-12-18
 - SAIC - Software Engineer (Chantilly, VA) https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620073 · posted 2026-12-16
 - Analog Devices - Embedded Intern (India, Bangalore, Nova) https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Embedded-Intern_R269117 · posted 2026-12-18
+- Amazon - Software Dev Engineer Internship, Amazon Linux (Dresden, Saxony, DEU) https://www.amazon.jobs/en/jobs/10631868/software-dev-engineer-internship-amazon-linux · posted 2026-12-17
