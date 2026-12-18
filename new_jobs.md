@@ -7584,3 +7584,4 @@
 - Toshiba America Electronic Components - Firmware Engineer Intern (San Jose, CA) https://taec.applytojob.com/apply/bq2Tfkz4N4/5058-Firmware-Engineer-Intern · posted 2026-12-17
 - Hitachi - Robotics Intern (Novi, MI) https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Novi-Michigan-United-States/Robotics-Intern_R0156119 · posted 2026-12-17
 - Hitachi - Industrial VLM & Knowledge AI Intern (Novi, MI) https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Novi-Michigan-United-States/Industrial-VLM---Knowledge-AI-Intern_R0156118 · posted 2026-12-17
+- Leidos - Early Career Air Defense Systems Engineer (Huntsville, AL) https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Early-Career-Air-Defense-Systems-Engineer_R-00199484 · posted 2026-12-18
