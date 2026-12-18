@@ -7643,3 +7643,5 @@
 - Amazon - Software Development Engineer, ROBOTICS, Early Career - 2027 (Toronto, Ontario, CAN) https://www.amazon.jobs/en/jobs/10633466/software-development-engineer-robotics-early-career-2027 · posted 2026-12-18
 - Leidos - Systems Engineering Intern (Odenton, MD) https://leidos.wd5.myworkdayjobs.com/External/job/Odenton-MD/Systems-Engineering-Intern_R-00199531 · posted 2026-12-18
 - Micron - Intern - SSD Firmware (San Jose, CA) https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---SSD-Firmware_JR120703 · posted 2026-12-18
+- Accenture - AI/ML Computational Scientist - Advanced Degree Intern - NAELFY27 () https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Mountain-View-650-Castro-Corp/AI-ML-Computational-Scientist---Advanced-Degree-Intern---NAELFY27_R00382863 · posted 2026-12-18
+- Astranis - IT Support Technician Associate (Summer 2027) (San Francisco) https://job-boards.greenhouse.io/astranis/jobs/4716173006 · posted 2026-12-18
