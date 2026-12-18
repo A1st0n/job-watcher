@@ -7604,3 +7604,12 @@
 - Boeing - Entry level Software DevOps Engineer (POL - Gdansk, Poland) https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/POL---Gdansk-Poland/Entry-level-Software-DevOps-Engineer_JR2026532189-1 · posted 2026-12-18
 - Qualcomm - New Grad - Product and Test Engineer (Hsinchu City, Hsinchu City, Taiwan) https://qualcomm.eightfold.ai/careers/job/446722802397 · posted 2026-12-18
 - Cigna - Software Engineering Intern (Bengaluru, India) https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Bengaluru-India/Software-Engineering-Intern_26014915 · posted 2026-12-18
+- Epic Games - Machine Learning Intern - Special Projects - Epic Research Group (London, UK) https://epicgames.com/careers/jobs/5708589004?gh_jid=5708589004 · posted 2026-08-07
+- Corsair - Data Scientist Intern (Milpitas, CA) https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9063 · posted 2026-12-18
+- Corsair - AI & Automation Intern (Milpitas, CA) https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9068 · posted 2026-12-18
+- Corsair - Software Engineer Intern: Web Platform (Milpitas, CA) https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9067 · posted 2026-12-18
+- Corsair - Software Engineer Intern (Milpitas, CA) https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9069 · posted 2026-12-18
+- Corsair - Software Engineering: Ecommerce Platform Intern (Milpitas, CA) https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9065 · posted 2026-12-18
+- Corsair - AI Innovation Intern (Milpitas, CA) https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9043 · posted 2026-12-18
+- Corsair - Junior Front-End Developer Intern (Milpitas, CA) https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9042 · posted 2026-12-18
+- Dataiku - Fullstack Software Engineer - Core (Remote in Germany, Remote in UK, Remote in Spain, Remote in France) https://job-boards.greenhouse.io/dataiku/jobs/5420293004 · posted 2026-09-01
