@@ -7564,3 +7564,17 @@
 - SpaceX - Software Engineer (Washington, DC) https://boards.greenhouse.io/spacex/jobs/8980338002 · posted 2026-12-17
 - Tyson Foods - Data Engineer 1 (Springdale, AR) https://tysonfoods.wd5.myworkdayjobs.com/TSN/job/Tyson-on-Thompson---Springdale-Arkansas/Data-Engineer-I_R0501358 · posted 2026-12-17
 - Northwestern Medicine - Software Developer Associate (Chicago, IL) https://jobs.smartrecruiters.com/NorthwesternMedicine/744000167761005 · posted 2026-12-17
+- Extant Aerospace - Test Engineer Intern (Melbourne, FL) https://extantaero.bamboohr.com/careers/206/ · posted 2026-12-17
+- Planet Labs - Edge AI Intern (SF) https://job-boards.greenhouse.io/planetlabs/jobs/8458821 · posted 2026-12-17
+- Schonfeld - Software Engineer Intern (Greenwich, CT) https://job-boards.greenhouse.io/schonfeld/jobs/8498389 · posted 2026-12-17
+- Dominion Energy - Data Platform Engineer Intern (Richmond, VA) https://careers.dominionenergy.com/job/RICHMOND-Intern-Data-Platform-Engineering-VA-23219/1459688000/?ats=successfactors · posted 2026-12-17
+- Prophet - Software Engineer Intern - AI Foundry & Digital Growth (NYC) https://job-boards.greenhouse.io/prophet/jobs/4765482005 · posted 2026-12-17
+- Honeywell - Cybersecurity Data Engineering & AI/Analytics Intern (Charlotte, NC) https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/156200 · posted 2026-12-17
+- Royal Bank of Canada - AI & Data Scientist Intern (Toronto, ON, Canada) https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-AI---Data-Scientist-Intern--12-Months-_R-0000194718 · posted 2026-12-17
+- Rocket Companies - Marketing Application Developer Intern (Detroit, MI) https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Marketing-Application-Developer-Intern---Summer-2027_R-084398 · posted 2026-12-17
+- Goaly - AI Infra Engineer New Grad (Palo Alto, CA) https://jobs.ashbyhq.com/goaly/22f06817-02e4-4e0a-b824-9ac9f6f47265/application?embed=true · posted 2026-12-17
+- Amentum - Software Engineer 1 (Hanover, MD) https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-MD-Hanover/Software-Engineer-1_R0178796-1 · posted 2026-12-17
+- Empower - Associate Software Engineer (Remote in USA) https://empower.wd12.myworkdayjobs.com/empower/job/Nationwide-Remote/Assoc-Engineer-Software_R0064121-1 · posted 2026-12-17
+- USAA - Full-Stack Software Engineer (Plano, TX, San Antonio, TX) https://usaa.wd1.myworkdayjobs.com/en-US/USAAJOBSWD/job/San-Antonio-Home-Office-I/Entry-Level-Full-Stack-Software-Engineer_R0121830 · posted 2026-12-17
+- Wawa - Associate Data Engineer (United States) https://wawa.wd1.myworkdayjobs.com/careers/job/WAWA---Wawa-Inc---Corporate-Office/Associate-Data-Engineer_JR123072 · posted 2026-12-17
+- Saab - Associate Integration & Test Engineer (East Syracuse, NY, Grayling, MI) https://saabusa.wd1.myworkdayjobs.com/saab_careers/job/Grayling-MI/Associate-Integration---Test-Engineer_R-03529-1 · posted 2026-12-17
