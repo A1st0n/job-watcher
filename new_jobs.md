@@ -7627,3 +7627,9 @@
 - Rocket Lab - Test Engineer I (Middle River, MD) https://job-boards.greenhouse.io/rocketlab/jobs/8238645003 · posted 2026-12-18
 - Copart - Software Engineer Intern - ERP (Dallas, TX) https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineer-Intern_JR113397 · posted 2026-12-18
 - Harwood International - AI & Business Solutions Analyst (Dallas, TX) https://recruiting2.ultipro.com/HAR1031HARW/JobBoard/c9aeaa76-492e-433b-9455-1daa0f53557f/OpportunityDetail?opportunityId=b6bfe62d-463f-480d-b5e4-4709c0ed435e · posted 2026-12-18
+- Apple - Software Engineer Intern - AI & Data Platforms (London, UK) https://jobs.apple.com/en-us/details/200699899 · posted 2026-12-18
+- Boston Dynamics - Software Intern - Multiple Teams (Waltham, MA) https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--AI-ML---Logistics-Robotics--Atlas-Team_R3546-1 · posted 2026-12-18
+- GM Financial - Software Engineer Intern (Irving, TX) https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261496 · posted 2026-12-18
+- GM Financial - Data Engineer Intern (Fort Worth, TX) https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261488 · posted 2026-12-18
+- Medical Associates Clinic & Health Plans - IT AI Development Intern (Dubuque, IA) https://jobs.jobvite.com/mahealthcare/job/oxadBfwf?nl=1&nl=1&fr=false · posted 2026-12-18
+- SharkNinja - Applied AI & Analytics New Grad (London, UK) https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4736129006 · posted 2026-12-18
