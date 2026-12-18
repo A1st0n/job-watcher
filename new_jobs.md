@@ -7640,3 +7640,5 @@
 - Motorola Solutions - Intern C# Developer (Glasgow, UK (ZUK118)) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Glasgow-UK-ZUK118/Intern-C--Developer_R70541 · posted 2026-12-18
 - Apple - Internship - Data Science and Evaluation Methods, Siri Agentic Evaluation (Cambridge) https://jobs.apple.com/en-us/details/200701681/internship-data-science-and-evaluation-methods-siri-agentic-evaluation · posted 2026-12-18
 - Aurora - Systems Test Engineer I (Pittsburgh, PA) https://jobs.ashbyhq.com/aurora-operations-inc/c21e036b-8e48-4882-8951-92c19122d39f · posted 2026-12-18
+- Amazon - Software Development Engineer, ROBOTICS, Early Career - 2027 (Toronto, Ontario, CAN) https://www.amazon.jobs/en/jobs/10633466/software-development-engineer-robotics-early-career-2027 · posted 2026-12-18
+- Leidos - Systems Engineering Intern (Odenton, MD) https://leidos.wd5.myworkdayjobs.com/External/job/Odenton-MD/Systems-Engineering-Intern_R-00199531 · posted 2026-12-18
