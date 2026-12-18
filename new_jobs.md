@@ -7578,3 +7578,9 @@
 - USAA - Full-Stack Software Engineer (Plano, TX, San Antonio, TX) https://usaa.wd1.myworkdayjobs.com/en-US/USAAJOBSWD/job/San-Antonio-Home-Office-I/Entry-Level-Full-Stack-Software-Engineer_R0121830 · posted 2026-12-17
 - Wawa - Associate Data Engineer (United States) https://wawa.wd1.myworkdayjobs.com/careers/job/WAWA---Wawa-Inc---Corporate-Office/Associate-Data-Engineer_JR123072 · posted 2026-12-17
 - Saab - Associate Integration & Test Engineer (East Syracuse, NY, Grayling, MI) https://saabusa.wd1.myworkdayjobs.com/saab_careers/job/Grayling-MI/Associate-Integration---Test-Engineer_R-03529-1 · posted 2026-12-17
+- Oracle - Data Systems Software Engineer - Fresh Graduated (ZAPOPAN, JALISCO, Mexico) https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354353 · posted 2026-12-17
+- Palantir - Software Engineer, New Grad - Privacy & Civil Liberties Engineering (New York, NY) https://jobs.lever.co/palantir/95e0d2b0-437a-4096-a5c6-0f247f426c90 · posted 2026-06-25
+- SPS Commerce - Software Engineer Intern (Minneapolis, MN) https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001621 · posted 2026-12-17
+- Toshiba America Electronic Components - Firmware Engineer Intern (San Jose, CA) https://taec.applytojob.com/apply/bq2Tfkz4N4/5058-Firmware-Engineer-Intern · posted 2026-12-17
+- Hitachi - Robotics Intern (Novi, MI) https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Novi-Michigan-United-States/Robotics-Intern_R0156119 · posted 2026-12-17
+- Hitachi - Industrial VLM & Knowledge AI Intern (Novi, MI) https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Novi-Michigan-United-States/Industrial-VLM---Knowledge-AI-Intern_R0156118 · posted 2026-12-17
