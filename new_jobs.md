@@ -7721,3 +7721,4 @@
 - Proofpoint - Software Engineer Intern (Sunnyvale, CA) https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/Software-Engineer-Intern_R15177-1 · posted 2026-12-18
 - Ambiq - MCU Software Security Intern (Austin, TX) https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469944009 · posted 2026-12-18
 - Apple - Systems Software Engineer (San Diego, CA) https://jobs.apple.com/en-us/details/200700499 · posted 2026-12-19
+- Uber - Software Engineer Intern (Seattle, WA, SF, Sunnyvale, CA) https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/306243 · posted 2026-12-19
