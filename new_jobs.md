@@ -7720,3 +7720,4 @@
 - Rubrik - Software Engineer Intern - Summer 2027 (Palo Alto, CA) https://www.rubrik.com/company/careers/departments/job.8187334?gh_jid=8187334 · posted 2026-12-18
 - Proofpoint - Software Engineer Intern (Sunnyvale, CA) https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/Software-Engineer-Intern_R15177-1 · posted 2026-12-18
 - Ambiq - MCU Software Security Intern (Austin, TX) https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469944009 · posted 2026-12-18
+- Apple - Systems Software Engineer (San Diego, CA) https://jobs.apple.com/en-us/details/200700499 · posted 2026-12-19
