@@ -7729,3 +7729,4 @@
 - STR - Software Engineer (Woburn, MA) https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4727235006 · posted 2026-11-20
 - General Dynamics Information Technology - AI Engineer Associate (Falls Church, VA) https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/AI-Engineer-Associate_RQ232954-1 · posted 2026-12-19
 - HPE - Hybrid Cloud Intern (Placement Year) (Winnersh, Berkshire, United Kingdom) https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Winnersh-Berkshire-United-Kingdom/Solutions-Intern---Advisory---Professional-Services_1216768 · posted 2026-12-17
+- Exowatt - Physical Systems & AI Intern - Austin (Austin, TX, Miami, FL) https://jobs.lever.co/exowatt/dd76f84c-43c2-457b-b0ed-71ca14481d3e/apply · posted 2026-12-19
