@@ -7685,3 +7685,12 @@
 - Boston Dynamics - Software Intern, AI/ML — Logistics Robotics, Stretch Team (Waltham Office (POST)) https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--AI-ML---Logistics-Robotics--Stretch-Team_R3547
 - Boston Dynamics - Software Intern, AI/ML — Logistics Robotics, Atlas Team (Waltham Office (POST)) https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--AI-ML---Logistics-Robotics--Atlas-Team_R3546-1
 - Evolve Technology - Front-End Software Engineer Intern (Waltham, MA) https://apply.workable.com/evolv-technology/j/164E81E772/apply · posted 2026-12-18
+- Cisco - Software Engineer Full Stack / Backend 1 Intern (Research Triangle Park, Durham, NC, Milpitas, CA, SF, San Jose, CA) https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/San-Jose-California-US/Software-Engineer-Full-Stack---Backend-I--Intern----United-States_2025924 · posted 2026-12-18
+- Tesla - Software Engineer Intern - Vehicle UI Development (Palo Alto, CA) https://www.tesla.com/careers/search/job/283995 · posted 2026-12-18
+- Tesla - Software Integration Engineer Intern (Palo Alto, CA) https://www.tesla.com/careers/search/job/292366 · posted 2026-12-18
+- Tesla - Computer Vision Engineer Intern - Cell Qualification (Palo Alto, CA) https://www.tesla.com/careers/search/job/293236 · posted 2026-12-18
+- Mirego - Software Developer Intern (Montreal, QC, Canada, Québec City, QC, Canada) https://jobs.lever.co/mirego/a23beae1-116c-4cd0-8282-2986ca069ebf/apply · posted 2026-12-18
+- Tesla - Software Engineer Intern - Linux Update Systems (Palo Alto, CA) https://www.tesla.com/careers/search/job/293388 · posted 2026-12-18
+- Tesla - Software Engineer Intern - Robotaxi Experience (Palo Alto, CA) https://www.tesla.com/careers/search/job/293427 · posted 2026-12-18
+- Microsoft - Research Intern - AI Systems Architecture & Codesign (Redmond, WA, Mountain View, CA, United States) https://apply.careers.microsoft.com/careers/job/1970393557140508 · posted 2026-12-18
+- BTIG - Software Developer - Artificial Intelligence (London, UK) https://job-boards.greenhouse.io/btig27/jobs/8992961002 · posted 2026-12-18
