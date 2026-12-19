@@ -7731,3 +7731,4 @@
 - HPE - Hybrid Cloud Intern (Placement Year) (Winnersh, Berkshire, United Kingdom) https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Winnersh-Berkshire-United-Kingdom/Solutions-Intern---Advisory---Professional-Services_1216768 · posted 2026-12-17
 - Exowatt - Physical Systems & AI Intern - Austin (Austin, TX, Miami, FL) https://jobs.lever.co/exowatt/dd76f84c-43c2-457b-b0ed-71ca14481d3e/apply · posted 2026-12-19
 - Boeing - Associate/Entry Level Design, Analysis and Test Engineer (St Charles, MO, Berkeley, MO, Mascoutah, IL, Hazelwood, MO) https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Associate-Entry-Level-Design--Analysis-and-Test-Engineer---Sign-on-Bonus-Potential--_JR2026532330 · posted 2026-12-19
+- Procter & Gamble - IT Internship (m/f/d) (2 Locations) https://pg.wd5.myworkdayjobs.com/1000/job/Schwalbach-Am-Taunus/IT-Internship--m-f-d-_R000157342 · posted 30+ days ago
