@@ -7717,3 +7717,6 @@
 - The Home Depot - Data Engineer 2 (Atlanta, GA) https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/PENNANT-PARK-ATLANTA---9141/Data-Engineer-II_Req201437 · posted 2026-12-18
 - Amentum - Entry Level Software Engineer (Dahlgren, VA) https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0178908 · posted 2026-12-18
 - GM Financial - Software Development Engineer 1 - Multiple Teams (Irving, TX) https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261498 · posted 2026-12-18
+- Rubrik - Software Engineer Intern - Summer 2027 (Palo Alto, CA) https://www.rubrik.com/company/careers/departments/job.8187334?gh_jid=8187334 · posted 2026-12-18
+- Proofpoint - Software Engineer Intern (Sunnyvale, CA) https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/Software-Engineer-Intern_R15177-1 · posted 2026-12-18
+- Ambiq - MCU Software Security Intern (Austin, TX) https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469944009 · posted 2026-12-18
