@@ -7694,3 +7694,26 @@
 - Tesla - Software Engineer Intern - Robotaxi Experience (Palo Alto, CA) https://www.tesla.com/careers/search/job/293427 · posted 2026-12-18
 - Microsoft - Research Intern - AI Systems Architecture & Codesign (Redmond, WA, Mountain View, CA, United States) https://apply.careers.microsoft.com/careers/job/1970393557140508 · posted 2026-12-18
 - BTIG - Software Developer - Artificial Intelligence (London, UK) https://job-boards.greenhouse.io/btig27/jobs/8992961002 · posted 2026-12-18
+- Palantir - Forward Deployed Software Engineer, New Grad - Commercial (Warsaw, Poland) https://jobs.lever.co/palantir/f10a06c2-0589-4b4b-8a4d-04deac23c82d · posted 2026-12-18
+- Amazon - Junior Software Development Engineer Intern - Jr. Developer Program (Sunnyvale, CA) https://amazon.jobs/en/jobs/10629594/jr-software-development-engineer-sunnyvale-ca-jr-developer-program · posted 2026-12-18
+- Amazon - Junior Software Development Engineer Intern (Tempe, AZ) https://amazon.jobs/en/jobs/10628392/jr-software-development-engineer-tempe-az-jr-developer-program · posted 2026-12-18
+- Amii - Machine Learning Resident (Edmonton, AB, Canada) https://amii.bamboohr.com/careers/260/ · posted 2026-12-18
+- Amazon - Junior Software Development Engineer Intern - Junior Developer Program (Detroit, MI) https://amazon.jobs/en/jobs/10633686/jr-software-development-engineer-detroit-mi-jr-developer-program · posted 2026-12-18
+- Apex - Software Engineering Intern - FPGA (LA) https://jobs.ashbyhq.com/apex-technology-inc/67d59485-3586-43cf-9889-65e0b7615064/application?embed=true · posted 2026-12-18
+- CCC Intelligent Solutions - R&D & Data Science Intern (Chicago, IL) https://cccis.wd1.myworkdayjobs.com/broadbean_external/job/Chicago-Green-St-IL/R-D---Data-Science-Internship-Spring-2027_0015098 · posted 2026-12-18
+- 7-Eleven - Software Engineer Intern (Irving, TX) https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Software-Engineer-Intern_R26_6029-1 · posted 2026-12-18
+- Cisco - Software Engineer Full Stack / Backend 1 Intern (San Jose, CA) https://careers.cisco.com/global/en/job/2025924 · posted 2026-12-18
+- SteerBridge - Junior Software Engineer (Vienna, VA) https://jobs.lever.co/steerbridge/1dc234b6-6fc2-4f2f-b713-23eef905d67a/apply · posted 2026-12-18
+- TriNet - Associate Front-End Developer (Remote in USA, Atlanta, GA) https://fa-etgw-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3004547 · posted 2026-12-18
+- Amazon - Software Development Engineer (Seattle, WA, Cupertino, CA) https://amazon.jobs/en/jobs/10508336/software-development-engineer · posted 2026-12-18
+- Amazon - Software Development Engineer New Grad - Product Knowledge Store (Seattle, WA) https://amazon.jobs/en/jobs/10633785/software-dev-engineer-product-knowledge-store · posted 2026-12-18
+- AssetMark - Junior Calculations Software Engineer (Austin, TX) https://assetmark.wd5.myworkdayjobs.com/AssetMark_Careers/job/Austin-TX/Junior-Calculations-Software-Engineer_Req-004115 · posted 2026-12-18
+- Horizon Intelligence Labs - AI Software Engineer (Cambridge, MA) https://jobs.ashbyhq.com/horizon-intelligence-labs/234a35a4-3657-4368-bc11-9641f0aa2ae7/application?embed=true · posted 2026-12-16
+- Q2 - Software Engineer (Austin, TX) https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Austin-TX/Software-Engineer_REQ-13193 · posted 2026-12-18
+- Jack Henry - Software Engineer Early Career (Monett, MO, Springfield, MO) https://jackhenry.avature.net/careers/JobDetail/17462 · posted 2026-12-18
+- General Dynamics Information Technology - AI Software Engineer Associate (Remote in USA) https://gdit.wd5.myworkdayjobs.com/external_career_site/job/Any-Location--Remote/AI-Software-Engineer-Associate_RQ234312-1 · posted 2026-12-18
+- University Health Network - Postdoctoral Researcher - Machine Learning for Multimodal Healthcare Artificial Intelligence (Toronto, ON, Canada) https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000167959685 · posted 2026-12-18
+- Hedge Specialty - Software Engineer New Grad (SF) https://jobs.ashbyhq.com/hedge/de6b724a-38f4-42cb-aeef-6ebe9c03f5cc/application?embed=true · posted 2026-12-18
+- The Home Depot - Data Engineer 2 (Atlanta, GA) https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/PENNANT-PARK-ATLANTA---9141/Data-Engineer-II_Req201437 · posted 2026-12-18
+- Amentum - Entry Level Software Engineer (Dahlgren, VA) https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0178908 · posted 2026-12-18
+- GM Financial - Software Development Engineer 1 - Multiple Teams (Irving, TX) https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261498 · posted 2026-12-18
