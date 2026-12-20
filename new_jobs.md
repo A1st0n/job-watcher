@@ -7738,3 +7738,4 @@
 - Microsoft - Research Intern - AI Systems Architecture & Codesign (United States, California, Mountain View, United States, Washington, Redmond) https://apply.careers.microsoft.com/careers/job/1970393557140508 · posted 2026-12-18
 - 1X - AI Residency Intern (San Carlos, CA) https://jobs.ashbyhq.com/1x/5b2b4c73-13b5-46ca-8467-8024741a4b57/application · posted 2026-07-07
 - Oracle - Oracle NetSuite Cash & Treasury - Application Software Engineer 2 (Nashville, TN) https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354594 · posted 2026-12-20
+- AbbVie - Business Technology Solutions Intern - Data & Software Engineering, Undergraduate (North Chicago, IL) https://jobs.smartrecruiters.com/AbbVie/3743990017553036 · posted 2026-12-20
