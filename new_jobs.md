@@ -7736,3 +7736,4 @@
 - Microsoft - Applied Scientist Intern - AI Agent Safety (United Kingdom, Cambridgeshire, Cambridge) https://apply.careers.microsoft.com/careers/job/1970393557138802 · posted 2026-12-16
 - Microsoft - Research Intern - AI Agents, LLM Efficiency & GPU Optimization (United Kingdom, Cambridgeshire, Cambridge) https://apply.careers.microsoft.com/careers/job/1970393557138809 · posted 2026-12-16
 - Microsoft - Research Intern - AI Systems Architecture & Codesign (United States, California, Mountain View, United States, Washington, Redmond) https://apply.careers.microsoft.com/careers/job/1970393557140508 · posted 2026-12-18
+- 1X - AI Residency Intern (San Carlos, CA) https://jobs.ashbyhq.com/1x/5b2b4c73-13b5-46ca-8467-8024741a4b57/application · posted 2026-07-07
