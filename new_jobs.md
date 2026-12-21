@@ -7810,3 +7810,5 @@
 - Baxter International - Research and Development Intern - Embedded Software (Round Lake, IL) https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Round-Lake-Illinois/Intern---R-D---Embedded-Software_JR-214617-1 · posted 2026-12-21
 - EDC Engineering Design Consultants - Junior AI Developer (İstanbul, Türkiye, Ireland, United Kingdom) https://edcengineering.bamboohr.com/careers/147/ · posted 2026-12-21
 - Meow - Software Engineer (NYC) https://jobs.ashbyhq.com/meow/9e4b85dc-904e-4051-a2e0-83c1ede1fd8f/application?embed=true · posted 2026-12-21
+- Micron - Intern - SPG Operations/AI (Longmont-MAX- Office, CO) https://micron.wd1.myworkdayjobs.com/External/job/Longmont-MAX--Office-CO/Intern---SPG-Operations-AI_JR119437 · posted 2026-12-21
+- Analog Devices - Embedded Intern (India, Bangalore, Nova) https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Embedded-Intern_R269123 · posted 2026-12-21
