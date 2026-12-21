@@ -7779,3 +7779,5 @@
 - Cisco - Site Reliability Engineer I (Intern) - United States (RTP, North Carolina, US) https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/RTP-North-Carolina-US/Site-Reliability-Engineer-I--Intern----United-States_2029867 · posted 2026-12-21
 - SAIC - Junior Software Engineer (Reston, VA, United States) https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620148 · posted 2026-12-21
 - Marvell - AI engineer intern (Petah-Tikva) https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Petah-Tikva/AI-engineer-intern_2605266 · posted 2026-12-21
+- Booz Allen - Software Engineer Intern (McLean, VA) https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/Software-Engineer-Intern_R0255712 · posted 2026-12-21
+- State Street - Software Engineer/AI Engineering, Technology Intern - Full-time Internship (Jan - June 2027) (2 Locations) https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineer-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-802460 · posted 2026-12-21
