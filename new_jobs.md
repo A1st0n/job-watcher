@@ -7746,3 +7746,6 @@
 - Motorola Solutions - Test Engineer I (Ho Chi Minh, Vietnam) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Ho-Chi-Minh-Vietnam/Test-Engineer-I_R70245 · posted 2026-12-21
 - Motorola Solutions - AI Native Experience Design Intern (Bangalore, India (ZIN114)) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India-ZIN114/AI-Native-Experience-Design-Intern_R71679 · posted 2026-12-21
 - ManTech - Computer Network Operations Developer Intern (Aurora, CO, San Antonio, TX, Hanover, MD, Herndon, VA) https://mantech.avature.net/en_US/careers/JobDetail/66031 · posted 2026-09-16
+- Bosch - Paid Internship in AI Application Team (f/m) (Warszawa, Województwo mazowieckie) https://jobs.smartrecruiters.com/BoschGroup/744000168197530 · posted 2026-12-21
+- Edwards Lifesciences - Internship Program Spain - Finance Intern, AI & Automation (Spain-Valencia) https://edwards.wd5.myworkdayjobs.com/EdwardsCareers/job/Spain-Valencia/Spain-Internship-Program---Finance-Intern--AI---Automation_Req-53218 · posted 2026-12-21
+- Oracle - Core Infrastructure Engineer 2 (Nashville, TN) https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352950 · posted 2026-12-20
