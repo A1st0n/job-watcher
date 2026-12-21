@@ -7814,3 +7814,12 @@
 - Analog Devices - Embedded Intern (India, Bangalore, Nova) https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Embedded-Intern_R269123 · posted 2026-12-21
 - Amazon - Security Engineer I, CLS Application Security (Irvine, California, USA) https://www.amazon.jobs/en/jobs/10634704/security-engineer-i-cls-application-security · posted 2026-12-21
 - Leidos - Missile Systems Engineer Intern (Huntsville, AL) https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Missile-Systems-Engineer-Intern_R-00199701 · posted 2026-12-21
+- Entergy - Student Intern - Data Scientist/Engineering (New Orleans, LA) https://jobs.entergy.com/job/New-Orleans-Summer-2027,-Student-Intern-(Data-ScientistEngineering)-Loui/1460543600/?ats=successfactors · posted 2026-12-21
+- Motional - Research Engineer Intern - Infrastructure, ML Evaluation (Boston, MA, Pittsburgh, PA) https://motional.com/open-positions/?gh_jid=8241034003#/8241034003 · posted 2026-12-21
+- Synopsys - AI for Power and Ground Design Intern (Sunnyvale, CA) https://synopsys.avature.net/careers/JobDetail/20154 · posted 2026-12-21
+- Gauss Management Research & Engineering - Web Application Developer Intern (South Ogden, UT) https://recruiting.paylocity.com/Recruiting/Jobs/Details/4621147 · posted 2026-12-11
+- JSL Technologies - Entry Level Software Engineer (Port Hueneme, CA) https://recruiting.paylocity.com/Recruiting/Jobs/Details/4548662 · posted 2026-12-02
+- JSL Technologies - Sustainment Data Science & Analysis Support (San Diego, CA) https://recruiting.paylocity.com/Recruiting/Jobs/Details/4702232 · posted 2026-12-02
+- Alloy Partners - Software Engineer - Digital Health & AI (Atlanta, GA) https://apply.workable.com/alloy-partners/j/427D8B6A74/apply · posted 2026-12-21
+- Fit Franchise Brands - AI & Systems Integration Coordinator (Manalapan Township, NJ) https://themaxchallenge.applytojob.com/apply/xtvdgEHFAG/AI-Systems-Integration-Coordinator · posted 2026-12-21
+- CapTech Consulting - Data Engineering Associate Consultant (Philadelphia, PA, Richmond, VA, Charlotte, NC, Columbus, OH, Denver, CO, Atlanta, GA) https://jobs.smartrecruiters.com/CapTechConsulting/744000168303097 · posted 2026-12-21
