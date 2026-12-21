@@ -7754,3 +7754,5 @@
 - Motorola Solutions - Intern Front End Software Engineer (Glasgow, UK (ZUK118)) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Glasgow-UK-ZUK118/Intern-Front-End-Software-Engineer_R70544 · posted 2026-12-21
 - eBay - Intern SWE, Hadoop Platform (Dublin) https://ebay.wd5.myworkdayjobs.com/apply/job/Dublin/Intern-SWE--Hadoop-Platform_R0077963 · posted 2026-12-21
 - Cisco - Software Engineer Intern (Backend) (Krakow, Poland) https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Krakow-Poland/Software-Engineer-Intern--Backend-_2034845 · posted 2026-12-21
+- RTX - Software Engineer New Grad (Onsite) (US-MD-ANNAPOLIS-906 ~ 2551 Riva Rd ~ BLDG 906) https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-MD-ANNAPOLIS-906--2551-Riva-Rd--BLDG-906/Software-Engineer-New-Grad--Onsite-_01894343 · posted 2026-12-21
+- Microchip Technology - Graduate Embedded Software Engineer (Cambridge, UK) https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/United-Kingdom---Cambridge/Graduate-Embedded-Software-Engineer_R5210-26 · posted 2026-12-21
