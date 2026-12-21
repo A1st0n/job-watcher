@@ -7781,3 +7781,10 @@
 - Marvell - AI engineer intern (Petah-Tikva) https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Petah-Tikva/AI-engineer-intern_2605266 · posted 2026-12-21
 - Booz Allen - Software Engineer Intern (McLean, VA) https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/Software-Engineer-Intern_R0255712 · posted 2026-12-21
 - State Street - Software Engineer/AI Engineering, Technology Intern - Full-time Internship (Jan - June 2027) (2 Locations) https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineer-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-802460 · posted 2026-12-21
+- Airbnb - Data Science Intern - Guest & Host (SF) https://careers.airbnb.com/positions/8506861?gh_jid=8506861 · posted 2026-12-21
+- Genentech - AI for Drug Discovery Intern - Small Molecule Team (South SF) https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Roche-Genentech-AI-for-Drug-Discovery--Small-Molecule-Team_202612-132649-1 · posted 2026-12-21
+- Genentech - AI Foundational Research Intern - Multiple Teams (South SF) https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AI-Foundational-Research--AIBT--DELTA-_202612-132642-1 · posted 2026-12-21
+- PURIS - Software Engineer Intern (Minneapolis, MN) https://recruiting.paylocity.com/Recruiting/Jobs/Details/4748029 · posted 2026-12-21
+- New Western Acquisitions - Software Development Intern (Irving, TX) https://jobs.lever.co/newwesterncorporate/541870bd-a966-4a49-84cb-b9302f2358b0/apply · posted 2026-12-21
+- State Street - Software Engineer/AI Engineering Technology Intern (Boston, MA, Quincy, MA) https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineer-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-802460 · posted 2026-12-21
+- PURIS - Business Intelligence Developer (Minneapolis, MN) https://recruiting.paylocity.com/Recruiting/Jobs/Details/4747656 · posted 2026-12-21
