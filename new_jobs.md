@@ -7777,3 +7777,5 @@
 - Johnson Controls - Controls Systems Engineer Intern (New Freedom-Pennsylvania-United States of America) https://jci.wd5.myworkdayjobs.com/Jci/job/New-Freedom-Pennsylvania-United-States-of-America/Controls-Systems-Engineer-Intern_WD30288488 · posted 2026-12-21
 - Oracle - Account Cloud Engineer (ACE) Intern (LONDON, United Kingdom) https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354943 · posted 2026-12-21
 - Cisco - Site Reliability Engineer I (Intern) - United States (RTP, North Carolina, US) https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/RTP-North-Carolina-US/Site-Reliability-Engineer-I--Intern----United-States_2029867 · posted 2026-12-21
+- SAIC - Junior Software Engineer (Reston, VA, United States) https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620148 · posted 2026-12-21
+- Marvell - AI engineer intern (Petah-Tikva) https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Petah-Tikva/AI-engineer-intern_2605266 · posted 2026-12-21
