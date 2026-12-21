@@ -7788,3 +7788,17 @@
 - New Western Acquisitions - Software Development Intern (Irving, TX) https://jobs.lever.co/newwesterncorporate/541870bd-a966-4a49-84cb-b9302f2358b0/apply · posted 2026-12-21
 - State Street - Software Engineer/AI Engineering Technology Intern (Boston, MA, Quincy, MA) https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineer-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-802460 · posted 2026-12-21
 - PURIS - Business Intelligence Developer (Minneapolis, MN) https://recruiting.paylocity.com/Recruiting/Jobs/Details/4747656 · posted 2026-12-21
+- Waymo - Software Engineer Intern - BS/MS (SF) https://careers.withwaymo.com/jobs?gh_jid=8193731 · posted 2026-09-14
+- Centerfield - Software Engineer Intern (LA) https://jobs.ashbyhq.com/centerfield/05e6e18c-e4d6-41a2-bd47-32fe984aa8fb/application?embed=true · posted 2026-12-21
+- Tesla - Embedded Software Engineer Intern (Palo Alto, CA) https://www.tesla.com/careers/search/job/293546 · posted 2026-12-21
+- Equipment & Controls - Data & AI Analytics Intern (Lawrence, PA) https://recruiting.paylocity.com/Recruiting/Jobs/Details/4522062 · posted 2026-09-21
+- Motional - 2027 Engineer Intern - Infrastructure, Onboard Operating System (Boston, MA, Pittsburgh, PA) https://motional.com/open-positions/?gh_jid=8240616003#/8240616003 · posted 2026-12-21
+- Booz Allen - Software Engineer Intern (McLean, VA) https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/Software-Engineer-Intern_R0255712 · posted 2026-12-21
+- Jonas Software - AI Software Engineer Intern (Markham, ON, Canada) https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareCanada/job/Canada---Markham---Ontario/AI-Software-Engineering-Intern_R55999-1 · posted 2026-12-21
+- tastytrade - Junior Software Engineer (Chicago, IL) https://job-boards.greenhouse.io/tastytrade/jobs/6303681004 · posted 2026-12-21
+- Royal Bank of Canada - Machine Learning Software Engineer New Grad (Montreal, QC, Canada) https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/MONTRAL-Quebec-Canada/Machine-Learning-Software-Engineer---New-Grad_R-0000195033 · posted 2026-12-21
+- Royal Bank of Canada - Software Engineer New Grad (Toronto, ON, Canada) https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Software-Engineer---New-Grad_R-0000195493 · posted 2026-12-21
+- Royal Bank of Canada - Data Engineer New Grad (Toronto, ON, Canada) https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Data-Engineer---New-Grad_R-0000195391 · posted 2026-12-21
+- Tastylive - Junior Software Engineer (Chicago, IL) https://job-boards.greenhouse.io/tastylive/jobs/6303684004 · posted 2026-12-21
+- CenturyLink - Software Engineer 2 - AI-Native Development & Rapid Prototyping (Remote in USA) https://internaljobs.centurylink.com/job/Remote-SOFTWARE-ENGINEER-II-AI-Native-Development-&-Rapid-Prototyping/1460335000/?ats=successfactors · posted 2026-12-21
+- CenturyLink - Software Engineer 2 (San Jose, CA) https://internaljobs.centurylink.com/job/WORKS-FROM-HOME-SOFTWARE-ENGINEER-II-San-Jose,-California-CA/1460335300/?ats=successfactors · posted 2026-12-21
