@@ -7774,3 +7774,4 @@
 - Elliott Davis - Associate Data Engineer (Nashville, TN, Remote in USA, Raleigh, NC, Greenville, SC, Charlotte, NC, Charleston, SC, Chattanooga, TN, Columbia, SC) https://elliottdavis.wd5.myworkdayjobs.com/ED/job/Greenville-SC/Associate-Data-Engineer_R1237 · posted 2026-12-21
 - Greenwood Village South - Data Engineering Associate (Des Moines, IA) https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/GreenwoodVillageSouth/job/42985 · posted 2026-12-21
 - RTX - Software Engineer New Grad (Annapolis, MD) https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MD-ANNAPOLIS-906--2551-Riva-Rd--BLDG-906/Software-Engineer-New-Grad--Onsite-_01894343 · posted 2026-12-21
+- Johnson Controls - Controls Systems Engineer Intern (New Freedom-Pennsylvania-United States of America) https://jci.wd5.myworkdayjobs.com/Jci/job/New-Freedom-Pennsylvania-United-States-of-America/Controls-Systems-Engineer-Intern_WD30288488 · posted 2026-12-21
