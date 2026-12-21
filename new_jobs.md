@@ -7742,3 +7742,4 @@
 - Tutor Intelligence - Electrical Engineer – Early Career - Robotics (Watertown, MA) https://jobs.ashbyhq.com/tutor-intelligence/ce897be6-e6e5-417f-990f-1021f2e534e1/application?embed=true · posted 2026-12-20
 - Bosch - [Bosch HcP - Internship] AI Deployment & Quality Digitalization Intern (An Phuoc Commune, Dong Nai) https://jobs.smartrecruiters.com/BoschGroup/744000168058164 · posted 2026-12-21
 - RTX - Cyber/Electromagnetic Warfare Research Engineer – Summer 2027 Graduate Intern (Onsite) (US-MA-CAMBRIDGE-BBN05 ~ 10 & 50 Moulton St ~ MOULTON B5) https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-MA-CAMBRIDGE-BBN05--10--50-Moulton-St--MOULTON-B5/Cyber-Electromagnetic-Warfare-Research-Engineer---Summer-2027-Graduate-Intern--Onsite-_01892619 · posted 2026-12-21
+- JPMorgan - Software Engineer I, Post Trade Technology (Singapore, Singapore) https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817833 · posted 2026-12-21
