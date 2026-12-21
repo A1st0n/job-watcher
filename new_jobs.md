@@ -7750,3 +7750,4 @@
 - Edwards Lifesciences - Internship Program Spain - Finance Intern, AI & Automation (Spain-Valencia) https://edwards.wd5.myworkdayjobs.com/EdwardsCareers/job/Spain-Valencia/Spain-Internship-Program---Finance-Intern--AI---Automation_Req-53218 · posted 2026-12-21
 - Oracle - Core Infrastructure Engineer 2 (Nashville, TN) https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352950 · posted 2026-12-20
 - SPAICE Technology - Computer Vision Intern (London, UK) https://jobs.ashbyhq.com/spaice-tech/e3f67cc8-c383-478a-89dc-bd535605cd9b/application?embed=true · posted 2026-12-21
+- Honeywell - Systems Engineer I (Cairo, Egypt) https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/164061 · posted 2026-12-21
