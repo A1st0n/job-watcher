@@ -7743,3 +7743,4 @@
 - Bosch - [Bosch HcP - Internship] AI Deployment & Quality Digitalization Intern (An Phuoc Commune, Dong Nai) https://jobs.smartrecruiters.com/BoschGroup/744000168058164 · posted 2026-12-21
 - RTX - Cyber/Electromagnetic Warfare Research Engineer – Summer 2027 Graduate Intern (Onsite) (US-MA-CAMBRIDGE-BBN05 ~ 10 & 50 Moulton St ~ MOULTON B5) https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-MA-CAMBRIDGE-BBN05--10--50-Moulton-St--MOULTON-B5/Cyber-Electromagnetic-Warfare-Research-Engineer---Summer-2027-Graduate-Intern--Onsite-_01892619 · posted 2026-12-21
 - JPMorgan - Software Engineer I, Post Trade Technology (Singapore, Singapore) https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817833 · posted 2026-12-21
+- Motorola Solutions - Test Engineer I (Ho Chi Minh, Vietnam) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Ho-Chi-Minh-Vietnam/Test-Engineer-I_R70245 · posted 2026-12-21
