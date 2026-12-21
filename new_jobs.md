@@ -7753,3 +7753,4 @@
 - Honeywell - Systems Engineer I (Cairo, Egypt) https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/164061 · posted 2026-12-21
 - Motorola Solutions - Intern Front End Software Engineer (Glasgow, UK (ZUK118)) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Glasgow-UK-ZUK118/Intern-Front-End-Software-Engineer_R70544 · posted 2026-12-21
 - eBay - Intern SWE, Hadoop Platform (Dublin) https://ebay.wd5.myworkdayjobs.com/apply/job/Dublin/Intern-SWE--Hadoop-Platform_R0077963 · posted 2026-12-21
+- Cisco - Software Engineer Intern (Backend) (Krakow, Poland) https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Krakow-Poland/Software-Engineer-Intern--Backend-_2034845 · posted 2026-12-21
