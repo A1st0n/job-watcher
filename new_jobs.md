@@ -7763,3 +7763,8 @@
 - Copart - Software Engineer Intern (Dallas, TX) https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113335 · posted 2026-12-21
 - Texas A&M University - College Station - Software Applications Developer 1 (College Station, TX) https://tamus.wd1.myworkdayjobs.com/TAMU_External/job/College-Station-TX/Software-Applications-Developer-I_R-099752-2 · posted 2026-12-21
 - State of Georgia - Data Engineer 1 (Atlanta, GA) https://georgia.wd5.myworkdayjobs.com/TGC/job/Atlanta/Data-Engineer-I_JR0000009528 · posted 2026-12-21
+- NCR Voyix - Software Engineer Intern (Bath, UK) https://ncr.wd1.myworkdayjobs.com/ext_non_us/job/BATH-GBR/Software-Engineer-Intern-_R0159242 · posted 2026-12-21
+- Applied Research Associates - Data Science Intern (Alexandria, VA) https://recruiting.ultipro.com/APP1010ARAI/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=39e9c79b-2e4c-4cdb-acc4-6d02f7457b90 · posted 2026-12-21
+- Motional - Engineer Intern - Infrastructure, Data Foundry (Pittsburgh, PA) https://motional.com/open-positions/?gh_jid=8238599003#/8238599003 · posted 2026-12-21
+- Trane Technologies - Accelerated Development Program - AI & Analytics (Davidson, NC) https://careers.tranetechnologies.com/global/en/job/JR-7594 · posted 2026-12-21
+- GlobalFoundries - New Product Development Test Engineer New Grad (Richardson, TX) https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Richardson/New-Product-Development-Test-Engineer--2027-New-College-Graduate-_JR-2604141 · posted 2026-12-21
