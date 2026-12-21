@@ -7739,3 +7739,4 @@
 - 1X - AI Residency Intern (San Carlos, CA) https://jobs.ashbyhq.com/1x/5b2b4c73-13b5-46ca-8467-8024741a4b57/application · posted 2026-07-07
 - Oracle - Oracle NetSuite Cash & Treasury - Application Software Engineer 2 (Nashville, TN) https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354594 · posted 2026-12-20
 - AbbVie - Business Technology Solutions Intern - Data & Software Engineering, Undergraduate (North Chicago, IL) https://jobs.smartrecruiters.com/AbbVie/3743990017553036 · posted 2026-12-20
+- Tutor Intelligence - Electrical Engineer – Early Career - Robotics (Watertown, MA) https://jobs.ashbyhq.com/tutor-intelligence/ce897be6-e6e5-417f-990f-1021f2e534e1/application?embed=true · posted 2026-12-20
