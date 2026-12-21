@@ -7756,3 +7756,6 @@
 - Cisco - Software Engineer Intern (Backend) (Krakow, Poland) https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Krakow-Poland/Software-Engineer-Intern--Backend-_2034845 · posted 2026-12-21
 - RTX - Software Engineer New Grad (Onsite) (US-MD-ANNAPOLIS-906 ~ 2551 Riva Rd ~ BLDG 906) https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-MD-ANNAPOLIS-906--2551-Riva-Rd--BLDG-906/Software-Engineer-New-Grad--Onsite-_01894343 · posted 2026-12-21
 - Microchip Technology - Graduate Embedded Software Engineer (Cambridge, UK) https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/United-Kingdom---Cambridge/Graduate-Embedded-Software-Engineer_R5210-26 · posted 2026-12-21
+- Cisco - Software Engineer Intern (Frontend) (Krakow, Poland) https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Krakow-Poland/Software-Engineer-Intern--Frontend-_2034846 · posted 2026-12-21
+- Bosch - AI-Native Software Engineering Intern  (Tranås, Jönköpings län) https://jobs.smartrecruiters.com/BoschGroup/744000168250950 · posted 2026-12-21
+- Motorola Solutions - Front End Software Engineer Intern (Glasgow, UK) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Glasgow-UK-ZUK118/Intern-Front-End-Software-Engineer_R70544 · posted 2026-12-21
