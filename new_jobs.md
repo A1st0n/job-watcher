@@ -7759,3 +7759,7 @@
 - Cisco - Software Engineer Intern (Frontend) (Krakow, Poland) https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Krakow-Poland/Software-Engineer-Intern--Frontend-_2034846 · posted 2026-12-21
 - Bosch - AI-Native Software Engineering Intern  (Tranås, Jönköpings län) https://jobs.smartrecruiters.com/BoschGroup/744000168250950 · posted 2026-12-21
 - Motorola Solutions - Front End Software Engineer Intern (Glasgow, UK) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Glasgow-UK-ZUK118/Intern-Front-End-Software-Engineer_R70544 · posted 2026-12-21
+- Arista - Software Engineer Graduate 2026/2027 (Dublin, County Dublin) https://jobs.smartrecruiters.com/AristaNetworks/744000168259197 · posted 2026-12-21
+- Copart - Software Engineer Intern (Dallas, TX) https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113335 · posted 2026-12-21
+- Texas A&M University - College Station - Software Applications Developer 1 (College Station, TX) https://tamus.wd1.myworkdayjobs.com/TAMU_External/job/College-Station-TX/Software-Applications-Developer-I_R-099752-2 · posted 2026-12-21
+- State of Georgia - Data Engineer 1 (Atlanta, GA) https://georgia.wd5.myworkdayjobs.com/TGC/job/Atlanta/Data-Engineer-I_JR0000009528 · posted 2026-12-21
