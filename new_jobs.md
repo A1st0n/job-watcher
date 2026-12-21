@@ -7802,3 +7802,11 @@
 - Tastylive - Junior Software Engineer (Chicago, IL) https://job-boards.greenhouse.io/tastylive/jobs/6303684004 · posted 2026-12-21
 - CenturyLink - Software Engineer 2 - AI-Native Development & Rapid Prototyping (Remote in USA) https://internaljobs.centurylink.com/job/Remote-SOFTWARE-ENGINEER-II-AI-Native-Development-&-Rapid-Prototyping/1460335000/?ats=successfactors · posted 2026-12-21
 - CenturyLink - Software Engineer 2 (San Jose, CA) https://internaljobs.centurylink.com/job/WORKS-FROM-HOME-SOFTWARE-ENGINEER-II-San-Jose,-California-CA/1460335300/?ats=successfactors · posted 2026-12-21
+- GEICO - AI Applied Research & Machine Learning Intern (Palo Alto, CA) https://geico.wd1.myworkdayjobs.com/en-US/External/job/Palo-Alto-CA/AI-Applied-Research---Machine-Learning-Internship--PhD-_R0067025 · posted 2026-12-21
+- Callaway Golf - Artificial Intelligence Intern (Carlsbad, CA) https://tcbrands.wd1.myworkdayjobs.com/callaway-careers/job/CGC---HQ---Carlsbad/Summer-2027-Internship---Artificial-Intelligence_JR2023-17029 · posted 2026-12-21
+- Microsoft - Research Intern - MSR AI Interaction and Learning (Redmond, WA, Mountain View, CA) https://apply.careers.microsoft.com/careers/job/1970393557141753 · posted 2026-12-21
+- ASML - Software Engineer Intern (Wilton, CT) https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Software-Engineer_J-00362361 · posted 2026-12-21
+- Baxter International - Embedded Software Intern - R&D (Raleigh, NC) https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern---Embedded-Software---R-D_JR-214615-1 · posted 2026-12-21
+- Baxter International - Research and Development Intern - Embedded Software (Round Lake, IL) https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Round-Lake-Illinois/Intern---R-D---Embedded-Software_JR-214617-1 · posted 2026-12-21
+- EDC Engineering Design Consultants - Junior AI Developer (İstanbul, Türkiye, Ireland, United Kingdom) https://edcengineering.bamboohr.com/careers/147/ · posted 2026-12-21
+- Meow - Software Engineer (NYC) https://jobs.ashbyhq.com/meow/9e4b85dc-904e-4051-a2e0-83c1ede1fd8f/application?embed=true · posted 2026-12-21
