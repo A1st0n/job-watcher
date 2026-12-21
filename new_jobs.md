@@ -7768,3 +7768,9 @@
 - Motional - Engineer Intern - Infrastructure, Data Foundry (Pittsburgh, PA) https://motional.com/open-positions/?gh_jid=8238599003#/8238599003 · posted 2026-12-21
 - Trane Technologies - Accelerated Development Program - AI & Analytics (Davidson, NC) https://careers.tranetechnologies.com/global/en/job/JR-7594 · posted 2026-12-21
 - GlobalFoundries - New Product Development Test Engineer New Grad (Richardson, TX) https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Richardson/New-Product-Development-Test-Engineer--2027-New-College-Graduate-_JR-2604141 · posted 2026-12-21
+- Oracle - Cloud Service Centre Site Reliability Developer Intern (READING, United Kingdom) https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354955 · posted 2026-12-21
+- Texas A&M University System - Software Applications Developer 1 (College Station, TX) https://tamus.wd1.myworkdayjobs.com/System-wide_External/job/College-Station-TX/Software-Applications-Developer-I_R-099752-1 · posted 2026-12-21
+- ION Group - Software Developer - 2027 Leadership Development Program (Uniondale, NY) https://jobs.lever.co/ion/50fd812c-dded-459b-925a-d10c7eeb0a98/apply · posted 2026-12-21
+- Elliott Davis - Associate Data Engineer (Nashville, TN, Remote in USA, Raleigh, NC, Greenville, SC, Charlotte, NC, Charleston, SC, Chattanooga, TN, Columbia, SC) https://elliottdavis.wd5.myworkdayjobs.com/ED/job/Greenville-SC/Associate-Data-Engineer_R1237 · posted 2026-12-21
+- Greenwood Village South - Data Engineering Associate (Des Moines, IA) https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/GreenwoodVillageSouth/job/42985 · posted 2026-12-21
+- RTX - Software Engineer New Grad (Annapolis, MD) https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MD-ANNAPOLIS-906--2551-Riva-Rd--BLDG-906/Software-Engineer-New-Grad--Onsite-_01894343 · posted 2026-12-21
