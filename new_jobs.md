@@ -7823,3 +7823,4 @@
 - Alloy Partners - Software Engineer - Digital Health & AI (Atlanta, GA) https://apply.workable.com/alloy-partners/j/427D8B6A74/apply · posted 2026-12-21
 - Fit Franchise Brands - AI & Systems Integration Coordinator (Manalapan Township, NJ) https://themaxchallenge.applytojob.com/apply/xtvdgEHFAG/AI-Systems-Integration-Coordinator · posted 2026-12-21
 - CapTech Consulting - Data Engineering Associate Consultant (Philadelphia, PA, Richmond, VA, Charlotte, NC, Columbus, OH, Denver, CO, Atlanta, GA) https://jobs.smartrecruiters.com/CapTechConsulting/744000168303097 · posted 2026-12-21
+- Nvidia - Treasury Accounting AI Solution Engineer Intern - Summer 2027 (US, CA, Santa Clara) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Treasury-Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2031589 · posted 2026-12-21
