@@ -7812,3 +7812,5 @@
 - Meow - Software Engineer (NYC) https://jobs.ashbyhq.com/meow/9e4b85dc-904e-4051-a2e0-83c1ede1fd8f/application?embed=true · posted 2026-12-21
 - Micron - Intern - SPG Operations/AI (Longmont-MAX- Office, CO) https://micron.wd1.myworkdayjobs.com/External/job/Longmont-MAX--Office-CO/Intern---SPG-Operations-AI_JR119437 · posted 2026-12-21
 - Analog Devices - Embedded Intern (India, Bangalore, Nova) https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Embedded-Intern_R269123 · posted 2026-12-21
+- Amazon - Security Engineer I, CLS Application Security (Irvine, California, USA) https://www.amazon.jobs/en/jobs/10634704/security-engineer-i-cls-application-security · posted 2026-12-21
+- Leidos - Missile Systems Engineer Intern (Huntsville, AL) https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Missile-Systems-Engineer-Intern_R-00199701 · posted 2026-12-21
