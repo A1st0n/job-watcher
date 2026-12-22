@@ -7893,3 +7893,6 @@
 - Electronic Arts - Rendering VFX Software Engineer (Birmingham, UK) https://jobs.ea.com/en_US/careers/JobDetail/Rendering-VFX-Software-Engineer-EA-SPORTS-Formula-1/216762 · posted 2026-12-22
 - Connor, Clark & Lunn Financial Group - Data Engineer - Private Markets (Toronto, ON, Canada) https://cclfg.cclgroup.com/careers/opportunities/posting/?gh_jid=4562156009 · posted 2026-12-22
 - Motorola Solutions - Junior Product Owner – Command Center Voice Software (UK Scotland OFFSITE, More...) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/UK-Scotland-OFFSITE/Junior-Product-Owner---Command-Center-Voice-Software_R69198 · posted 2026-12-22
+- Intuitive Surgical - Computer Vision Software Engineering Intern (Sunnyvale, CA) https://jobs.smartrecruiters.com/Intuitive/744000168572679 · posted 2026-12-22
+- Accenture - Data & AI Graduate Programme '27 () https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Lisbon/Data---AI-Graduate-Programme--27_R00369211 · posted 2026-12-22
+- Bosch Home Comfort - Software Engineer Intern - Agentic AI Platform (Sunnyvale, CA) https://jobs.smartrecruiters.com/BoschGroup/744000168532854 · posted 2026-12-22
