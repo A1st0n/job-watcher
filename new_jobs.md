@@ -7835,3 +7835,13 @@
 - AMETEK - Artificial Intelligence Co-op (Rochester, NY) https://jobs.ametek.com/job/Rochester-Artificial-Intelligence-(AI)-Co-Op-NY-14605/1460518300/?ats=successfactors · posted 2026-12-21
 - Everlaw - Software Engineer 1 (Oakland, CA) https://job-boards.greenhouse.io/everlaw/jobs/4705236006 · posted 2026-09-01
 - UMRF Ventures Website - Associate AI Solutions Developer (Memphis, TN) https://job-boards.greenhouse.io/umrfventures/jobs/4559317009 · posted 2026-12-21
+- Leidos - Junior Systems Engineer – Reliability & Mission Assurance (Huntsville, AL) https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Junior-Systems-Engineer---Reliability---Mission-Assurance_R-00199719 · posted 2026-12-22
+- United Imaging Healthcare - AI Engineer Intern (Bellevue, WA) https://recruiting.paylocity.com/Recruiting/Jobs/Details/4730450 · posted 2026-12-13
+- Riddell - AI and Automation Intern (Irving, TX) https://riddell.rec.pro.ukg.net/RID1500RIDD/JobBoard/3b55870f-22d3-4912-8882-1f10958c70f8/OpportunityDetail?opportunityId=b0a3617a-6af0-4898-9df1-891b07f24081 · posted 2026-12-22
+- TMRW Sports - Technical Intern - AI & Business Solutions (Palm Beach Gardens, FL) https://recruiting.paylocity.com/Recruiting/Jobs/Details/4677960 · posted 2026-11-19
+- Intrepid Control Systems - Software Intern (Troy, MI) https://recruiting.paylocity.com/Recruiting/Jobs/Details/4528230 · posted 2026-09-23
+- NVIDIA - Treasury Accounting AI Solution Engineer Intern (Santa Clara, CA, United States) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Treasury-Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2031589 · posted 2026-12-21
+- Twenty-Six Defense - Embedded Software Engineer Intern (Roanoke, VA) https://jobs.dayforcehcm.com/en-US/twentysixd/ESACAREERSITE/jobs/10780 · posted 2026-12-21
+- Yunex Traffic - Software Engineer Apprentice (England, UK) https://jobs.yunextraffic.com/job/Dorset-Degree-Apprentice-Software-Engineer-BH23-6BU/1376915557/?ats=successfactors · posted 2026-12-21
+- NVIDIA - Postdoctoral Researcher New Grad - Quantum Simulation and AI Research (Austin, TX, Santa Clara, CA) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Postdoctoral-Researcher--Quantum-Simulation-and-AI-Research---New-College-Grad-2027_JR2032089 · posted 2026-12-21
+- Yunex Traffic - Graduate Production Data Engineer (Dorset, UK) https://jobs.yunextraffic.com/job/Dorset-Graduate-Production-Data-Engineer-BH23-6BU/1376906557/?ats=successfactors · posted 2026-12-21
