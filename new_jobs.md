@@ -7892,3 +7892,4 @@
 - TD Bank - Engineer 2 - Enterprise Metadata Platforms & Integration (Toronto, ON, Canada) https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Engineer-II---Enterprise-Metadata-Platforms---Integration_R_1528668 · posted 2026-12-22
 - Electronic Arts - Rendering VFX Software Engineer (Birmingham, UK) https://jobs.ea.com/en_US/careers/JobDetail/Rendering-VFX-Software-Engineer-EA-SPORTS-Formula-1/216762 · posted 2026-12-22
 - Connor, Clark & Lunn Financial Group - Data Engineer - Private Markets (Toronto, ON, Canada) https://cclfg.cclgroup.com/careers/opportunities/posting/?gh_jid=4562156009 · posted 2026-12-22
+- Motorola Solutions - Junior Product Owner – Command Center Voice Software (UK Scotland OFFSITE, More...) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/UK-Scotland-OFFSITE/Junior-Product-Owner---Command-Center-Voice-Software_R69198 · posted 2026-12-22
