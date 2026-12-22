@@ -7876,3 +7876,5 @@
 - Nvidia - System Software Engineer - New College Grad 2027 (US, CA, Santa Clara) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/System-Software-Engineer---New-College-Grad-2027_JR2031573 · posted 2026-12-22
 - Intel - Graduate Talent (System Software Engineering) (Malaysia, Penang) https://intel.wd1.myworkdayjobs.com/External/job/Malaysia-Penang/Graduate-Talent--System-Software-Engineering-_JR0289978 · posted 2026-12-22
 - Bosch - [EMN] Hardware Internship for High-Performance Computing Platform (3–6 Months) (Ho Chi Minh) https://jobs.smartrecruiters.com/BoschGroup/744000168457169 · posted 2026-12-22
+- Zurich Insurance - Associate Software Engineer (Bristol, UK) https://www.careers.zurich.com/job/Bristol-Associate-Software-Engineer-GB-B/1380755857/?ats=successfactors · posted 2026-12-21
+- SpaceX - AI Tutor - Irish (Remote in UK) https://job-boards.greenhouse.io/spacexglobal/jobs/8991293002 · posted 2026-12-18
