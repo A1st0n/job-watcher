@@ -7873,3 +7873,4 @@
 - Super Micro Computer - Software Engineer (San Jose, CA) https://jobs.supermicro.com/job/San-Jose-Software-Engineer-Cali/1397913300/?ats=successfactors · posted 2026-06-09
 - Lockheed Martin - AI Factory Apps Team-Intern (Virtual Three, GA) https://lockheedmartin.eightfold.ai/careers/job/996478497993 · posted 2026-12-21
 - Bosch - [SX/BSV-VN] Android Engineer Intern (Embedded/Automotive domain) (Ho Chi Minh) https://jobs.smartrecruiters.com/BoschGroup/744000168450649 · posted 2026-12-22
+- Nvidia - System Software Engineer - New College Grad 2027 (US, CA, Santa Clara) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/System-Software-Engineer---New-College-Grad-2027_JR2031573 · posted 2026-12-22
