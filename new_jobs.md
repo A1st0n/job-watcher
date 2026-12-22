@@ -7897,3 +7897,14 @@
 - Accenture - Data & AI Graduate Programme '27 () https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Lisbon/Data---AI-Graduate-Programme--27_R00369211 · posted 2026-12-22
 - Bosch Home Comfort - Software Engineer Intern - Agentic AI Platform (Sunnyvale, CA) https://jobs.smartrecruiters.com/BoschGroup/744000168532854 · posted 2026-12-22
 - Bosch - IT APPLICATION TECHNICAL SUPPORT INTERN (PASANTIA 6 MESES) (San Francisco, Heredia) https://jobs.smartrecruiters.com/BoschGroup/744000168589749 · posted 2026-12-22
+- Oracle - Cloud Sales Support Intern (READING, United Kingdom) https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354942 · posted 2026-12-22
+- Lam Research - Summer 2027 - Strategic Investment and AI Analytics Intern - MS/MBA (US-CA-Fremont (1003)) https://lamresearch.eightfold.ai/careers/job/1099557346369 · posted 2026-12-22
+- Motorola Solutions - Software System Technologist Intern (Summer 2027 Internship) (Chicago, IL) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/Software-System-Technologist-Intern--Summer-2027-Internship-_R70840 · posted 2026-12-22
+- HD Supply - Artificial Intelligence and Data Science Intern - Artificial Intelligence & Data Science (Atlanta, GA) https://hdsupply.wd1.myworkdayjobs.com/External/job/Atlanta-GA-US/Graduate-Intern--Artificial-Intelligence---Data-Science---Summer-2027_R26004952 · posted 2026-09-02
+- Techo-Bloc - Data Engineering Intern (Saint-Hubert, Longueuil, QC, Canada) https://jobs.smartrecruiters.com/techo-bloc/744000168556881 · posted 2026-12-22
+- Genentech - Bioanalytical Sciences Intern - RBIO Project Management & AI Operations (South SF) https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---BioAnalytical-Sciences---RBIO-Project-Management---AI-Operations_202612-132140-1 · posted 2026-12-22
+- Illinois Tool Works - Software Development Intern (Florida) https://careers.itw.com/global/en/job/JR11781 · posted 2026-12-22
+- Leidos - AI/Automation Development Intern - Assessment & Authorization (Remote in USA) https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/AI-Automation-Development-Intern---Assessment---Authorization_R-00199781 · posted 2026-12-22
+- Honeywell Aerospace - Software Engineer 1 (Clearwater, FL) https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/131707 · posted 2026-12-22
+- Amentum - Junior C or C++ Developer (Dahlgren, VA) https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Junior-C-or-C---Developer_R0179112 · posted 2026-12-22
+- CDPHP - Software Engineer (Rochester, NY, De Witt, NY, Utica, NY, Albany, NY, Binghamton, NY, Buffalo, NY) https://lthc.wd1.myworkdayjobs.com/CDPHPCareers/job/Dewitt/Software-Engineer_JR104456-2 · posted 2026-12-22
