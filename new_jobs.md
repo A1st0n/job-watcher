@@ -7847,3 +7847,4 @@
 - Yunex Traffic - Graduate Production Data Engineer (Dorset, UK) https://jobs.yunextraffic.com/job/Dorset-Graduate-Production-Data-Engineer-BH23-6BU/1376906557/?ats=successfactors · posted 2026-12-21
 - Microsoft - Research Intern - MSR AI Interaction and Learning (United States, California, Mountain View, United States, Washington, Redmond) https://apply.careers.microsoft.com/careers/job/1970393557141753 · posted 2026-12-21
 - Travelers - Software Engineer I - Personal Insurance (4 Locations) https://travelers.wd5.myworkdayjobs.com/External/job/GA---Atlanta/Software-Engineer-I---Personal-Insurance_R-54117-1 · posted 2026-12-22
+- Nvidia - Enterprise Software Test Development Engineer (RDSS Intern) (Taiwan, Taipei) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Taiwan-Taipei/Enterprise-Software-Test-Development-Engineer--RDSS-Intern-_JR2031980 · posted 2026-12-22
