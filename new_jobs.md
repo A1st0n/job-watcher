@@ -7872,3 +7872,4 @@
 - Trimble - Software Engineer (Westminster, CO) https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Software-Engineer_R57531 · posted 2026-12-21
 - Super Micro Computer - Software Engineer (San Jose, CA) https://jobs.supermicro.com/job/San-Jose-Software-Engineer-Cali/1397913300/?ats=successfactors · posted 2026-06-09
 - Lockheed Martin - AI Factory Apps Team-Intern (Virtual Three, GA) https://lockheedmartin.eightfold.ai/careers/job/996478497993 · posted 2026-12-21
+- Bosch - [SX/BSV-VN] Android Engineer Intern (Embedded/Automotive domain) (Ho Chi Minh) https://jobs.smartrecruiters.com/BoschGroup/744000168450649 · posted 2026-12-22
