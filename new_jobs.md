@@ -7929,3 +7929,12 @@
 - T-Mobile - Summer 2027 CyberSecurity Engineer Internship (Atlanta, Georgia) https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-CyberSecurity-Engineer-Internship_REQ386505 · posted 2026-12-22
 - Amazon - Software Development Engineer, AWS Data Services, Early Career - 2027 (US) (Seattle, Washington, USA) https://www.amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us · posted 2026-12-22
 - Western Digital - Summer 2027 Internship - Information Technology  (San Jose, CA) https://jobs.smartrecruiters.com/WesternDigital/744000168625309 · posted 2026-12-22
+- Sierra Nevada Corporation - AI Intern (Summer 2027) (Lone Tree, CO) https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Lone-Tree-CO/AI-Intern--Summer-2027-_R0031254 · posted 2026-12-22
+- Tapestry - Software Engineer Intern - Backend (NYC) https://job-boards.greenhouse.io/tapestryenergy/jobs/8995772002 · posted 2026-12-22
+- CYLNDR Studios - Junior Developer Intern (Durham, NC, NYC) https://job-boards.greenhouse.io/cylndrstudios/jobs/8510153 · posted 2026-12-22
+- Faith Technologies - Data Engineering Intern (Menasha, WI) https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/Data-Engineering-Internships--Summer-2027_R13513 · posted 2026-12-22
+- Faith Technologies - AI Engineer Intern (Menasha, WI) https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/AI-Engineer-Intern--Summer-2027_R13516 · posted 2026-12-22
+- Amentum - Software Engineer Intern (Huntsville, AL) https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Intern---Software-Engineer-Summer-Intern_R0179117 · posted 2026-12-22
+- Encepta - Software Developer Co-op (Burnaby, BC, Canada) https://encepta.bamboohr.com/careers/189/ · posted 2026-12-22
+- NVIDIA - Software Engineer New Grad - Full Stack (United States) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--Full-Stack---New-College-Grad-2027_JR2031572 · posted 2026-12-22
+- Amazon - Software Engineer Early Career - AWS Data Services (Boston, MA, Seattle, WA, Austin, TX, Arlington County, Arlington, VA, NYC) https://amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us · posted 2026-12-22
