@@ -7824,3 +7824,14 @@
 - Fit Franchise Brands - AI & Systems Integration Coordinator (Manalapan Township, NJ) https://themaxchallenge.applytojob.com/apply/xtvdgEHFAG/AI-Systems-Integration-Coordinator · posted 2026-12-21
 - CapTech Consulting - Data Engineering Associate Consultant (Philadelphia, PA, Richmond, VA, Charlotte, NC, Columbus, OH, Denver, CO, Atlanta, GA) https://jobs.smartrecruiters.com/CapTechConsulting/744000168303097 · posted 2026-12-21
 - Nvidia - Treasury Accounting AI Solution Engineer Intern - Summer 2027 (US, CA, Santa Clara) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Treasury-Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2031589 · posted 2026-12-21
+- Bosch - AI/ML: Foundation Models - Intern (Sunnyvale, CA) https://jobs.smartrecruiters.com/BoschGroup/744000168328399 · posted 2026-12-22
+- Vertosoft - Development Intern - AI (Leesburg, VA) https://recruiting.paylocity.com/Recruiting/Jobs/Details/4522761 · posted 2026-09-30
+- Echo Neurotechnologies - Machine Learning Intern (SF) https://job-boards.greenhouse.io/echo/jobs/4552580009 · posted 2026-12-21
+- Amii - Machine Learning Resident (Edmonton, AB, Canada) https://amii.bamboohr.com/careers/261/ · posted 2026-12-21
+- Ryder System - AI Intern (Florida) https://ryder.wd5.myworkdayjobs.com/RyderCareers/job/USA---Remote-FL/AI-Intern_R192323 · posted 2026-12-21
+- ManTech - C/C++ Developer Intern (Lexington Park, MD) https://mantech.avature.net/en_US/careers/JobDetail/67703 · posted 2026-12-21
+- Bessemer Trust - Software Engineer Intern (Woodbridge Township, NJ) https://myjobs.adp.com/bessemer/job/5001244571500 · posted 2026-12-21
+- Element Biosciences - Software Development Intern (San Diego, CA) https://job-boards.greenhouse.io/elementbiosciences/jobs/6293648004 · posted 2026-12-21
+- AMETEK - Artificial Intelligence Co-op (Rochester, NY) https://jobs.ametek.com/job/Rochester-Artificial-Intelligence-(AI)-Co-Op-NY-14605/1460518300/?ats=successfactors · posted 2026-12-21
+- Everlaw - Software Engineer 1 (Oakland, CA) https://job-boards.greenhouse.io/everlaw/jobs/4705236006 · posted 2026-09-01
+- UMRF Ventures Website - Associate AI Solutions Developer (Memphis, TN) https://job-boards.greenhouse.io/umrfventures/jobs/4559317009 · posted 2026-12-21
