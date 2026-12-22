@@ -7888,3 +7888,5 @@
 - NVIDIA - System Software Engineer New Grad (United States) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/System-Software-Engineer---New-College-Grad-2027_JR2031573 · posted 2026-12-21
 - Bosch - Software Engineering Intern – Agentic AI Platform (Sunnyvale, CA) https://jobs.smartrecruiters.com/BoschGroup/744000168532854 · posted 2026-12-22
 - S&P Global - Engineer I, Software Engineer (Hyderabad, Telangana) https://spgi.wd5.myworkdayjobs.com/Spgi_Careers/job/Hyderabad-Telangana/Engineer-I--Software-Engineer_333283-1 · posted 2026-12-22
+- CACI - Junior Cyber Security Engineer (Colorado Springs, CO, US) https://caci.wd1.myworkdayjobs.com/External/job/Colorado-Springs-CO-US/Junior-Cyber-Security-Engineer_336420 · posted 2026-12-22
+- TD Bank - Engineer 2 - Enterprise Metadata Platforms & Integration (Toronto, ON, Canada) https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Engineer-II---Enterprise-Metadata-Platforms---Integration_R_1528668 · posted 2026-12-22
