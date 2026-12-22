@@ -7881,3 +7881,7 @@
 - State Street - Software Engineering Intern (Hangzhou, China) https://statestreet.wd1.myworkdayjobs.com/Global/job/Hangzhou-China/Software-Engineering-Intern_R-802587 · posted 2026-12-22
 - Affirm - Software Engineer I (Remote Canada) https://job-boards.greenhouse.io/affirm/jobs/8234910003 · posted 2026-12-22
 - Element Biosciences - AI Intern (San Diego, CA) https://job-boards.greenhouse.io/elementbiosciences/jobs/6293625004 · posted 2026-12-18
+- PayPal - Machine Learning, AI Intern (2 Locations) https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Machine-Learning--AI-Intern_R0139940 · posted 2026-12-22
+- PayPal - Cybersecurity Intern – Product & AI Security (Bangalore, Karnataka, India) https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Cybersecurity-Intern---Product---AI-Security_R0139912 · posted 2026-12-22
+- Arista - Software Engineer Graduate 2026/2027 (Dublin, County Dublin) https://jobs.smartrecruiters.com/AristaNetworks/744000168502639 · posted 2026-12-22
+- Affirm - Software Engineer 1 (Remote in Canada) https://job-boards.greenhouse.io/affirm/jobs/8234910003 · posted 2026-12-22
