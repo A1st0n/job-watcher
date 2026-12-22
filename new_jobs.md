@@ -7845,3 +7845,5 @@
 - Yunex Traffic - Software Engineer Apprentice (England, UK) https://jobs.yunextraffic.com/job/Dorset-Degree-Apprentice-Software-Engineer-BH23-6BU/1376915557/?ats=successfactors · posted 2026-12-21
 - NVIDIA - Postdoctoral Researcher New Grad - Quantum Simulation and AI Research (Austin, TX, Santa Clara, CA) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Postdoctoral-Researcher--Quantum-Simulation-and-AI-Research---New-College-Grad-2027_JR2032089 · posted 2026-12-21
 - Yunex Traffic - Graduate Production Data Engineer (Dorset, UK) https://jobs.yunextraffic.com/job/Dorset-Graduate-Production-Data-Engineer-BH23-6BU/1376906557/?ats=successfactors · posted 2026-12-21
+- Microsoft - Research Intern - MSR AI Interaction and Learning (United States, California, Mountain View, United States, Washington, Redmond) https://apply.careers.microsoft.com/careers/job/1970393557141753 · posted 2026-12-21
+- Travelers - Software Engineer I - Personal Insurance (4 Locations) https://travelers.wd5.myworkdayjobs.com/External/job/GA---Atlanta/Software-Engineer-I---Personal-Insurance_R-54117-1 · posted 2026-12-22
