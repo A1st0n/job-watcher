@@ -7865,3 +7865,9 @@
 - Lasting Change - AI Applications Developer (Fort Wayne, IN) https://recruiting.paylocity.com/Recruiting/Jobs/Details/4650554 · posted 2026-11-09
 - Seagate Technology - Embedded Software Engineer – Early Career (Shakopee, MN, Longmont, CO) https://seagatecareers.com/job/Longmont-Embedded-Software-Engineer-(Bachelor's-Level,-Early-Career)-CO-80501/1437750000/?ats=successfactors · posted 2026-12-22
 - Seagate Technology - Test Infrastructure Software Engineer (Shakopee, MN, Longmont, CO) https://seagatecareers.com/job/Longmont-Test-Infrastructure-Software-Engineer-(Early-Career)-CO-80501/1459917900/?ats=successfactors · posted 2026-12-22
+- Intel - Graduate Talent (AI Software Development Engineer) (Malaysia, Penang) https://intel.wd1.myworkdayjobs.com/External/job/Malaysia-Penang/Graduate-Talent--AI-Software-Development-Engineer-_JR0290330-1 · posted 2026-12-22
+- Lockheed Martin - Computer Vision Summer Intern (Littleton, CO) https://lockheedmartin.eightfold.ai/careers/job/996478412396 · posted 2026-12-21
+- Lockheed Martin - AI Factory Apps team-Intern (Virtual Three, GA, Virtual Two, CO, Virtual Three, FL, Virtual One, PA) https://lockheedmartin.eightfold.ai/careers/job/996478549532 · posted 2026-12-21
+- Tesla - Software Engineer Intern - Integration Tools (Palo Alto, CA) https://www.tesla.com/careers/search/job/293543 · posted 2026-12-22
+- Trimble - Software Engineer (Westminster, CO) https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Software-Engineer_R57531 · posted 2026-12-21
+- Super Micro Computer - Software Engineer (San Jose, CA) https://jobs.supermicro.com/job/San-Jose-Software-Engineer-Cali/1397913300/?ats=successfactors · posted 2026-06-09
