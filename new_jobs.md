@@ -7879,3 +7879,5 @@
 - Zurich Insurance - Associate Software Engineer (Bristol, UK) https://www.careers.zurich.com/job/Bristol-Associate-Software-Engineer-GB-B/1380755857/?ats=successfactors · posted 2026-12-21
 - SpaceX - AI Tutor - Irish (Remote in UK) https://job-boards.greenhouse.io/spacexglobal/jobs/8991293002 · posted 2026-12-18
 - State Street - Software Engineering Intern (Hangzhou, China) https://statestreet.wd1.myworkdayjobs.com/Global/job/Hangzhou-China/Software-Engineering-Intern_R-802587 · posted 2026-12-22
+- Affirm - Software Engineer I (Remote Canada) https://job-boards.greenhouse.io/affirm/jobs/8234910003 · posted 2026-12-22
+- Element Biosciences - AI Intern (San Diego, CA) https://job-boards.greenhouse.io/elementbiosciences/jobs/6293625004 · posted 2026-12-18
