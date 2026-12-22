@@ -7926,3 +7926,4 @@
 - Collaborative Robotics - Robotics Engineer Intern (Santa Clara, CA) https://jobs.ashbyhq.com/cobot/cf799e53-ad85-46df-b1cd-8ff47b3b0bfa/application?embed=true · posted 2026-12-22
 - Motorola Solutions - Junior Product Owner - Command Center Voice Software (London, UK, Scotland, UK) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/UK-Scotland-OFFSITE/Junior-Product-Owner---Command-Center-Voice-Software_R69198 · posted 2026-12-22
 - Centific - AI Research & Development Trainee (Redmond, WA) https://centific.wd1.myworkdayjobs.com/Centific_Global/job/Redmond-Washington/AI-Research---Development-Trainee_JR108741-1 · posted 2026-12-22
+- T-Mobile - Summer 2027 CyberSecurity Engineer Internship (Atlanta, Georgia) https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-CyberSecurity-Engineer-Internship_REQ386505 · posted 2026-12-22
