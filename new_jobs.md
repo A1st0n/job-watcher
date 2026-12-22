@@ -7896,3 +7896,4 @@
 - Intuitive Surgical - Computer Vision Software Engineering Intern (Sunnyvale, CA) https://jobs.smartrecruiters.com/Intuitive/744000168572679 · posted 2026-12-22
 - Accenture - Data & AI Graduate Programme '27 () https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Lisbon/Data---AI-Graduate-Programme--27_R00369211 · posted 2026-12-22
 - Bosch Home Comfort - Software Engineer Intern - Agentic AI Platform (Sunnyvale, CA) https://jobs.smartrecruiters.com/BoschGroup/744000168532854 · posted 2026-12-22
+- Bosch - IT APPLICATION TECHNICAL SUPPORT INTERN (PASANTIA 6 MESES) (San Francisco, Heredia) https://jobs.smartrecruiters.com/BoschGroup/744000168589749 · posted 2026-12-22
