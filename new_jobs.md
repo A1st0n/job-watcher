@@ -7886,3 +7886,5 @@
 - Arista - Software Engineer Graduate 2026/2027 (Dublin, County Dublin) https://jobs.smartrecruiters.com/AristaNetworks/744000168502639 · posted 2026-12-22
 - Affirm - Software Engineer 1 (Remote in Canada) https://job-boards.greenhouse.io/affirm/jobs/8234910003 · posted 2026-12-22
 - NVIDIA - System Software Engineer New Grad (United States) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/System-Software-Engineer---New-College-Grad-2027_JR2031573 · posted 2026-12-21
+- Bosch - Software Engineering Intern – Agentic AI Platform (Sunnyvale, CA) https://jobs.smartrecruiters.com/BoschGroup/744000168532854 · posted 2026-12-22
+- S&P Global - Engineer I, Software Engineer (Hyderabad, Telangana) https://spgi.wd5.myworkdayjobs.com/Spgi_Careers/job/Hyderabad-Telangana/Engineer-I--Software-Engineer_333283-1 · posted 2026-12-22
