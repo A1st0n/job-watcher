@@ -7969,3 +7969,7 @@
 - Grayce - Graduate Software Engineer (Bridgend, UK) https://apply.workable.com/grayce/j/2C18AA5625/apply · posted 2026-12-23
 - Dow Chemical Company - Associate Software Engineer (Houston, TX, Midland, MI) https://dow.wd1.myworkdayjobs.com/ExternalCareers/job/Midland-MI-USA/Associate-Software-Engineer_R2069479 · posted 2026-12-22
 - Walmart - Software Engineer 2 (Bentonville, AR) https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Bentonville-AR/Software-Engineer-II_R-2734440-2 · posted 2026-12-23
+- United Educators - Data Engineer Intern (Bethesda, MD) https://www.ue.org/about-ue/careers/job-openings?gh_jid=5326313007 · posted 2026-12-23
+- Honda - Information Technology/Data Analytics Co-op Intern (Alpharetta, GA, Marysville, OH, Alabama) https://careers.honda.com/us/en/job/13758 · posted 2026-12-23
+- Amentum - Entry Level Radiation Test Engineer (Crane, IN) https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-IN-Crane/Entry-Level-Radiation-Test-Engineer_R0169716 · posted 2026-09-03
+- Honda - Mechatronics Test Engineer (Haw River, NC) https://careers.honda.com/us/en/job/13419 · posted 2026-12-23
