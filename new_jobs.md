@@ -8013,3 +8013,4 @@
 - RTX - RF Systems Engineer I (Onsite) (US-CA-EL SEGUNDO-E01 ~ 2000 E El Segundo Blvd ~ BLDG E01) https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-CA-EL-SEGUNDO-E01--2000-E-El-Segundo-Blvd--BLDG-E01/RF-Systems-Engineer-I--Onsite-_01893887 · posted 2026-12-23
 - Adobe - 2027 Intern - GTM AI Engineer Intern (San Jose) https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509 · posted 2026-12-23
 - Adobe - 2027 Intern - GTM AI Product Management Intern (San Jose) https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Product-Management-Intern_R173510 · posted 2026-12-23
+- Google - Junior AI SoC Design Verification Engineer, Google Cloud (Tel Aviv, Israel; Haifa, Israel) https://www.google.com/about/careers/applications/jobs/results/113098495807627974 · posted 2026-11-24
