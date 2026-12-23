@@ -7948,3 +7948,4 @@
 - Rio Tinto - Data Engineer Intern (Montreal, QC, Canada, Labrador City, NL, Canada, Sept-Iles, QC, Canada) https://riotinto.wd3.myworkdayjobs.com/riotinto_careers/job/Labrador-City/Intern-Data_R73056 · posted 2026-12-22
 - Zendrop - AI-First Fullstack Developer – Early Career (West Palm Beach, FL) https://zendrop.bamboohr.com/careers/53/ · posted 2026-12-22
 - Iowa State University - Software Developer 1 (Ames, IA) https://isu.wd1.myworkdayjobs.com/IowaStateJobs/job/Ames-IA/Software-Developer-I_R20451 · posted 2026-12-22
+- Sierra Nevada Corporation - AI Intern (Lone Tree, CO) https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Lone-Tree-CO/AI-Intern--Summer-2027-_R0031254 · posted 2026-12-22
