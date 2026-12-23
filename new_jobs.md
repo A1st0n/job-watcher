@@ -7965,3 +7965,5 @@
 - Cisco - Junior Software Engineer - Slovakia (Bratislava, Slovakia) https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Bratislava-Slovakia/Junior-Software-Engineer---Slovakia_2035546 · posted 2026-12-23
 - eBay - Intern SWE, Cloud Platform (Dublin) https://ebay.wd5.myworkdayjobs.com/apply/job/Dublin/Intern-SWE--Cloud-Platform_R0078074 · posted 2026-12-23
 - McKesson - Associate Software Engineer, Incentives (Cork) https://mckesson.wd3.myworkdayjobs.com/External_Careers/job/Cork/Associate-Software-Engineer--Incentives_JR0159385 · posted 2026-12-23
+- McKesson - Associate Software Engineer, Incentives (Cork) https://mckesson.wd3.myworkdayjobs.com/External_Careers/job/Cork/Associate-Software-Engineer--Incentives_JR0159379 · posted 2026-12-23
+- Grayce - Graduate Software Engineer (Bridgend, UK) https://apply.workable.com/grayce/j/2C18AA5625/apply · posted 2026-12-23
