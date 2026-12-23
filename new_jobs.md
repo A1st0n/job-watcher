@@ -7938,3 +7938,10 @@
 - Encepta - Software Developer Co-op (Burnaby, BC, Canada) https://encepta.bamboohr.com/careers/189/ · posted 2026-12-22
 - NVIDIA - Software Engineer New Grad - Full Stack (United States) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--Full-Stack---New-College-Grad-2027_JR2031572 · posted 2026-12-22
 - Amazon - Software Engineer Early Career - AWS Data Services (Boston, MA, Seattle, WA, Austin, TX, Arlington County, Arlington, VA, NYC) https://amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us · posted 2026-12-22
+- Element Biosciences - Embedded Systems Intern (San Diego, CA) https://job-boards.greenhouse.io/elementbiosciences/jobs/6293629004 · posted 2026-12-22
+- Bloom Energy - System Test Engineering Software Intern (Fremont, CA) https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/System-Test-Engineering-Software-Intern_JR-25946 · posted 2026-12-22
+- Kepler Communications - Embedded Software Engineer Intern (Toronto, ON, Canada) https://jobs.lever.co/kepler/a21a7ac3-806d-43c8-9429-e88b4bdeb4e7/apply · posted 2026-12-22
+- Synopsys - AI Intern (Sunnyvale, CA) https://synopsys.avature.net/careers/JobDetail/20168 · posted 2026-12-22
+- Synopsys - Agentic AI for Digital Implementation Intern (Sunnyvale, CA) https://synopsys.avature.net/careers/JobDetail/20153 · posted 2026-12-22
+- Infleqtion - Quantum Software Intern (Chicago, IL) https://apply.workable.com/infleqtion/j/EB77DE8198/apply · posted 2026-12-22
+- Tangram Flex - Software Engineer 1 (Dayton, OH) https://tangramflex.bamboohr.com/careers/157/ · posted 2026-12-22
