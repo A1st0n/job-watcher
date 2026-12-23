@@ -7985,3 +7985,4 @@
 - Booz Allen - Hardware Test Engineer Intern (Rome, NY) https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Rome-NY/Hardware-Test-Engineer-Intern_R0255869 · posted 2026-12-23
 - Pirelli - Software Development Assistant Intern - Undergraduate Placement (Carlisle, UK) https://jobs.pirelli.com/job/Carlisle-Software-Development-Assistant-(Undergraduate-Placement)-Carlisle,-UK/1458347933/?ats=successfactors · posted 2026-12-23
 - Accenture - Cloud Operations & Database Administration Intern (She/He/They) () https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/Cloud-Operations---Database-Administration-Intern--She-He-They-_R00383772 · posted 2026-12-23
+- Micron - Intern - AI Hardware and Memory Systems (Folsom, CA) https://micron.wd1.myworkdayjobs.com/External/job/Folsom-CA/Intern---AI-Hardware-and-Memory-Systems_JR111017 · posted 2026-12-23
