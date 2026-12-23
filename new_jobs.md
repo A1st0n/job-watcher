@@ -7995,3 +7995,15 @@
 - Veolia - Manufacturing Software Engineer Intern (Boulder, CO) https://jobs.smartrecruiters.com/Veolia/744000168774989 · posted 2026-12-23
 - Great American Insurance Company - Associate Data Scientist - Graduate Development Program (Richfield, OH) https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Richfield-OH-USA/Associate-Data-Scientist---2027-Graduate-Development-Program_R10019-1 · posted 2026-12-23
 - Siemens - Software Engineer - C++ / Digital Logic Design (Burlington, MA) https://siemens.avature.net/en_US/externaljobs/JobDetail/534061 · posted 2026-12-23
+- Booz Allen - Hardware Test Engineer Intern (Rome, NY) https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Rome-NY/Hardware-Test-Engineer-Intern_R0255869 · posted 2026-12-23
+- Amii - Machine Learning Resident (Calgary, AB, Canada) https://amii.bamboohr.com/careers/263/ · posted 2026-12-23
+- NetApp - AI Intern (San Jose, CA) https://jobs.netapp.com/job/San-Jose-AI-Intern-CA-95128/1461016800/?ats=successfactors · posted 2026-12-23
+- neurohire.ai - Full Stack Developer (Remote in USA) https://apply.workable.com/neurohire-dot-a-i/j/18DFD3E095/apply · posted 2026-12-23
+- Databricks - AI Forward Deployed Engineer New Grad (SF, NYC) https://boards.greenhouse.io/embed/job_app?token=8975456002 · posted 2026-12-23
+- Cencora - Engineer 1 - Full-Stack Engineering (Pennsylvania) https://myhrabc.wd5.myworkdayjobs.com/Global/job/Remote-Pennsylvania/Engineer-I--Full-Stack-Engineering_R2621677-1 · posted 2026-12-23
+- Intel - GPU Software Development Engineer (Folsom, CA) https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-California-Folsom/GPU-Software-Development-Engineer_JR0290324 · posted 2026-12-23
+- Gemba Advantage - Software Engineer (London, UK) https://gembaadvantage.pinpointhq.com/en/postings/1bc87503-81ec-435a-b93e-325c0abca03e?ats=pinpointhq · posted 2026-12-23
+- Manulife Financial - Associate Data Scientist (Toronto, ON, Canada) https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Toronto-Ontario/Associate-Data-Scientist_JR26120149 · posted 2026-12-23
+- Deluxe Media - Junior Data Scientist (London, UK) https://bydeluxe.wd5.myworkdayjobs.com/en-US/Deluxe_External/job/UK-GB-London/Junior-Data-Scientist_R0016578 · posted 2026-12-23
+- Cognitiv - Machine Learning Engineer New Grad - Features (San Mateo, CA) https://job-boards.greenhouse.io/cognitiv/jobs/4567394009 · posted 2026-12-23
+- Datalab USA - Production Programmer – Entry Level SQL Developer (Germantown, MD) https://jobs.lever.co/datalabusa/48aee321-77e5-41f2-b847-06274c190c28/apply · posted 2026-12-23
