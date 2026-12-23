@@ -7949,3 +7949,4 @@
 - Zendrop - AI-First Fullstack Developer – Early Career (West Palm Beach, FL) https://zendrop.bamboohr.com/careers/53/ · posted 2026-12-22
 - Iowa State University - Software Developer 1 (Ames, IA) https://isu.wd1.myworkdayjobs.com/IowaStateJobs/job/Ames-IA/Software-Developer-I_R20451 · posted 2026-12-22
 - Sierra Nevada Corporation - AI Intern (Lone Tree, CO) https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Lone-Tree-CO/AI-Intern--Summer-2027-_R0031254 · posted 2026-12-22
+- Nvidia - Software Engineer, Full Stack - New College Grad 2027 (US, CA, Santa Clara) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--Full-Stack---New-College-Grad-2027_JR2031572 · posted 2026-12-23
