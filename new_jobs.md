@@ -7968,3 +7968,4 @@
 - McKesson - Associate Software Engineer, Incentives (Cork) https://mckesson.wd3.myworkdayjobs.com/External_Careers/job/Cork/Associate-Software-Engineer--Incentives_JR0159379 · posted 2026-12-23
 - Grayce - Graduate Software Engineer (Bridgend, UK) https://apply.workable.com/grayce/j/2C18AA5625/apply · posted 2026-12-23
 - Dow Chemical Company - Associate Software Engineer (Houston, TX, Midland, MI) https://dow.wd1.myworkdayjobs.com/ExternalCareers/job/Midland-MI-USA/Associate-Software-Engineer_R2069479 · posted 2026-12-22
+- Walmart - Software Engineer 2 (Bentonville, AR) https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Bentonville-AR/Software-Engineer-II_R-2734440-2 · posted 2026-12-23
