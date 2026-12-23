@@ -7954,3 +7954,5 @@
 - Northrop Grumman - 2027 Systems Engineering Intern – Charlottesville VA (United States-Virginia-Charlottesville) https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Charlottesville/XMLNAME-2027-Systems-Engineering-Intern---Charlottesville-VA_R10265172-1 · posted 2026-12-23
 - Nvidia - Technical Marketing Engineer Intern, Physical AI - Summer 2027 (US, CA, Santa Clara) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineer-Intern--Physical-AI---Summer-2027_JR2031675 · posted 2026-12-22
 - Amazon - Software Dev Engineer Intern - Devices Team Shenzhen, Failure Analysis Team (Shenzhen, CHN) https://www.amazon.jobs/en/jobs/10636370/software-dev-engineer-intern-devices-team-shenzhen-failure-analysis-team · posted 2026-12-23
+- Tesla - Robotics Electronic Design Engineer Intern (Palo Alto, CA) https://www.tesla.com/careers/search/job/291226 · posted 2026-11-25
+- Sophos - Graduate Software Developer - IT Services (Remote in UK) https://jobs.ashbyhq.com/sophos/9cda058b-8b04-4214-b2f8-a38794985b64/application?embed=true · posted 2026-12-23
