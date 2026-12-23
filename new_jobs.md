@@ -7945,3 +7945,6 @@
 - Synopsys - Agentic AI for Digital Implementation Intern (Sunnyvale, CA) https://synopsys.avature.net/careers/JobDetail/20153 · posted 2026-12-22
 - Infleqtion - Quantum Software Intern (Chicago, IL) https://apply.workable.com/infleqtion/j/EB77DE8198/apply · posted 2026-12-22
 - Tangram Flex - Software Engineer 1 (Dayton, OH) https://tangramflex.bamboohr.com/careers/157/ · posted 2026-12-22
+- Rio Tinto - Data Engineer Intern (Montreal, QC, Canada, Labrador City, NL, Canada, Sept-Iles, QC, Canada) https://riotinto.wd3.myworkdayjobs.com/riotinto_careers/job/Labrador-City/Intern-Data_R73056 · posted 2026-12-22
+- Zendrop - AI-First Fullstack Developer – Early Career (West Palm Beach, FL) https://zendrop.bamboohr.com/careers/53/ · posted 2026-12-22
+- Iowa State University - Software Developer 1 (Ames, IA) https://isu.wd1.myworkdayjobs.com/IowaStateJobs/job/Ames-IA/Software-Developer-I_R20451 · posted 2026-12-22
