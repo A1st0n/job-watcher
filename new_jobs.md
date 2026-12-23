@@ -8007,3 +8007,6 @@
 - Deluxe Media - Junior Data Scientist (London, UK) https://bydeluxe.wd5.myworkdayjobs.com/en-US/Deluxe_External/job/UK-GB-London/Junior-Data-Scientist_R0016578 · posted 2026-12-23
 - Cognitiv - Machine Learning Engineer New Grad - Features (San Mateo, CA) https://job-boards.greenhouse.io/cognitiv/jobs/4567394009 · posted 2026-12-23
 - Datalab USA - Production Programmer – Entry Level SQL Developer (Germantown, MD) https://jobs.lever.co/datalabusa/48aee321-77e5-41f2-b847-06274c190c28/apply · posted 2026-12-23
+- Micron Technology - AI Hardware and Memory Systems Intern (Folsom, CA) https://micron.wd1.myworkdayjobs.com/External/job/Folsom-CA/Intern---AI-Hardware-and-Memory-Systems_JR111017 · posted 2026-09-15
+- GreatAmerica Financial Services - Software Engineer 1 (Cedar Rapids, IA) https://greatamerica.wd12.myworkdayjobs.com/en-US/greatamericacareers/job/Cedar-Rapids-IA/Software-Engineer-I_JR1279-1 · posted 2026-12-23
+- National Interstate Insurance - Associate Data Scientist - Graduate Development Program (Richfield, OH) https://gaig.wd1.myworkdayjobs.com/National_Interstate_External/job/Richfield-OH-USA/Associate-Data-Scientist---2027-Graduate-Development-Program_R10019 · posted 2026-12-23
