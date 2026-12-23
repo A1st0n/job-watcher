@@ -7984,3 +7984,4 @@
 - Argonne National Laboratory - Assistant Software Engineer - Data Systems (Lemont, IL) https://argonne.wd1.myworkdayjobs.com/Argonne_Careers/job/Lemont-IL-USA/Assistant-Software-Engineer--Data-Systems_423909-1 · posted 2026-12-23
 - Booz Allen - Hardware Test Engineer Intern (Rome, NY) https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Rome-NY/Hardware-Test-Engineer-Intern_R0255869 · posted 2026-12-23
 - Pirelli - Software Development Assistant Intern - Undergraduate Placement (Carlisle, UK) https://jobs.pirelli.com/job/Carlisle-Software-Development-Assistant-(Undergraduate-Placement)-Carlisle,-UK/1458347933/?ats=successfactors · posted 2026-12-23
+- Accenture - Cloud Operations & Database Administration Intern (She/He/They) () https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/Cloud-Operations---Database-Administration-Intern--She-He-They-_R00383772 · posted 2026-12-23
