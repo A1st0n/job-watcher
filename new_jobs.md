@@ -8010,3 +8010,4 @@
 - Micron Technology - AI Hardware and Memory Systems Intern (Folsom, CA) https://micron.wd1.myworkdayjobs.com/External/job/Folsom-CA/Intern---AI-Hardware-and-Memory-Systems_JR111017 · posted 2026-09-15
 - GreatAmerica Financial Services - Software Engineer 1 (Cedar Rapids, IA) https://greatamerica.wd12.myworkdayjobs.com/en-US/greatamericacareers/job/Cedar-Rapids-IA/Software-Engineer-I_JR1279-1 · posted 2026-12-23
 - National Interstate Insurance - Associate Data Scientist - Graduate Development Program (Richfield, OH) https://gaig.wd1.myworkdayjobs.com/National_Interstate_External/job/Richfield-OH-USA/Associate-Data-Scientist---2027-Graduate-Development-Program_R10019 · posted 2026-12-23
+- RTX - RF Systems Engineer I (Onsite) (US-CA-EL SEGUNDO-E01 ~ 2000 E El Segundo Blvd ~ BLDG E01) https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-CA-EL-SEGUNDO-E01--2000-E-El-Segundo-Blvd--BLDG-E01/RF-Systems-Engineer-I--Onsite-_01893887 · posted 2026-12-23
