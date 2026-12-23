@@ -7956,3 +7956,6 @@
 - Amazon - Software Dev Engineer Intern - Devices Team Shenzhen, Failure Analysis Team (Shenzhen, CHN) https://www.amazon.jobs/en/jobs/10636370/software-dev-engineer-intern-devices-team-shenzhen-failure-analysis-team · posted 2026-12-23
 - Tesla - Robotics Electronic Design Engineer Intern (Palo Alto, CA) https://www.tesla.com/careers/search/job/291226 · posted 2026-11-25
 - Sophos - Graduate Software Developer - IT Services (Remote in UK) https://jobs.ashbyhq.com/sophos/9cda058b-8b04-4214-b2f8-a38794985b64/application?embed=true · posted 2026-12-23
+- Aflac - IT Data Engineer 1 - AI/LLM (Remote in USA, United States) https://careers.aflac.com/job/IT-Data-Engineer-I-(AILLM's)-GA-31999/1459299500/?ats=successfactors · posted 2026-12-23
+- Immersion Consulting - Analyst – Junior Software Engineer (Annapolis, MD) https://recruiting.paylocity.com/Recruiting/Jobs/Details/4738154 · posted 2026-12-16
+- Fortinet - Software Engineer (Sunnyvale, CA) https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24582 · posted 2026-10-29
