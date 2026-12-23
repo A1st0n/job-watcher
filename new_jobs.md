@@ -7973,3 +7973,12 @@
 - Honda - Information Technology/Data Analytics Co-op Intern (Alpharetta, GA, Marysville, OH, Alabama) https://careers.honda.com/us/en/job/13758 · posted 2026-12-23
 - Amentum - Entry Level Radiation Test Engineer (Crane, IN) https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-IN-Crane/Entry-Level-Radiation-Test-Engineer_R0169716 · posted 2026-09-03
 - Honda - Mechatronics Test Engineer (Haw River, NC) https://careers.honda.com/us/en/job/13419 · posted 2026-12-23
+- Accenture - Rust Developer Internship Program (She/He/They) () https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Wroclaw-Dominikanski-Center/Rust-Developer-Internship-Program--She-He-They-_R00383723-1 · posted 2026-12-23
+- Kepler Communications - Flight Software Engineer Intern (Toronto, ON, Canada) https://jobs.lever.co/kepler/cffcc83a-eae1-4a8e-bbf7-f7b81a35b803/apply · posted 2026-12-23
+- SPS Commerce - Software Engineer Intern (Minneapolis, MN) https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001689-1 · posted 2026-12-23
+- QuEra Computing - Applied AI Engineer Intern (Boston, MA) https://job-boards.greenhouse.io/queracomputinginc/jobs/5519208008 · posted 2026-12-23
+- Techo-Bloc - Data Engineering Intern (Saint-Hubert, Longueuil, QC, Canada) https://jobs.smartrecruiters.com/techo-bloc/744000168741929 · posted 2026-12-23
+- Starbucks - Full Stack Engineer 1 - Data & AI Experience Engineering, Engineering (Seattle, WA) https://starbucks.eightfold.ai/careers/job/481082499488 · posted 2026-12-23
+- KLA - Associate Test Engineer 2 (Milpitas, CA) https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Engr--Assoc-Test-2_2644481 · posted 2026-12-23
+- Consumer Direct Care Network - IT Data Engineer 1 (Remote in USA) https://cdcn.avature.net/careers/JobDetail/10148 · posted 2026-12-23
+- Argonne National Laboratory - Assistant Software Engineer - Data Systems (Lemont, IL) https://argonne.wd1.myworkdayjobs.com/Argonne_Careers/job/Lemont-IL-USA/Assistant-Software-Engineer--Data-Systems_423909-1 · posted 2026-12-23
