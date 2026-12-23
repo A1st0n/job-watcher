@@ -7959,3 +7959,6 @@
 - Aflac - IT Data Engineer 1 - AI/LLM (Remote in USA, United States) https://careers.aflac.com/job/IT-Data-Engineer-I-(AILLM's)-GA-31999/1459299500/?ats=successfactors · posted 2026-12-23
 - Immersion Consulting - Analyst – Junior Software Engineer (Annapolis, MD) https://recruiting.paylocity.com/Recruiting/Jobs/Details/4738154 · posted 2026-12-16
 - Fortinet - Software Engineer (Sunnyvale, CA) https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24582 · posted 2026-10-29
+- Frontier Economics - Junior Applied AI Engineer (London, UK) https://frontiereconomics.wd3.myworkdayjobs.com/Frontier_Economics_Careers/job/London/Junior-Applied-AI-Engineer_JR10264 · posted 2026-12-23
+- Optical Engines - Software/Firmware Engineer 1 (Colorado Springs, CO) https://recruiting.paylocity.com/Recruiting/Jobs/Details/4713867 · posted 2026-12-19
+- Nokia Federal Solutions - Software Engineer 1 - AI/ML (Chantilly, VA) https://recruiting.paylocity.com/Recruiting/Jobs/Details/4429904 · posted 2026-11-17
