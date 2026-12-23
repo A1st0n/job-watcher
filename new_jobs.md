@@ -7982,3 +7982,5 @@
 - KLA - Associate Test Engineer 2 (Milpitas, CA) https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Engr--Assoc-Test-2_2644481 · posted 2026-12-23
 - Consumer Direct Care Network - IT Data Engineer 1 (Remote in USA) https://cdcn.avature.net/careers/JobDetail/10148 · posted 2026-12-23
 - Argonne National Laboratory - Assistant Software Engineer - Data Systems (Lemont, IL) https://argonne.wd1.myworkdayjobs.com/Argonne_Careers/job/Lemont-IL-USA/Assistant-Software-Engineer--Data-Systems_423909-1 · posted 2026-12-23
+- Booz Allen - Hardware Test Engineer Intern (Rome, NY) https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Rome-NY/Hardware-Test-Engineer-Intern_R0255869 · posted 2026-12-23
+- Pirelli - Software Development Assistant Intern - Undergraduate Placement (Carlisle, UK) https://jobs.pirelli.com/job/Carlisle-Software-Development-Assistant-(Undergraduate-Placement)-Carlisle,-UK/1458347933/?ats=successfactors · posted 2026-12-23
