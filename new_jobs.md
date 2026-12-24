@@ -8044,3 +8044,4 @@
 - Nimble Robotics - Forward Deployed Robotics Engineer (Cypress, TX) https://nimble.ai/careers?gh_jid=4453394009 · posted 2026-10-15
 - Guardant Health - Software AI Intern (Palo Alto, CA) https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101696-1 · posted 2026-12-24
 - General Dynamics Information Technology - Software Engineer Junior (Tampa, FL) https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-FL-Tampa/Software-Engineer-Jr_RQ234379-1 · posted 2026-12-24
+- Deluxe Media - Junior Data Scientist (London, UK, Germany, United Kingdom) https://bydeluxe.wd5.myworkdayjobs.com/en-US/Deluxe_External/job/UK-GB-London/Junior-Data-Scientist_R0016580 · posted 2026-12-24
