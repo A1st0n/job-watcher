@@ -8069,3 +8069,5 @@
 - Lockheed Martin - Systems Engineer Intern (Sunnyvale, CA) https://lockheedmartin.eightfold.ai/careers/job/996478604924 · posted 2026-12-23
 - Lockheed Martin - Software Engineering Intern (Orlando, FL) https://lockheedmartin.eightfold.ai/careers/job/996478758564 · posted 2026-12-24
 - Lockheed Martin - Software Engineering Intern (Orlando, FL) https://lockheedmartin.eightfold.ai/careers/job/996478761923 · posted 2026-12-24
+- Meijer - Data Science Intern (Grand Rapids, MI) https://meijer.wd5.myworkdayjobs.com/en-US/Meijer/job/Grand-Rapids-MI/Data-Science-Intern---Summer-2027_R000699579 · posted 2026-09-08
+- Welocalize - Robotics Teleoperator (California) https://welocalize.wd1.myworkdayjobs.com/welocalize/job/CA-Client-Field-Office-San-Fran-Bay-Area/Project-Dorado---Robotics-Teleoperator_R0008165 · posted 2026-12-24
