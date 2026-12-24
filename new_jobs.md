@@ -8066,3 +8066,5 @@
 - Gainwell Technologies - Associate Software Developer (Remote in USA) https://jobs.gainwelltechnologies.com/job/Any-city-Associate-Software-Developer-TX-99999/1460540200/?ats=successfactors · posted 2026-12-24
 - SOTI - Software Developer Intern - Devops (Mississauga, ON, Canada) https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern--DevOps---May-2027-12-Months-_R10826-1 · posted 2026-12-24
 - Derex Technologies - Hyland OnBase Developer (Erie, PA) https://jobs.smartrecruiters.com/DerexTechnologiesInc/744000168914502 · posted 2026-12-24
+- Lockheed Martin - Systems Engineer Intern (Sunnyvale, CA) https://lockheedmartin.eightfold.ai/careers/job/996478604924 · posted 2026-12-23
+- Lockheed Martin - Software Engineering Intern (Orlando, FL) https://lockheedmartin.eightfold.ai/careers/job/996478758564 · posted 2026-12-24
