@@ -8064,3 +8064,5 @@
 - Amazon - Software Development Engineer - Machine Learning/Automated Reasoning (Seattle, WA, Arlington County, Arlington, VA, NYC, Bellevue, WA, Sunnyvale, CA) https://amazon.jobs/en/jobs/10637561/software-development-engineer-machine-learning-automated-reasoning-early-career-2027-us · posted 2026-12-24
 - Electronic Arts - Software Engineer Academy (Vancouver, BC, Canada) https://jobs.ea.com/en_US/careers/JobDetail/Software-Engineer-EA-SPORTS-Academy/216981 · posted 2026-12-24
 - Gainwell Technologies - Associate Software Developer (Remote in USA) https://jobs.gainwelltechnologies.com/job/Any-city-Associate-Software-Developer-TX-99999/1460540200/?ats=successfactors · posted 2026-12-24
+- SOTI - Software Developer Intern - Devops (Mississauga, ON, Canada) https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern--DevOps---May-2027-12-Months-_R10826-1 · posted 2026-12-24
+- Derex Technologies - Hyland OnBase Developer (Erie, PA) https://jobs.smartrecruiters.com/DerexTechnologiesInc/744000168914502 · posted 2026-12-24
