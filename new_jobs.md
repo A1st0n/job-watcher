@@ -8014,3 +8014,10 @@
 - Adobe - 2027 Intern - GTM AI Engineer Intern (San Jose) https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509 · posted 2026-12-23
 - Adobe - 2027 Intern - GTM AI Product Management Intern (San Jose) https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Product-Management-Intern_R173510 · posted 2026-12-23
 - Google - Junior AI SoC Design Verification Engineer, Google Cloud (Tel Aviv, Israel; Haifa, Israel) https://www.google.com/about/careers/applications/jobs/results/113098495807627974 · posted 2026-11-24
+- Evolve Technology - Machine Learning Engineer Intern - Edge AI & Model Optimization (Waltham, MA) https://apply.workable.com/evolv-technology/j/46D1F60503/apply · posted 2026-12-23
+- Weave - Data Engineer Intern (Lehi, UT) https://jobs.ashbyhq.com/weave/913a3ccc-03cb-4431-b069-0a351b5eabb8/application?embed=true · posted 2026-12-23
+- Adobe - GTM AI Product Management Intern (San Jose, CA) https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Product-Management-Intern_R173510 · posted 2026-12-23
+- Adobe - GTM AI Engineer Intern (San Jose, CA) https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509 · posted 2026-12-23
+- Broadridge - Junior Full Stack Software Engineer (Newark, NJ) https://broadridge.wd5.myworkdayjobs.com/careers/job/Newark-NJ/Full-Stack-Software-Engineer--Hybrid-_JR1086388 · posted 2026-10-02
+- Genuine Parts Company - Software Engineer 1 (Birmingham, AL) https://genpt.wd1.myworkdayjobs.com/Careers/job/Birmingham-AL-USA/Software-Engineer-I_R26_0000041860 · posted 2026-12-23
+- Frost - Software Engineer 1 - Financial Crimes (Houston, TX, Austin, TX, Dallas, TX, San Antonio, TX, Fort Worth, TX) https://frostbank.wd5.myworkdayjobs.com/External/job/San-Antonio-TX---One-Frost/Software-Engineer-I---Financial-Crimes_R262568 · posted 2026-12-23
