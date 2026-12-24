@@ -8038,3 +8038,7 @@
 - Motorola Solutions - Data Scientist (Summer 2027 Internship) (Schaumburg, IL) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist--Summer-2027-Internship-_R71914 · posted 2026-12-24
 - Bosch - Supplier Quality Assurance Intern (Šimanovci, Vojvodina) https://jobs.smartrecruiters.com/BoschGroup/744000168869530 · posted 2026-12-24
 - Shield AI - Software Integration Engineer 1 New Grad - Software Integration (San Diego, CA) https://jobs.ashbyhq.com/shield/bffebf59-65b7-4f4f-805e-a9cdf0d2b252/application?embed=true · posted 2026-12-07
+- Snowflake - Software Engineer Intern - Warsaw Security (PL-Warsaw-Lixa C) https://jobs.ashbyhq.com/snowflake/896c7fd4-7eb4-4d61-95f5-4b9d07502f52 · posted 2026-12-24
+- Lilac Solutions - Applied AI Engineer (Berkeley, CA) https://ats.rippling.com/lilac-solutions/jobs/818033be-b363-4a68-ba6a-701dba8b5c56 · posted 2026-12-24
+- Amazon - Software Engineer 1 - Commerce (Seattle, WA, SF) https://amazon.jobs/en/jobs/10599912/software-engineer-i-commerce · posted 2026-11-11
+- Nimble Robotics - Forward Deployed Robotics Engineer (Cypress, TX) https://nimble.ai/careers?gh_jid=4453394009 · posted 2026-10-15
