@@ -8052,3 +8052,6 @@
 - Guardant Health - Machine Learning Intern (Palo Alto, CA) https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Machine-Learning-Intern_R-101683-1 · posted 2026-12-24
 - Summit Credit Union - Software/Application Engineer Intern (Cottage Grove, WI) https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail?opportunityId=0ba347f1-3fac-4563-9b78-7a0ea9c92cf6 · posted 2026-12-24
 - Q2 - Software Engineer - Fraud Detection (Cary, NC) https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Cary-North-Carolina/Software-Engineer---Fraud-Detection_REQ-13161 · posted 2026-12-24
+- Fannie Mae - Enterprise - Cybersecurity Program - Intern (Reston, VA) https://fanniemae.wd1.myworkdayjobs.com/FannieMaeCareers/job/Reston-VA/Enterprise---Cybersecurity-Program---Intern_JR2812-1 · posted 2026-12-24
+- GSMA - Research Associate Intern - 6G & AI Systems (London, UK) https://gsma.wd3.myworkdayjobs.com/External_Careers/job/London/Research-Associate---6G---AI-Systems_R-03437 · posted 2026-12-24
+- Microsoft - Research Intern - Robotics and Control (Cambridge, UK) https://apply.careers.microsoft.com/careers/job/1970393557158988 · posted 2026-12-24
