@@ -8047,3 +8047,5 @@
 - Deluxe Media - Junior Data Scientist (London, UK, Germany, United Kingdom) https://bydeluxe.wd5.myworkdayjobs.com/en-US/Deluxe_External/job/UK-GB-London/Junior-Data-Scientist_R0016580 · posted 2026-12-24
 - Guardant Health - Software Engineer Intern (Palo Alto, CA) https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-Engineer-Intern--_R-101699-1 · posted 2026-12-24
 - Guardant Health - Machine Learning Intern (Palo Alto, CA) https://gh.wd1.myworkdayjobs.com/gh/job/Redwood-City-CA/Clinical-Education-Intern_R-101672-1 · posted 2026-12-24
+- Guardant Health - Software AI Intern (Palo Alto, CA) https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101694-1 · posted 2026-12-24
+- Guardant Health - AI/Data Science Intern (Palo Alto, CA) https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/AI-Data-Science-Intern_R-101701-1 · posted 2026-12-24
