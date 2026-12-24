@@ -8035,3 +8035,4 @@
 - Emerson Electric - Software Developer - C#/.NET (Round Rock, TX) https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014844 · posted 2026-12-24
 - Axos Bank - AI Engineer (Irvine, CA, San Diego, CA) https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/AI-Engineer_JR6032-1 · posted 2026-12-23
 - Dulo - AI/ML Engineer (SF) https://jobs.ashbyhq.com/dulo-technologies/7fdbbb66-e55d-4dce-855f-bc62398dc003/application?embed=true · posted 2026-12-16
+- Motorola Solutions - Data Scientist (Summer 2027 Internship) (Schaumburg, IL) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist--Summer-2027-Internship-_R71914 · posted 2026-12-24
