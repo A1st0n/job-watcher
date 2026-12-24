@@ -8050,3 +8050,5 @@
 - Guardant Health - Software AI Intern (Palo Alto, CA) https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101694-1 · posted 2026-12-24
 - Guardant Health - AI/Data Science Intern (Palo Alto, CA) https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/AI-Data-Science-Intern_R-101701-1 · posted 2026-12-24
 - Guardant Health - Machine Learning Intern (Palo Alto, CA) https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Machine-Learning-Intern_R-101683-1 · posted 2026-12-24
+- Summit Credit Union - Software/Application Engineer Intern (Cottage Grove, WI) https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail?opportunityId=0ba347f1-3fac-4563-9b78-7a0ea9c92cf6 · posted 2026-12-24
+- Q2 - Software Engineer - Fraud Detection (Cary, NC) https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Cary-North-Carolina/Software-Engineer---Fraud-Detection_REQ-13161 · posted 2026-12-24
