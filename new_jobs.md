@@ -8021,3 +8021,11 @@
 - Broadridge - Junior Full Stack Software Engineer (Newark, NJ) https://broadridge.wd5.myworkdayjobs.com/careers/job/Newark-NJ/Full-Stack-Software-Engineer--Hybrid-_JR1086388 · posted 2026-10-02
 - Genuine Parts Company - Software Engineer 1 (Birmingham, AL) https://genpt.wd1.myworkdayjobs.com/Careers/job/Birmingham-AL-USA/Software-Engineer-I_R26_0000041860 · posted 2026-12-23
 - Frost - Software Engineer 1 - Financial Crimes (Houston, TX, Austin, TX, Dallas, TX, San Antonio, TX, Fort Worth, TX) https://frostbank.wd5.myworkdayjobs.com/External/job/San-Antonio-TX---One-Frost/Software-Engineer-I---Financial-Crimes_R262568 · posted 2026-12-23
+- Analog Devices - AI and Agentic Engineering Intern (San Jose, CA, Canada, United States) https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CA-San-Jose-Rio-Robles/AI-and-Agentic-Engineering-Intern--PhD-_R2610126 · posted 2026-12-23
+- Cincinnati Financial - Data Science Intern (Fairfield, OH) https://cinfin.taleo.net/careersection/ex/jobdetail.ftl?job=2601063 · posted 2026-12-23
+- Kepler Communications - Guidance, Navigation and Control Software Intern (Toronto, ON, Canada) https://jobs.lever.co/kepler/0cfe3ce0-5f42-4e77-9c3f-c51146628307/apply · posted 2026-12-23
+- OceanX - Data & AI Intern (NYC) https://job-boards.greenhouse.io/oceanx/jobs/6301295004 · posted 2026-12-23
+- Silna Health - AI Deployment Analyst Intern (NYC) https://jobs.ashbyhq.com/silnahealth.com/adee4411-305e-4eac-9a31-d0554295f1a4/application?embed=true · posted 2026-12-23
+- AFL - Business Intelligence Developer (Duncan, SC) https://recruiting.ultipro.com/afl1002/JobBoard/d535bad2-e3ea-c8c8-2fb2-63621892e293/OpportunityDetail?opportunityId=3563f809-988a-4d83-9539-470631b8500c · posted 2026-12-23
+- Soleo Health - Junior Software Engineer (Chesterfield, MO) https://recruiting.paylocity.com/Recruiting/Jobs/Details/4754796 · posted 2026-12-23
+- Emerson Electric - Analog & Embedded Hardware Design Engineer (Shakopee, MN) https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016119 · posted 2026-12-23
