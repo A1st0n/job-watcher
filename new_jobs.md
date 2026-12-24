@@ -8029,3 +8029,4 @@
 - AFL - Business Intelligence Developer (Duncan, SC) https://recruiting.ultipro.com/afl1002/JobBoard/d535bad2-e3ea-c8c8-2fb2-63621892e293/OpportunityDetail?opportunityId=3563f809-988a-4d83-9539-470631b8500c · posted 2026-12-23
 - Soleo Health - Junior Software Engineer (Chesterfield, MO) https://recruiting.paylocity.com/Recruiting/Jobs/Details/4754796 · posted 2026-12-23
 - Emerson Electric - Analog & Embedded Hardware Design Engineer (Shakopee, MN) https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016119 · posted 2026-12-23
+- Intuitive Surgical - AI Research Intern (Sunnyvale, CA) https://jobs.smartrecruiters.com/Intuitive/744000168821019 · posted 2026-12-24
