@@ -8036,3 +8036,5 @@
 - Axos Bank - AI Engineer (Irvine, CA, San Diego, CA) https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/AI-Engineer_JR6032-1 · posted 2026-12-23
 - Dulo - AI/ML Engineer (SF) https://jobs.ashbyhq.com/dulo-technologies/7fdbbb66-e55d-4dce-855f-bc62398dc003/application?embed=true · posted 2026-12-16
 - Motorola Solutions - Data Scientist (Summer 2027 Internship) (Schaumburg, IL) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist--Summer-2027-Internship-_R71914 · posted 2026-12-24
+- Bosch - Supplier Quality Assurance Intern (Šimanovci, Vojvodina) https://jobs.smartrecruiters.com/BoschGroup/744000168869530 · posted 2026-12-24
+- Shield AI - Software Integration Engineer 1 New Grad - Software Integration (San Diego, CA) https://jobs.ashbyhq.com/shield/bffebf59-65b7-4f4f-805e-a9cdf0d2b252/application?embed=true · posted 2026-12-07
