@@ -8030,3 +8030,6 @@
 - Soleo Health - Junior Software Engineer (Chesterfield, MO) https://recruiting.paylocity.com/Recruiting/Jobs/Details/4754796 · posted 2026-12-23
 - Emerson Electric - Analog & Embedded Hardware Design Engineer (Shakopee, MN) https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016119 · posted 2026-12-23
 - Intuitive Surgical - AI Research Intern (Sunnyvale, CA) https://jobs.smartrecruiters.com/Intuitive/744000168821019 · posted 2026-12-24
+- Intuitive Surgical - AI Research Intern (Sunnyvale, CA) https://jobs.smartrecruiters.com/Intuitive/744000168821019 · posted 2026-12-24
+- CHS - Data Engineer - Associate (Inver Grove Heights, MN) https://careers.chsinc.com/job/Inver-Grove-Heights-Data-Engineer,-Associate-MN-55077-1721/1461159000/?ats=successfactors · posted 2026-12-24
+- Emerson Electric - Software Developer - C#/.NET (Round Rock, TX) https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014844 · posted 2026-12-24
