@@ -8097,3 +8097,71 @@
 - Brady - Embedded Firmware Engineer Intern (Lexington, KY) https://myjobs.adp.com/bradycorp/cx/job-details?reqId=5001239470806 · posted 2026-12-25
 - Brady - Firmware Engineer Intern (Milwaukee, WI) https://myjobs.adp.com/bradycorp/cx/job-details?reqId=5001242070400 · posted 2026-12-25
 - Intuitive Machines - Flight Software Intern (Houston, TX) https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&jobId=9207519357554_295&requisitionId=9207519357554_295 · posted 2026-12-25
+- Siemens - Software Development Intern - EDA (Burlington, MA) https://siemens.avature.net/en_US/externaljobs/JobDetail/531926 · posted 2026-12-25
+- McLaren - Data Engineering Industrial Placement Intern (Woking, UK) https://mclaren.avature.net/careers/JobDetail/59976 · posted 2026-12-25
+- Siemens - Infrastructure & Security Software Engineer Intern - Electronic Board Systems (Remote in USA) https://siemens.avature.net/en_US/externaljobs/JobDetail/532871 · posted 2026-12-25
+- Siemens - Software Engineer Intern - Product Engineering Software (Costa Mesa, CA) https://siemens.avature.net/en_US/externaljobs/JobDetail/532917 · posted 2026-12-25
+- Siemens - AI Software Developer Intern - T&I (Mason, OH) https://siemens.avature.net/en_US/externaljobs/JobDetail/531443 · posted 2026-12-25
+- Siemens - Software Development Intern - Simulation and Test Solutions (Remote in USA) https://siemens.avature.net/en_US/externaljobs/JobDetail/531928 · posted 2026-12-25
+- IBM - Applied AI Specialist Intern - Front-End Development (Bedford, NS, Canada) https://careers.ibm.com/en_US/careers/JobDetail?jobId=148056 · posted 2026-12-25
+- IBM - Data Engineer Intern - Data Services (Baton Rouge, LA) https://careers.ibm.com/en_US/careers/JobDetail?jobId=128824 · posted 2026-12-25
+- IBM - Infrastructure Lab Technician Apprentice (Poughkeepsie, NY) https://careers.ibm.com/en_US/careers/JobDetail?jobId=142060 · posted 2026-12-25
+- IBM - Hardware and Systems Developer Intern (Austin, TX) https://careers.ibm.com/en_US/careers/JobDetail?jobId=130110 · posted 2026-12-25
+- IBM - Application Developer Intern - Contact Centre Solutions (Bedford, NS, Canada) https://careers.ibm.com/en_US/careers/JobDetail?jobId=149354 · posted 2026-12-25
+- IBM - AI Foundations Research Co-op (Yorktown Heights, NY) https://careers.ibm.com/en_US/careers/JobDetail?jobId=138632 · posted 2026-12-25
+- Siemens - Cross-Domain Manufacturing Systems Engineering Intern - T&I (Detroit, MI, Wilsonville, OR) https://siemens.avature.net/en_US/externaljobs/JobDetail/519896 · posted 2026-12-25
+- Hendrickson - Machine Learning Co-op (Canton, OH) https://myjobs.adp.com/hendrickson/cx/job-details?reqId=5001227002106 · posted 2026-12-25
+- PennEngineering - AI & Data Intern (Danboro, PA, United States) https://myjobs.adp.com/pennengineering/cx/job-details?reqId=5001237071406 · posted 2026-12-25
+- IBM - Quantum Data Scientist Intern (Yorktown Heights, NY) https://careers.ibm.com/en_US/careers/JobDetail?jobId=132776 · posted 2026-12-25
+- Hendrickson - Artificial Intelligence Engineering Intern Co-op (Woodridge, IL) https://myjobs.adp.com/hendrickson/cx/job-details?reqId=5001227495906 · posted 2026-12-25
+- IBM - Power Firmware Developer Intern (Austin, TX, Rochester, MN) https://careers.ibm.com/en_US/careers/JobDetail?jobId=130788 · posted 2026-12-25
+- IBM - AI-Native Hardware-Software Co-design Research Intern (San Jose, CA, Yorktown Heights, NY) https://careers.ibm.com/en_US/careers/JobDetail?jobId=132725 · posted 2026-12-25
+- Shape Corp - Computer Science Engineer Intern (Grand Haven, MI) https://myjobs.adp.com/shapecareers/cx/job-details?reqId=5001237302500 · posted 2026-12-25
+- Hendrickson - Machine Learning Co-op - Spring 2027 (Canton, OH) https://myjobs.adp.com/hendrickson/cx/job-details?reqId=5001226973406 · posted 2026-12-25
+- IBM - Quantum Control Systems FPGA Developer Intern (Yorktown Heights, NY) https://careers.ibm.com/en_US/careers/JobDetail?jobId=133140 · posted 2026-12-25
+- IBM - Data Services Developer Intern (Toronto, ON, Canada) https://careers.ibm.com/en_US/careers/JobDetail?jobId=148465 · posted 2026-12-25
+- IBM - Microsoft Agentic AI Engineer Intern (Toronto, ON, Canada) https://careers.ibm.com/en_US/careers/JobDetail?jobId=148595 · posted 2026-12-25
+- IBM - Quantum Hardware Test Engineer Intern (Poughkeepsie, NY) https://careers.ibm.com/en_US/careers/JobDetail?jobId=134130 · posted 2026-12-25
+- IBM - AI Foundations Research Intern - Software Engineer (Cambridge, MA, San Jose, CA, Yorktown Heights, NY) https://careers.ibm.com/en_US/careers/JobDetail?jobId=131307 · posted 2026-12-25
+- IBM - Hardware Developer Intern - Supply Chain (Rochester, NY, Poughkeepsie, NY) https://careers.ibm.com/en_US/careers/JobDetail?jobId=131135 · posted 2026-12-25
+- IBM - Quantum Algorithms and Quantum Machine Learning Intern (Chicago, IL) https://careers.ibm.com/en_US/careers/JobDetail?jobId=132433 · posted 2026-12-25
+- IBM - AI Software Engineer Intern (San Jose, CA, Durham, NC, NYC, Poughkeepsie, NY) https://careers.ibm.com/en_US/careers/JobDetail?jobId=137214 · posted 2026-12-25
+- IBM - Application Developer Intern (Buffalo, NY) https://careers.ibm.com/en_US/careers/JobDetail?jobId=128797 · posted 2026-12-25
+- IBM - Application Developer Intern - Oracle (Baton Rouge, LA) https://careers.ibm.com/en_US/careers/JobDetail?jobId=128815 · posted 2026-12-25
+- IBM - Intern Applied AI Specialist - Cloud Full Stack Development (Bedford, NS, Canada) https://careers.ibm.com/en_US/careers/JobDetail?jobId=146960 · posted 2026-12-25
+- IBM - Back End Developer Intern (Poughkeepsie, NY) https://careers.ibm.com/en_US/careers/JobDetail?jobId=130876 · posted 2026-12-25
+- IBM - AI Native Systems Research Scientist Intern (Yorktown Heights, NY) https://careers.ibm.com/en_US/careers/JobDetail?jobId=132423 · posted 2026-12-25
+- IBM - Hardware Developer Intern (Austin, TX) https://careers.ibm.com/en_US/careers/JobDetail?jobId=130094 · posted 2026-12-25
+- IBM - Data Engineer Intern - AI & Analytics (Baton Rouge, LA) https://careers.ibm.com/en_US/careers/JobDetail?jobId=128818 · posted 2026-12-25
+- IBM - AI Foundations Research Intern - Research Scientist (Cambridge, MA, San Jose, CA, Yorktown Heights, NY) https://careers.ibm.com/en_US/careers/JobDetail?jobId=131827 · posted 2026-12-25
+- IBM - Customer Experience Developer Intern (Toronto, ON, Canada) https://careers.ibm.com/en_US/careers/JobDetail?jobId=149047 · posted 2026-12-25
+- IBM - AI & Automation Data Scientist Intern (Toronto, ON, Canada) https://careers.ibm.com/en_US/careers/JobDetail?jobId=149509 · posted 2026-12-25
+- IBM - Federal Software Engineer Intern - Software Engineering (Ottawa, ON, Canada) https://careers.ibm.com/en_US/careers/JobDetail?jobId=148558 · posted 2026-12-25
+- IBM - Application Modernization Developer Intern (Montreal, QC, Canada, Toronto, ON, Canada) https://careers.ibm.com/en_US/careers/JobDetail?jobId=148769 · posted 2026-12-25
+- IBM - Software Developer Intern (Austin, TX, San Jose, CA, Durham, NC, Lowell, MA) https://careers.ibm.com/en_US/careers/JobDetail?jobId=128497 · posted 2026-12-25
+- IBM - Research Intern - AI and Quantum Algorithms for Optimization (Yorktown Heights, NY) https://careers.ibm.com/en_US/careers/JobDetail?jobId=132434 · posted 2026-12-25
+- IBM - Microarchitecture / Software Intern - AI Accelerators Research (Yorktown Heights, NY) https://careers.ibm.com/en_US/careers/JobDetail?jobId=132416 · posted 2026-12-25
+- Siemens - Software Development Intern - LCS (Mason, OH) https://siemens.avature.net/en_US/externaljobs/JobDetail/532095 · posted 2026-12-25
+- Siemens - Software Developer Intern - Lifecycle Collaboration Software (Mason, OH) https://siemens.avature.net/en_US/externaljobs/JobDetail/531442 · posted 2026-12-25
+- Southern First Bank - Information Technology Intern (Greenville, SC) https://recruiting.ultipro.com/SOU1058STHFB/JobBoard/b8b7c928-dd5d-4f4f-8102-d638e3535b37/OpportunityDetail?opportunityId=d53b46dd-07e8-46c7-99ae-20e7d180d783 · posted 2026-12-25
+- iA - Software Development Engineer Intern (Binghamton, NY) https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936414429_1&requisitionId=9200936414429_1 · posted 2026-12-25
+- iA - Software Data Engineer Intern (Indianapolis, IN) https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936413732_1&requisitionId=9200936413732_1 · posted 2026-12-25
+- Siemens - Numerical Software Engineer (Cambridge, UK) https://siemens.avature.net/en_US/externaljobs/JobDetail/532012 · posted 2026-12-25
+- IBM - Associate Data Engineer - AI & Analytics (Buffalo, NY) https://careers.ibm.com/en_US/careers/JobDetail?jobId=129429 · posted 2026-12-25
+- IBM - Associate Application Developer IBM Tech & Red Hat (Baton Rouge, LA) https://careers.ibm.com/en_US/careers/JobDetail?jobId=128806 · posted 2026-12-25
+- IBM - Entry Level Software Engineer (Austin, TX) https://careers.ibm.com/en_US/careers/JobDetail?jobId=146407 · posted 2026-12-25
+- IBM - Associate Application Developer - Application Modernization (Calgary, AB, Canada) https://careers.ibm.com/en_US/careers/JobDetail?jobId=148090 · posted 2026-12-25
+- IBM - Entry Level Hardware Developer (Poughkeepsie, NY) https://careers.ibm.com/en_US/careers/JobDetail?jobId=130874 · posted 2026-12-25
+- PennEngineering - AI and Data Rotational Engineer - AI & Data (Danboro, PA) https://myjobs.adp.com/pennengineering/cx/job-details?reqId=5001228682906 · posted 2026-12-25
+- IBM - Associate Application Developer - Java and Web Technologies (Bedford, NS, Canada) https://careers.ibm.com/en_US/careers/JobDetail?jobId=148053 · posted 2026-12-25
+- IBM - Associate Application Developer - Contact Centre Solutions (Bedford, NS, Canada) https://careers.ibm.com/en_US/careers/JobDetail?jobId=146956 · posted 2026-12-25
+- IBM - Data Engineering Specialist (Bromont, QC, Canada) https://careers.ibm.com/en_US/careers/JobDetail?jobId=138980 · posted 2026-12-25
+- IBM - Associate Data Engineer - Data Integration (Calgary, AB, Canada) https://careers.ibm.com/en_US/careers/JobDetail?jobId=148099 · posted 2026-12-25
+- IBM - Data Scientist & AI (Research Triangle Park, Durham, NC, Durham, NC) https://careers.ibm.com/en_US/careers/JobDetail?jobId=132703 · posted 2026-12-25
+- IBM - Associate Applied AI Specialist - Front-End Development (Calgary, AB, Canada, Bedford, NS, Canada) https://careers.ibm.com/en_US/careers/JobDetail?jobId=150442 · posted 2026-12-25
+- IBM - Associate Applied AI Specialist - Cloud Full Stack Development (Calgary, AB, Canada, Bedford, NS, Canada) https://careers.ibm.com/en_US/careers/JobDetail?jobId=150444 · posted 2026-12-25
+- IBM - Associate Application Developer - Hybrid Cloud (Bedford, NS, Canada) https://careers.ibm.com/en_US/careers/JobDetail?jobId=148050 · posted 2026-12-25
+- IBM - IT Lab Technician Apprentice (Poughkeepsie, NY) https://careers.ibm.com/en_US/careers/JobDetail?jobId=147826 · posted 2026-12-25
+- IBM - Microsoft Agentic AI Engineer Associate (Toronto, ON, Canada) https://careers.ibm.com/en_US/careers/JobDetail?jobId=148597 · posted 2026-12-25
+- IBM - Entry Level Back End Developer (Poughkeepsie, NY) https://careers.ibm.com/en_US/careers/JobDetail?jobId=73787 · posted 2026-12-25
+- The Manitowoc Company - Software Engineer 1 (Shady Grove, PA) https://fda.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3369 · posted 2026-12-25
