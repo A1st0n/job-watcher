@@ -8165,3 +8165,11 @@
 - IBM - Microsoft Agentic AI Engineer Associate (Toronto, ON, Canada) https://careers.ibm.com/en_US/careers/JobDetail?jobId=148597 · posted 2026-12-25
 - IBM - Entry Level Back End Developer (Poughkeepsie, NY) https://careers.ibm.com/en_US/careers/JobDetail?jobId=73787 · posted 2026-12-25
 - The Manitowoc Company - Software Engineer 1 (Shady Grove, PA) https://fda.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3369 · posted 2026-12-25
+- Investment Company Institute - Software Development & CRM Engineer Intern (Washington, DC) https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3aaf76d2-2fb9-45bb-924b-74704d022a82&jobId=9201314683305_2&requisitionId=9201314683305_2 · posted 2026-12-25
+- Cornerstone - AI and Automation Intern (United Kingdom) https://cornerstonenetwork.wd107.myworkdayjobs.com/cornerstone/job/United-Kingdom-Office-Based/AI-and-Automation-Intern_VN1116-1 · posted 2026-11-09
+- Siemens - Scientific ML for Fluid Dynamics Simulations Intern (Remote in USA, Princeton, NJ) https://siemens.avature.net/en_US/externaljobs/JobDetail/531764 · posted 2026-12-25
+- Siemens - System Simulation and AI-driven Design Engineer Intern (Remote in USA, Princeton, NJ) https://siemens.avature.net/en_US/externaljobs/JobDetail/531763 · posted 2026-12-25
+- Siemens - Software Engineer Intern - Strategic Student Program (Altrincham, UK) https://siemens.avature.net/en_US/externaljobs/JobDetail/531076 · posted 2026-12-25
+- Great West Casualty Company - Systems Developer Intern - IT (Iowa, South Dakota, Minnesota, Nebraska, South Sioux City, NE) https://myjobs.adp.com/greatwestcareers/cx/job-details?reqId=5001229888106 · posted 2026-12-25
+- Siemens - Software Development Intern - Lifecycle Collaboration Software (Troy, MI, Livonia, MI) https://siemens.avature.net/en_US/externaljobs/JobDetail/532096 · posted 2026-12-25
+- Siemens - Software Developer Intern (Burlington, MA) https://siemens.avature.net/en_US/externaljobs/JobDetail/531925 · posted 2026-12-25
