@@ -8175,3 +8175,12 @@
 - Siemens - Software Developer Intern (Burlington, MA) https://siemens.avature.net/en_US/externaljobs/JobDetail/531925 · posted 2026-12-25
 - Siemens - Research Intern - Machine Learning for Power Systems (Remote in USA) https://siemens.avature.net/en_US/externaljobs/JobDetail/530521 · posted 2026-12-25
 - Accenture - Data & AI Engineer (Glasgow, UK) https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Glasgow/Data---AI-Engineer_R00374265 · posted 2026-11-23
+- Stellantis - Product Design Office – AI Design Intern - PDO (Auburn Hills, MI) https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001221690206 · posted 2026-12-25
+- SetPoint Medical - Software/Firmware Engineer Intern/Co-op (Valencia, Santa Clarita, CA) https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746318 · posted 2026-12-19
+- WoodmenLife - Software Engineer Intern (Omaha, NE) https://jobs.dayforcehcm.com/en-US/woodmenlife/CANDIDATEPORTAL/jobs/3007 · posted 2026-12-03
+- Lam Research - Computational Software Engineer Intern (Waltham, MA) https://lamresearch.eightfold.ai/careers/job/1099557272232 · posted 2026-12-25
+- Securitas Technology - Application Engineer - Robotics (Uniontown, OH) https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=dc06b8e7-58c0-4a04-bed7-f7fc807d3866&jobId=9201260679474_605&requisitionId=9201260679474_605 · posted 2026-12-25
+- CleanSlate Technology Group - Associate Data Engineer (Austin, TX) https://recruiting.paylocity.com/Recruiting/Jobs/Details/4618996 · posted 2026-10-27
+- Ultium Cells - Vision Systems Engineer (Warren, OH) https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3aada650-9516-4fad-a8af-527c53c40e64&jobId=9201879700997_35&requisitionId=9201879700997_35 · posted 2026-12-25
+- CleanSlate Technology Group - Associate AI/Machine Learning Engineer (Austin, TX) https://recruiting.paylocity.com/Recruiting/Jobs/Details/4615513 · posted 2026-10-26
+- OPEX - Unreal Engine C++ Developer - Warehouse Automation (Moorestown, NJ) https://cbcz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2504 · posted 2026-12-25
