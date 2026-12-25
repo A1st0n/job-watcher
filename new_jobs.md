@@ -8074,3 +8074,7 @@
 - Nova Biomedical - Software Engineer 1 (Waltham, MA) https://job-boards.greenhouse.io/novabiomedical/jobs/4562784009 · posted 2026-12-22
 - Tepa - Application Developer (Alexandria, VA) https://wd108.myworkdaysite.com/recruiting/tepa/Tepa/job/Alexandria-VA---Office/Application-Developer_R-00340 · posted 2026-12-16
 - Decision Technologies - Junior Software Engineer (Washington, DC) https://ats.rippling.com/decision-technologies-inc/jobs/a3255405-deb3-4488-8063-1df9b02758ca · posted 2026-12-24
+- Primordiant - Robot Software Intern (Menlo Park, CA) https://jobs.ashbyhq.com/primordiant/947178f1-64d1-461c-a494-92557c7e3538/application?embed=true · posted 2026-12-23
+- Vibrantz Technologies - Applied AI & Automation Intern (Houston, TX) https://vibrantz.wd503.myworkdayjobs.com/vibrantzcareers/job/Houston-TX/Applied-AI---Automation-Intern_REQ269123 · posted 2026-11-19
+- Amii - Machine Learning Resident (Calgary, AB, Canada) https://amii.bamboohr.com/careers/266/ · posted 2026-12-25
+- Skyeton - Software Engineer (Fayetteville, NC) https://ats.rippling.com/skyeton-inc/jobs/e15ed58f-43d0-4db7-93ee-fbcddb80af6c · posted 2026-12-25
