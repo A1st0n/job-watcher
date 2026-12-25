@@ -8082,3 +8082,4 @@
 - Inovonics - Manufacturing Test Engineer (Westminster, CO) https://recruiting.ultipro.com/rop1001roper/JobBoard/c816fd0e-4c92-4fcf-bf2a-68a0fb087430/OpportunityDetail?opportunityId=6cbe35ce-442e-4d9d-93dc-77fd578d6c23 · posted 2026-12-25
 - Airborne Maintenance and Engineering Services - Software Engineer Intern (Wilmington, OH) https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/c35dcf2b-b56c-4963-8943-e67523bda2ea/OpportunityDetail?opportunityId=4cf06222-e1e3-47ba-baf2-95dceea2cef1 · posted 2026-12-25
 - Bosch - [QMM] Quality Assurance Admin Intern (Power BI) (Ho Chi Minh) https://jobs.smartrecruiters.com/BoschGroup/744000168963039 · posted 2026-12-25
+- Atlantic Bay Mortgage Group - AI Solutions Consultant (Virginia Beach, VA) https://abmgrp.rec.pro.ukg.net/ATL1013ABMG/JobBoard/011a3f2d-a5cb-41dd-9381-960336b9c020/OpportunityDetail?opportunityId=1d021dde-3802-409e-b5ed-fbecbde9a7a0 · posted 2026-12-25
