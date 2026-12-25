@@ -8071,3 +8071,6 @@
 - Lockheed Martin - Software Engineering Intern (Orlando, FL) https://lockheedmartin.eightfold.ai/careers/job/996478761923 · posted 2026-12-24
 - Meijer - Data Science Intern (Grand Rapids, MI) https://meijer.wd5.myworkdayjobs.com/en-US/Meijer/job/Grand-Rapids-MI/Data-Science-Intern---Summer-2027_R000699579 · posted 2026-09-08
 - Welocalize - Robotics Teleoperator (California) https://welocalize.wd1.myworkdayjobs.com/welocalize/job/CA-Client-Field-Office-San-Fran-Bay-Area/Project-Dorado---Robotics-Teleoperator_R0008165 · posted 2026-12-24
+- Nova Biomedical - Software Engineer 1 (Waltham, MA) https://job-boards.greenhouse.io/novabiomedical/jobs/4562784009 · posted 2026-12-22
+- Tepa - Application Developer (Alexandria, VA) https://wd108.myworkdaysite.com/recruiting/tepa/Tepa/job/Alexandria-VA---Office/Application-Developer_R-00340 · posted 2026-12-16
+- Decision Technologies - Junior Software Engineer (Washington, DC) https://ats.rippling.com/decision-technologies-inc/jobs/a3255405-deb3-4488-8063-1df9b02758ca · posted 2026-12-24
