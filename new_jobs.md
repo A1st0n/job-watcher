@@ -8184,3 +8184,59 @@
 - Ultium Cells - Vision Systems Engineer (Warren, OH) https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3aada650-9516-4fad-a8af-527c53c40e64&jobId=9201879700997_35&requisitionId=9201879700997_35 · posted 2026-12-25
 - CleanSlate Technology Group - Associate AI/Machine Learning Engineer (Austin, TX) https://recruiting.paylocity.com/Recruiting/Jobs/Details/4615513 · posted 2026-10-26
 - OPEX - Unreal Engine C++ Developer - Warehouse Automation (Moorestown, NJ) https://cbcz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2504 · posted 2026-12-25
+- Lockheed Martin - Software Engineer Intern (Archbald, PA) https://lockheedmartin.eightfold.ai/careers/job/996478257928 · posted 2026-12-25
+- Lockheed Martin - Information Technology Health Digital Solutions / AI Intern - Enterprise Business Services (Fort Worth, TX) https://lockheedmartin.eightfold.ai/careers/job/996477363194 · posted 2026-12-25
+- Lockheed Martin - Software Engineer Intern - Space (Huntsville, AL) https://lockheedmartin.eightfold.ai/careers/job/996477783263 · posted 2026-12-25
+- Lockheed Martin - Data Engineer Intern - Enterprise Business Services (Colorado) https://lockheedmartin.eightfold.ai/careers/job/996478360352 · posted 2026-12-25
+- Lockheed Martin - AI Software Engineer Intern - Enterprise Business Services (Atlanta, GA) https://lockheedmartin.eightfold.ai/careers/job/996478497993 · posted 2026-12-25
+- Lockheed Martin - Cyber Software Engineer Intern - Space (Herndon, VA) https://lockheedmartin.eightfold.ai/careers/job/996477642584 · posted 2026-12-25
+- Lockheed Martin - Computer Vision Summer Intern - Space (Littleton, CO) https://lockheedmartin.eightfold.ai/careers/job/996478412396 · posted 2026-12-25
+- Lockheed Martin - Software Engineer Intern - Simulation, RMS Core (Orlando, FL) https://lockheedmartin.eightfold.ai/careers/job/996478289395 · posted 2026-12-25
+- Drive Medical - Software Engineer 1 Intern (Somerset, PA) https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=030385b6-b9d3-4793-bd14-f4571196a104&jobId=9201599881434_101&requisitionId=9201599881434_101 · posted 2026-12-25
+- Lockheed Martin - Software Intern - Technical, RMS Sikorsky Core (Jupiter, FL) https://lockheedmartin.eightfold.ai/careers/job/996478410895 · posted 2026-12-25
+- Lockheed Martin - Software Engineer Intern - Technical, Space (Herndon, VA) https://lockheedmartin.eightfold.ai/careers/job/996477645556 · posted 2026-12-25
+- Lockheed Martin - Systems Engineer Intern - Integration & Test, RMS Core (Moorestown, NJ) https://lockheedmartin.eightfold.ai/careers/job/996478257452 · posted 2026-12-25
+- Drive Medical - Firmware Intern 1 (Somerset, PA) https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=030385b6-b9d3-4793-bd14-f4571196a104&jobId=9201600327972_17&requisitionId=9201600327972_17 · posted 2026-12-25
+- Lockheed Martin - Software Engineer Intern - RMS Core (Orlando, FL) https://lockheedmartin.eightfold.ai/careers/job/996478761923 · posted 2026-12-25
+- Oceaneering - C++ Robotics Algorithm Developer Intern (Austin, TX) https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11713 · posted 2026-12-25
+- Oceaneering - C++ Software Intern (Austin, TX, Lafayette, LA) https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11514 · posted 2026-12-25
+- Oceaneering - Software Engineer Intern (Hanover, MD) https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11988 · posted 2026-12-25
+- Tenet Healthcare - Data Engineer Intern (Dallas, TX) https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603028291 · posted 2026-12-25
+- First Solar - Data Science Intern - Device Characterization (Perrysburg, OH) https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026161 · posted 2026-12-25
+- First Solar - Product Strategy & AI Intern (Perrysburg, OH) https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026166 · posted 2026-12-25
+- First Solar - Software Engineer Intern (Perrysburg, OH) https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1025352 · posted 2026-12-25
+- Glenmede - Automation and AI Co-op (Philadelphia, PA) https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=91a10898-d8ce-4d8a-8e43-34624df15cff&jobId=9201325110261_403&requisitionId=9201325110261_403 · posted 2026-12-25
+- Los Angeles Capital - Business Systems Engineering Intern (LA) https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4b4de8fd-ec2b-4b8c-b39d-cc22c7092625&jobId=9201071757717_5&requisitionId=9201071757717_5 · posted 2026-12-25
+- Hidden Level - Full Stack Software Engineer Intern - Summer 2027 (Syracuse, NY) https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbabd1ae-568b-4f70-933b-3f462f76c1b5&jobId=9201494937563_1&requisitionId=9201494937563_1 · posted 2026-12-25
+- Hidden Level - Embedded Software Engineer Intern (Syracuse, NY) https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbabd1ae-568b-4f70-933b-3f462f76c1b5&jobId=9201494954355_1&requisitionId=9201494954355_1 · posted 2026-12-25
+- Autodesk - Software Developer Intern (Toronto, ON, Canada) https://autodesk.eightfold.ai/careers/job/1443153772173 · posted 2026-12-25
+- Autodesk - Software Engineer Intern - Time Tracking (Birmingham, UK) https://autodesk.eightfold.ai/careers/job/1443153846546 · posted 2026-12-25
+- Autodesk - Cloud Developer Intern - Time Tracking (Montreal, QC, Canada) https://autodesk.eightfold.ai/careers/job/1443154510155 · posted 2026-12-25
+- Autodesk - Software Developer Intern - Time Tracking (Montreal, QC, Canada) https://autodesk.eightfold.ai/careers/job/1443154567435 · posted 2026-12-25
+- Autodesk - Software Engineer Intern - C++/.Net, Time Tracking (Sheffield, UK) https://autodesk.eightfold.ai/careers/job/1443154045299 · posted 2026-12-25
+- Autodesk - Software Engineer Intern - JavaScript, Time Tracking (Sheffield, UK) https://autodesk.eightfold.ai/careers/job/1443154045294 · posted 2026-12-25
+- Harmonic - Software Engineer Intern (San Jose, CA) https://egmn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Harmonic/job/260188 · posted 2026-12-25
+- New York Life Insurance Company - IBM i Developer Intern (Tampa, FL) https://newyorklife.eightfold.ai/careers/job/45406361 · posted 2026-12-25
+- Lockheed Martin - Software Engineer - RMS Core (Orlando, FL) https://lockheedmartin.eightfold.ai/careers/job/996477956490 · posted 2026-12-25
+- Lockheed Martin - Software Engineer - Modeling & Simulation, RMS Core (Mt Laurel Township, NJ) https://lockheedmartin.eightfold.ai/careers/job/996478247901 · posted 2026-12-25
+- Lockheed Martin - Systems Integration and Test Engineer (Grand Prairie, TX) https://lockheedmartin.eightfold.ai/careers/job/996476323616 · posted 2026-12-25
+- Lockheed Martin - Software Engineer Associate - RMS Core (Owego, NY) https://lockheedmartin.eightfold.ai/careers/job/996478597866 · posted 2026-12-25
+- Lockheed Martin - Software Engineer Early Career (King of Prussia, PA) https://lockheedmartin.eightfold.ai/careers/job/996478132136 · posted 2026-12-25
+- Lockheed Martin - AI Machine Learning Engineering Asc - Space (Littleton, CO) https://lockheedmartin.eightfold.ai/careers/job/996477304546 · posted 2026-12-25
+- Lockheed Martin - Systems Integration/Test Engineer (Camden, AR) https://lockheedmartin.eightfold.ai/careers/job/996478385026 · posted 2026-12-25
+- Lockheed Martin - Data Scientist Asc – Early Career (Fort Worth, TX) https://lockheedmartin.eightfold.ai/careers/job/996477990513 · posted 2026-12-25
+- Lockheed Martin - Software Engineer – Early Career - Space (Littleton, CO) https://lockheedmartin.eightfold.ai/careers/job/996477384815 · posted 2026-12-25
+- Lockheed Martin - Artificial Intelligence Machine Learning Engineering – Early Career - Space (Littleton, CO) https://lockheedmartin.eightfold.ai/careers/job/996477304747 · posted 2026-12-25
+- Lockheed Martin - Machine Learning Engineer Associate – Early Career - Space (Littleton, CO) https://lockheedmartin.eightfold.ai/careers/job/996477266627 · posted 2026-12-25
+- PHI Aviation - Associate AI Engineer (Lafayette, LA) https://phigroup.wd12.myworkdayjobs.com/PHIAviationCareers/job/Lafayette-LA/Associate-AI-Engineer_REQ002559 · posted 2026-11-30
+- Oceaneering - Software Engineer 1 (Hanover, MD) https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11710 · posted 2026-12-25
+- Spatial Front - Associate Software Developer (Arlington County, Arlington, VA) https://recruiting.paylocity.com/Recruiting/Jobs/Details/4717504 · posted 2026-12-25
+- VSolvit - Junior Full Stack Developer (Norco, CA) https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&jobId=9206175511905_1&requisitionId=9206175511905_1 · posted 2026-12-25
+- VSolvit - Data Scientist 1-Financial & Time Series Forecasting (Norco, CA) https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&jobId=9206740623670_1&requisitionId=9206740623670_1 · posted 2026-12-25
+- VSolvit - Junior Software Developer - C++ (Norco, CA) https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&jobId=9206357871975_1&requisitionId=9206357871975_1 · posted 2026-12-25
+- PlanetiQ - Entry-Level Embedded Software Engineer (Golden, CO) https://planetiq.breezy.hr/p/b6db8f4ee7dd/apply · posted 2026-12-25
+- PlanetiQ - Entry-Level Full-Stack Software Engineer (Golden, CO) https://planetiq.breezy.hr/p/5df2cc644ea5/apply · posted 2026-12-25
+- Southern Farm Bureau Casualty Insurance Company - Software Developer Associate (Cayce, SC, Little Rock, AR, Baton Rouge, LA, Ridgeland, MS) https://recruiting2.ultipro.com/SOU1015SFBCI/JobBoard/25308240-204c-4c57-89bf-9a92df4b9d33/OpportunityDetail?opportunityId=4ce62745-fe0b-4bf5-a030-1d41c0240722 · posted 2026-12-25
+- Southern Farm Bureau Casualty Insurance Company - Software Developer, Associate (Little Rock, AR, Baton Rouge, LA, Columbia, SC, Ridgeland, MS) https://recruiting2.ultipro.com/SOU1015SFBCI/JobBoard/25308240-204c-4c57-89bf-9a92df4b9d33/OpportunityDetail?opportunityId=27a95c75-d839-4734-810d-dae09bbb8237 · posted 2026-12-25
+- Minth Group - AI Engineer - Embedded Enablement & Agentic AI (Wixom, MI) https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fad4e2be-b8f0-4485-a534-2f571cc6d0cd&jobId=9202134238106_7&requisitionId=9202134238106_7 · posted 2026-12-25
+- GM Performance Power Units - Embedded Software Engineer - Energy Recovery System (Concord, NC) https://jobs.dayforcehcm.com/en-US/gmppu/CANDIDATEPORTAL/jobs/887 · posted 2026-06-15
