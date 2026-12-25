@@ -8174,3 +8174,4 @@
 - Siemens - Software Development Intern - Lifecycle Collaboration Software (Troy, MI, Livonia, MI) https://siemens.avature.net/en_US/externaljobs/JobDetail/532096 · posted 2026-12-25
 - Siemens - Software Developer Intern (Burlington, MA) https://siemens.avature.net/en_US/externaljobs/JobDetail/531925 · posted 2026-12-25
 - Siemens - Research Intern - Machine Learning for Power Systems (Remote in USA) https://siemens.avature.net/en_US/externaljobs/JobDetail/530521 · posted 2026-12-25
+- Accenture - Data & AI Engineer (Glasgow, UK) https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Glasgow/Data---AI-Engineer_R00374265 · posted 2026-11-23
