@@ -8080,3 +8080,4 @@
 - Skyeton - Software Engineer (Fayetteville, NC) https://ats.rippling.com/skyeton-inc/jobs/e15ed58f-43d0-4db7-93ee-fbcddb80af6c · posted 2026-12-25
 - American Trim - Artificial Intelligence Co-op (Sidney, OH) https://recruiting.ultipro.com/AME1019ATRIM/JobBoard/aaa852d2-904e-4404-82b8-ad599bf423dc/OpportunityDetail?opportunityId=b48e4d78-bcff-468a-9403-6468abeb768d · posted 2026-12-25
 - Inovonics - Manufacturing Test Engineer (Westminster, CO) https://recruiting.ultipro.com/rop1001roper/JobBoard/c816fd0e-4c92-4fcf-bf2a-68a0fb087430/OpportunityDetail?opportunityId=6cbe35ce-442e-4d9d-93dc-77fd578d6c23 · posted 2026-12-25
+- Airborne Maintenance and Engineering Services - Software Engineer Intern (Wilmington, OH) https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/c35dcf2b-b56c-4963-8943-e67523bda2ea/OpportunityDetail?opportunityId=4cf06222-e1e3-47ba-baf2-95dceea2cef1 · posted 2026-12-25
