@@ -8091,3 +8091,9 @@
 - Plexus - Software Engineer Intern - Summer 2027 (Neenah, WI) https://plexus.wd504.myworkdayjobs.com/Plexus_Careers/job/Neenah-WI/Intern---Software-Engineer--Fall-2026-_R035782 · posted 2026-12-25
 - Takeda - Manufacturing Science AI/ML Intern (Round Lake, IL) https://takeda.wd502.myworkdayjobs.com/external/job/USA---IL---Round-Lake---Drug-Delivery/XMLNAME-2027-Summer-Internship-Program--Manufacturing-Science-AI-ML-Intern_R0193740 · posted 2026-12-23
 - Takeda - Process Data Engineer Intern (Lexington, MA) https://takeda.wd502.myworkdayjobs.com/external/job/Lexington-MA/XMLNAME-2027-Summer-Internship-Program--Process-Data-Engineer-Intern_R0193752 · posted 2026-12-16
+- LG Energy Solution Vertech - Data Science Co-op (Westborough, MA) https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3e0b4a5d-028d-41c6-be9e-a5b222313f88&jobId=9201855999810_1&requisitionId=9201855999810_1 · posted 2026-12-25
+- Halff - GIS Intern - Infrastructure Management & Data Analytics (Austin, TX) https://halff.rec.pro.ukg.net/HAL1501HAIC/JobBoard/44c6b7ed-cc49-4627-8bf6-667350b560ee/OpportunityDetail?opportunityId=bb116813-c2e9-47be-84d2-28f11e8d2088 · posted 2026-12-25
+- Brady - Software Development Intern (Milwaukee, WI) https://myjobs.adp.com/bradycorp/cx/job-details?reqId=5001242066506 · posted 2026-12-25
+- Brady - Embedded Firmware Engineer Intern (Lexington, KY) https://myjobs.adp.com/bradycorp/cx/job-details?reqId=5001239470806 · posted 2026-12-25
+- Brady - Firmware Engineer Intern (Milwaukee, WI) https://myjobs.adp.com/bradycorp/cx/job-details?reqId=5001242070400 · posted 2026-12-25
+- Intuitive Machines - Flight Software Intern (Houston, TX) https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&jobId=9207519357554_295&requisitionId=9207519357554_295 · posted 2026-12-25
