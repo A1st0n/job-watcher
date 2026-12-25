@@ -8173,3 +8173,4 @@
 - Great West Casualty Company - Systems Developer Intern - IT (Iowa, South Dakota, Minnesota, Nebraska, South Sioux City, NE) https://myjobs.adp.com/greatwestcareers/cx/job-details?reqId=5001229888106 · posted 2026-12-25
 - Siemens - Software Development Intern - Lifecycle Collaboration Software (Troy, MI, Livonia, MI) https://siemens.avature.net/en_US/externaljobs/JobDetail/532096 · posted 2026-12-25
 - Siemens - Software Developer Intern (Burlington, MA) https://siemens.avature.net/en_US/externaljobs/JobDetail/531925 · posted 2026-12-25
+- Siemens - Research Intern - Machine Learning for Power Systems (Remote in USA) https://siemens.avature.net/en_US/externaljobs/JobDetail/530521 · posted 2026-12-25
