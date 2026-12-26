@@ -8469,3 +8469,6 @@
 - People, Technology and Processes - Web Developer / Graphics Design Specialist (New Mexico, Fort Cavazos, TX) https://www.paycomonline.net/v4/ats/web.php/portal/f22e334739b721bd200b05e79dc87de5/jobs/291103 · posted 2026-09-24
 - City of Mountain View - Information Technology Intern - GIS (Mountain View, CA) https://www.governmentjobs.com/careers/mountainview/jobs/5576983-0 · posted 2026-12-21
 - Isuzu North America Corporation - Automotive Diagnostic Software Engineer (Anaheim, CA) https://www.paycomonline.net/v4/ats/web.php/portal/f0c262ee53966c5db93987b5993685e6/jobs/280236 · posted 2026-07-30
+- Advanced Assembly Products - AI & Automation Engineer Intern (Van Buren Twp, MI) https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d094b427e80194b8fbcc3700f9&id=8a78879e9fd3ba5c019fd7b302796812 · posted 2026-12-26
+- Fishbeck - Data Science and AI/Machine Learning Intern (Grand Rapids, MI) https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882675847984a01586a96a318115f&id=8a7887a8a0abfc8001a0b5c434900421 · posted 2026-12-26
+- Brewer Science - Data Scientist 1, 2, Or 3 (Rolla, MO) https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8acda110429450380142bb4441fe1efd&id=8a78839fa2397dff01a264f6738f1cb7 · posted 2026-12-26
