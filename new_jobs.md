@@ -8263,3 +8263,4 @@
 - Siemens - Research Intern - Machine Learning for Electronics Design Automation (Remote in USA) https://siemens.avature.net/en_US/externaljobs/JobDetail/530520 · posted 2026-12-25
 - Britebound - Junior Software Engineer (Boston, MA) https://recruiting.ultipro.com/mas1013mhe/JobBoard/f6cd4db5-9f3a-41cd-ae27-64d67f74f069/OpportunityDetail?opportunityId=e9e6e33c-267e-461e-b3b3-5617c9ae8627 · posted 2026-12-25
 - ATB Technologies - AI Agent & Data Quality Intern (Chesterfield, MO) https://recruiting.paylocity.com/Recruiting/Jobs/Details/4504169 · posted 2026-09-15
+- Leader Bank - AI & Automation Engineer (Arlington, MA) https://www.paycomonline.net/v4/ats/web.php/portal/2d0660f048d1577553c84da2e7e542e0/jobs/236917 · posted 2026-12-17
