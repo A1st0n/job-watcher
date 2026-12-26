@@ -8442,3 +8442,21 @@
 - United Wheels - Junior Data Engineer (Miamisburg, OH) https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c68ab5129a018afbd77ef02487&id=8a78839ea2397fdc01a2514c840d1981 · posted 2026-12-26
 - Metropolitan Council - Associate Data Engineer (Minneapolis, MN) https://www.governmentjobs.com/careers/metrocouncil/jobs/5577248-0 · posted 2026-12-21
 - Maverick Power - Junior Software Developer - Research and Development (Plano, TX) https://maverickpwr.clearcompany.com/careers/jobs/3f3e4e71-0ad2-6320-60e6-8cef4d2c4a6d/apply · posted 2026-11-04
+- Simon-Kucher - Data Science Intern - Elevate (Toronto, ON, Canada) https://simon-kucher.csod.com/ux/ats/careersite/6/requisition/4235/application?c=simon-kucher · posted 2026-12-26
+- STMicroelectronics - Embedded Software Development Intern - Audio DSP Platform, Embedded Software Design & Development (Carmel, IN) https://stmicroelectronics.eightfold.ai/careers/job/563637171891598 · posted 2026-12-26
+- STMicroelectronics - Hardware and Software Design Intern - Lab Validation & Characterization Engineering (Santa Clara, CA) https://stmicroelectronics.eightfold.ai/careers/job/563637173723228 · posted 2026-12-26
+- STMicroelectronics - Product Validation AI Engineering Intern - Validation & Characterization Engineering (Edinburgh, UK) https://stmicroelectronics.eightfold.ai/careers/job/563637173820266 · posted 2026-12-26
+- STMicroelectronics - ML&AI for Image Defect search and management Intern - Advanced R&D (Edinburgh, UK) https://stmicroelectronics.eightfold.ai/careers/job/563637173843235 · posted 2026-12-26
+- STMicroelectronics - Software Algorithm Embedded Intern - Algorithm Development Engineering (Santa Clara, CA) https://stmicroelectronics.eightfold.ai/careers/job/563637173723238 · posted 2026-12-26
+- STMicroelectronics - Embedded Software Sensor Algorithm Intern - Algorithm Developer Engineer (Santa Clara, CA) https://stmicroelectronics.eightfold.ai/careers/job/563637173723240 · posted 2026-12-26
+- STMicroelectronics - Embedded Software Sensor Algorithm Intern - Algorithm Dev Engineer (Santa Clara, CA) https://stmicroelectronics.eightfold.ai/careers/job/563637173607734 · posted 2026-12-26
+- STMicroelectronics - Software Algorithm/Embedded Intern - Algorithm Developer Engineer (Santa Clara, CA) https://stmicroelectronics.eightfold.ai/careers/job/563637173723239 · posted 2026-12-26
+- Linde - Generative Artificial Intelligence & Machine Learning Intern (Tonawanda, NY) https://linde.csod.com/ux/ats/careersite/22/requisition/35599/application?c=linde · posted 2026-12-26
+- RevSpring - Software Co-op (Boston, MA) https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0798f66af0179905b7890010b&id=8a7885a8a1f5f45301a20a87aadf7526 · posted 2026-12-26
+- Americo Financial Life and Annuity - Software Development Intern (Kansas City, MO) https://americo.clearcompany.com/careers/jobs/6f5dc318-050b-f2ae-129e-8cfcfe2cd202/apply · posted 2026-12-26
+- NorthPoint Development - Software Engineer Intern (Kansas City, MO) https://northpoint.clearcompany.com/careers/jobs/8b425b51-f476-aba3-c98b-5010c0a61973/apply · posted 2026-12-26
+- STMicroelectronics - Digital Design Engineer - Ipsys, Digital Design Front-End (Edinburgh, UK) https://stmicroelectronics.eightfold.ai/careers/job/563637173821033 · posted 2026-12-26
+- Fulgent Therapeutics - Solutions/Software Analyst/Scientist/Engineer - Workflow (El Monte, CA) https://www.paycomonline.net/v4/ats/web.php/portal/e86d60edaf14f62bd0b3f719f912c645/jobs/423885 · posted 2026-09-23
+- TetraMem - Software Engineer 1 - Compiler & Runtime (San Jose, CA) https://tetramem.clearcompany.com/careers/jobs/2ac445de-b548-2ace-bb64-1a009f82507c/apply · posted 2026-12-26
+- Lumen Technologies - Software Engineer 2 (San Jose, CA) https://lumen.eightfold.ai/careers/job/1133917584274 · posted 2026-12-26
+- Lumen Technologies - Software Engineer 2 - AI-Native Development & Rapid Prototyping (Remote in USA) https://lumen.eightfold.ai/careers/job/1133917583857 · posted 2026-12-26
