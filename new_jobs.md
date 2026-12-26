@@ -8467,3 +8467,5 @@
 - Lynco Products - Full Stack Software Development Intern (Milan, IL) https://www.paycomonline.net/v4/ats/web.php/portal/979b5f715f14afb063c25e93d8751237/jobs/147363 · posted 2026-08-25
 - Central Arizona Project - Data Science Intern - Water Resources (Phoenix, AZ) https://www.governmentjobs.com/careers/capaz/jobs/5582298-0 · posted 2026-12-17
 - People, Technology and Processes - Web Developer / Graphics Design Specialist (New Mexico, Fort Cavazos, TX) https://www.paycomonline.net/v4/ats/web.php/portal/f22e334739b721bd200b05e79dc87de5/jobs/291103 · posted 2026-09-24
+- City of Mountain View - Information Technology Intern - GIS (Mountain View, CA) https://www.governmentjobs.com/careers/mountainview/jobs/5576983-0 · posted 2026-12-21
+- Isuzu North America Corporation - Automotive Diagnostic Software Engineer (Anaheim, CA) https://www.paycomonline.net/v4/ats/web.php/portal/f0c262ee53966c5db93987b5993685e6/jobs/280236 · posted 2026-07-30
