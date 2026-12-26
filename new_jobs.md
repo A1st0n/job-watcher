@@ -8460,3 +8460,8 @@
 - TetraMem - Software Engineer 1 - Compiler & Runtime (San Jose, CA) https://tetramem.clearcompany.com/careers/jobs/2ac445de-b548-2ace-bb64-1a009f82507c/apply · posted 2026-12-26
 - Lumen Technologies - Software Engineer 2 (San Jose, CA) https://lumen.eightfold.ai/careers/job/1133917584274 · posted 2026-12-26
 - Lumen Technologies - Software Engineer 2 - AI-Native Development & Rapid Prototyping (Remote in USA) https://lumen.eightfold.ai/careers/job/1133917583857 · posted 2026-12-26
+- Roto - Creative Developer Intern (Dublin, OH) https://www.paycomonline.net/v4/ats/web.php/portal/377a7509b27beb339c9f247923b149f0/jobs/141319 · posted 2026-11-24
+- Air Transport Services Group - Data Analytics AI Intern (Wilmington, OH) https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/19b24670-858f-4e9c-83fe-19af689cc30f/OpportunityDetail?opportunityId=6f64f19c-2fb4-48da-ab24-581fb0da5685 · posted 2026-12-26
+- Publishers Circulation Fulfillment - IT Intern - Software Development (Remote in USA) https://www.paycomonline.net/v4/ats/web.php/portal/e8325f5d37d043c6762058039b63b706/jobs/196470 · posted 2026-12-18
+- Lynco Products - Front End Developer Intern (Milan, IL) https://www.paycomonline.net/v4/ats/web.php/portal/979b5f715f14afb063c25e93d8751237/jobs/149460 · posted 2026-09-14
+- Lynco Products - Full Stack Software Development Intern (Milan, IL) https://www.paycomonline.net/v4/ats/web.php/portal/979b5f715f14afb063c25e93d8751237/jobs/147363 · posted 2026-08-25
