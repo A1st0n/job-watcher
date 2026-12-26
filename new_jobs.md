@@ -8265,3 +8265,11 @@
 - ATB Technologies - AI Agent & Data Quality Intern (Chesterfield, MO) https://recruiting.paylocity.com/Recruiting/Jobs/Details/4504169 · posted 2026-09-15
 - Leader Bank - AI & Automation Engineer (Arlington, MA) https://www.paycomonline.net/v4/ats/web.php/portal/2d0660f048d1577553c84da2e7e542e0/jobs/236917 · posted 2026-12-17
 - Atlas Oil - AI Projects Intern (Houston, TX) https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d095e5298a0195e9c0bc660000&id=8a78859ea2397f1201a289c610f81934 · posted 2026-12-26
+- Culper Technology - Software Engineer (Annapolis Junction, MD) https://ats.rippling.com/culpertechnology/jobs/26553180-3df3-4311-af38-b9d5044c95b6 · posted 2026-12-24
+- MIT Lincoln Laboratory - Electronics and Test Engineer - Electronics, Circuits & Test Engineer (Lexington, MA) https://careers.ll.mit.edu/job/Lexington-Assistant-Staff-12-Electronics,-Circuits-&-Test-Engineer-MA-02420/1453686000/?ats=successfactors · posted 2026-12-26
+- MIT Lincoln Laboratory - Software Engineer (Lexington, MA) https://careers.ll.mit.edu/job/Lexington-Software-Engineer-MA-02420/1451122700/?ats=successfactors · posted 2026-12-26
+- iManage - Applied AI Engineer (Chicago, IL) https://job-boards.greenhouse.io/imanage/jobs/4551677009 · posted 2026-12-15
+- Worldpac - Associate AI Engineer (Oak Brook, IL) https://worldpac.wd108.myworkdayjobs.com/worldpac_careers/job/Oakbrook-IL/Associate-AI-Engineer_R-0002820-1 · posted 2026-12-01
+- Lloyds Bank - Software Engineer New Grad (Halifax, UK) https://lbg.wd3.myworkdayjobs.com/Graduate_careers/job/Halifax/Software-Engineer-Graduate-Scheme--Halifax-_163376-1 · posted 2026-12-11
+- TSMC - AI Hardware Research Engineer (San Jose, CA) https://ro.careers.tsmc.com/job/San-Jose-Principal-Engineer,-AI-Hardware-Research-Engineer-(7870)-CA-95101/1366373766/?ats=successfactors · posted 2026-12-26
+- TSMC - AI Forward Deployed Engineer (Phoenix, AZ) https://ro.careers.tsmc.com/job/Phoenix-AI-Forward-Deployed-Engineer-AZ-85083/1367547866/?ats=successfactors · posted 2026-12-26
