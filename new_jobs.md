@@ -8373,3 +8373,36 @@
 - Huntington Ingalls Industries - Data Engineer Intern (Augusta, GA) https://jobs.hii-tsd.com/job/Augusta,-GA-Data-Engineer-(Skillbridge-Intern)-28499-Geor/1390994800/?ats=successfactors · posted 2026-12-26
 - Huntington Ingalls Industries - Associate Software Engineer (Columbia, MD) https://jobs.hii-tsd.com/job/Columbia,-MD-Software-Engineer,-Associate-(Engineer-Software-1)-31585-Mary/1460423800/?ats=successfactors · posted 2026-12-26
 - Forj Medical - Software Engineer 2 (St Paul, MN) https://jobs.dayforcehcm.com/en-US/minnetronix/candidateportal/jobs/1031 · posted 2026-12-15
+- QinetiQ - Software Engineering 6 Apprentice (Bristol, UK) https://careers.qinetiq.com/job/Bristol-Software-Engineering-Apprenticeship-Level-6-UKI-2027-Engl/1467742733/?ats=successfactors · posted 2026-12-26
+- QinetiQ - Embedded Software Engineer Apprentice (Malvern, UK) https://careers.qinetiq.com/job/Malvern-Embedded-Software-Engineering-Apprentice-(Level-6)-UKI-2027-Engl/1466755133/?ats=successfactors · posted 2026-12-26
+- QinetiQ - Software Engineer Apprentice - Level 6 (Malvern, UK) https://careers.qinetiq.com/job/Malvern-Software-Engineering-Apprentice-(Level-6)-Malvern-UKI-2027-Engl/1466758433/?ats=successfactors · posted 2026-12-26
+- QinetiQ - Software Engineering Apprentice (Portsmouth, UK) https://careers.qinetiq.com/job/Portsmouth-Software-Engineering-Apprenticeship-Level-6-UKI-2027-Engl/1466767833/?ats=successfactors · posted 2026-12-26
+- New York Power Authority - AI Engineer Intern (White Plains, NY) https://careers.nypa.gov/job/White-Plains-AI-Engineer-Intern-NY-10601/1448789900/?ats=successfactors · posted 2026-12-26
+- The Imagine Group - Software Development Intern (Shakopee, MN) https://recruiting.paylocity.com/Recruiting/Jobs/Details/4510538 · posted 2026-10-02
+- QinetiQ - Data Scientist Year in Industry Placement Intern (Malvern, UK) https://careers.qinetiq.com/job/Malvern-Data-Scientist-Year-in-Industry-Placement-Malvern-UKI-2027-Engl/1466766633/?ats=successfactors · posted 2026-12-26
+- QinetiQ - Software Engineering Intern (Malvern, UK) https://careers.qinetiq.com/job/Malvern-Sofware-Engineering-Year-In-Industry-Malvern-UKI-2027-Engl/1466759933/?ats=successfactors · posted 2026-12-26
+- QinetiQ - Software Engineering Year In Industry Placement Intern (Farnborough, UK) https://careers.qinetiq.com/job/Farnborough-Software-Engineering-Year-In-Industry-UKI-2027-Engl/1466750133/?ats=successfactors · posted 2026-12-26
+- QinetiQ - Data Scientist Apprentice (Farnborough, UK) https://careers.qinetiq.com/job/Farnborough-Data-Scientist-Apprentice-Level-6-UKI-2027-Engl/1464555433/?ats=successfactors · posted 2026-12-26
+- Selective Insurance - IT Data Engineering Intern (Charlotte, NC) https://selective.wd504.myworkdayjobs.com/selective_insurance_careers/job/Charlotte-NC/IT-Information-Management-Summer-Internship---Charlotte--NC--Hybrid-_JR100029 · posted 2026-12-17
+- Alstom - Data Science & AI Intern - Quality (St-Bruno-de-Montarville, QC, Canada) https://jobsearch.alstom.com/job/Saint-Bruno-Data-Science-&-AI-Quality-(Winter-2027)-QC/1459891033/?ats=successfactors · posted 2026-12-26
+- Sargent & Lundy - Software Engineer Intern - Summer 2027 (Chicago, IL) https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chicago-IL/Software-Engineer-Intern--Summer-2027-_JR-2026-25889 · posted 2026-12-21
+- Sargent & Lundy - AI & Automation Intern (Chicago, IL) https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chicago-IL/AI---Automation-Intern--Summer-2027-_JR-2026-25986 · posted 2026-12-21
+- E-gineering - Software Development Intern (Indianapolis, IN) https://job-boards.greenhouse.io/eginterns/jobs/8770427002 · posted 2026-12-01
+- Voith - Software Development & Digital Transformation Intern (Hawkesbury, ON, Canada) https://jobs.voith.com/job/Hawkesbury,-Ontario-(CA)-Software-Development-&-Digital-Transformation-InternStudent-ON/1468359133/?ats=successfactors · posted 2026-12-26
+- Rush University System for Health - Forward Deployed Engineer - AI & Healthcare Technology (Chicago, IL) https://rush.wd501.myworkdayjobs.com/JoinRush/job/Chicago-Triangle-Office-Building-TOB/Forward-Deployed-Engineer_27108-1 · posted 2026-12-18
+- Aero Simulation - Computer Systems Engineer - Maritime (Orlando, FL) https://recruiting.paylocity.com/Recruiting/Jobs/Details/4722176 · posted 2026-12-10
+- Aero Simulation - Computer Systems Engineer (Tampa, FL) https://recruiting.paylocity.com/Recruiting/Jobs/Details/3912274 · posted 2026-12-14
+- Aero Simulation - Systems Engineer - Maritime (Orlando, FL) https://recruiting.paylocity.com/Recruiting/Jobs/Details/4722001 · posted 2026-12-10
+- Aero Simulation - Software Engineer (Tampa, FL) https://recruiting.paylocity.com/Recruiting/Jobs/Details/4636107 · posted 2026-11-03
+- QinetiQ - Data Scientist Apprentice - UKI (Lincolnshire, UK) https://careers.qinetiq.com/job/Lincoln-Data-Scientist-Apprenticeship-Level-6-UKI-2027-Engl/1466763733/?ats=successfactors · posted 2026-12-26
+- QinetiQ - Graduate Embedded Software Engineer (Malvern, UK) https://careers.qinetiq.com/job/Malvern-Embedded-Software-Engineering-Graduate-UKI-2027-Engl/1466757733/?ats=successfactors · posted 2026-12-26
+- QinetiQ - Data Scientist Graduate (Malvern, UK, Farnborough, UK) https://careers.qinetiq.com/job/Farnborough-Data-Science-Graduate,-Farnborough-or-Malvern-UKI-2027-Engl/1466762933/?ats=successfactors · posted 2026-12-26
+- CACI - Graduate Software Engineer - National Security (Bristol, UK, Cheltenham, UK, Manchester, UK) https://jobs.dayforcehcm.com/en-GB/caciltd/CANDIDATEPORTAL/jobs/3317 · posted 2026-11-16
+- QinetiQ - Graduate Mission Systems Engineer (Malvern, UK, Lincolnshire, UK) https://careers.qinetiq.com/job/Malvern-Mission-Systems-Graduate-Malvern-or-Lincoln-UKI-2027-Engl/1466759733/?ats=successfactors · posted 2026-12-26
+- QinetiQ - Software Engineering Apprentice Level 6 (Farnborough, UK) https://careers.qinetiq.com/job/Farnborough-Software-Engineering-Apprenticeship-Level-6-UKI-2027-Engl/1466781533/?ats=successfactors · posted 2026-12-26
+- Constellium - Software Engineer Manufacturing Systems (Ravenswood, WV) https://jobs.constellium.com/job/Ravenswood-Software-Engineer-Manufacturing-Systems-WV-26164-0068/1376272033/?ats=successfactors · posted 2026-12-26
+- Auria - Software Developer (Colorado Springs, CO, Reston, VA) https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a78826058e20ec40158e56e507a02b2&id=8a78839ea2397fdc01a29afa9201675d · posted 2026-12-26
+- Auria - Junior Software Developer (Colorado Springs, CO, Reston, VA) https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a78826058e20ec40158e56e507a02b2&id=8a78839fa2397dff01a29e2dc0e438ef · posted 2026-12-26
+- Auria - UI/UX Developer (Colorado Springs, CO, Reston, VA) https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a78826058e20ec40158e56e507a02b2&id=8a78839fa2397dff01a29ae86b4e1682 · posted 2026-12-26
+- Colas - Business Intelligence Developer (Morristown, NJ) https://colas.jobs.hr.cloud.sap/job/TONAWANDA-Business-Intelligence-Developer-I-NY-14150/1379220557/?ats=successfactors · posted 2026-12-26
+- Millennial Software Solutions - Entry Level Full Stack Developer (Chantilly, VA) https://recruiting.paylocity.com/Recruiting/Jobs/Details/4507528 · posted 2026-11-18
