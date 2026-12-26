@@ -8465,3 +8465,5 @@
 - Publishers Circulation Fulfillment - IT Intern - Software Development (Remote in USA) https://www.paycomonline.net/v4/ats/web.php/portal/e8325f5d37d043c6762058039b63b706/jobs/196470 · posted 2026-12-18
 - Lynco Products - Front End Developer Intern (Milan, IL) https://www.paycomonline.net/v4/ats/web.php/portal/979b5f715f14afb063c25e93d8751237/jobs/149460 · posted 2026-09-14
 - Lynco Products - Full Stack Software Development Intern (Milan, IL) https://www.paycomonline.net/v4/ats/web.php/portal/979b5f715f14afb063c25e93d8751237/jobs/147363 · posted 2026-08-25
+- Central Arizona Project - Data Science Intern - Water Resources (Phoenix, AZ) https://www.governmentjobs.com/careers/capaz/jobs/5582298-0 · posted 2026-12-17
+- People, Technology and Processes - Web Developer / Graphics Design Specialist (New Mexico, Fort Cavazos, TX) https://www.paycomonline.net/v4/ats/web.php/portal/f22e334739b721bd200b05e79dc87de5/jobs/291103 · posted 2026-09-24
