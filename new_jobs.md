@@ -8406,3 +8406,10 @@
 - Auria - UI/UX Developer (Colorado Springs, CO, Reston, VA) https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a78826058e20ec40158e56e507a02b2&id=8a78839fa2397dff01a29ae86b4e1682 · posted 2026-12-26
 - Colas - Business Intelligence Developer (Morristown, NJ) https://colas.jobs.hr.cloud.sap/job/TONAWANDA-Business-Intelligence-Developer-I-NY-14150/1379220557/?ats=successfactors · posted 2026-12-26
 - Millennial Software Solutions - Entry Level Full Stack Developer (Chantilly, VA) https://recruiting.paylocity.com/Recruiting/Jobs/Details/4507528 · posted 2026-11-18
+- imec - Test Engineer for Superconducting Electronics (Kissimmee, FL) https://imec.csod.com/ux/ats/careersite/29/requisition/9934/application?c=imec · posted 2026-12-26
+- Teradyne - Automated Test Applications Engineer - Software Development, System Design & Integration (North Reading, MA) https://jobs.teradyne.com/Teradyne/job/North-Reading-Automated-Test-Applications-Engineer-(SW-Dev_,-System-Design-&-Integration-North-Reading,-MA)-MA/1437994700/?ats=successfactors · posted 2026-12-26
+- State of South Carolina - IT Web Developer and Support Specialist (South Carolina) https://www.governmentjobs.com/careers/sc/jobs/5558464-0 · posted 2026-11-23
+- Red Cat Holdings - Junior Autonomy and Applied AI Software Engineer (Fort Pierce, FL) https://www.paycomonline.net/v4/ats/web.php/portal/df82f4fec533913ce59d380dc7829351/jobs/441464 · posted 2026-12-16
+- Rocketdyne - Associate Electrical Test Systems Engineer (Mason, OH) https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2e2e53cb-a46b-4af4-8de5-702135f719fe&jobId=66057892_1&requisitionId=66057892_1 · posted 2026-12-26
+- Identity Digital - Software Engineer 1 (Bellevue, WA) https://identitydigital.clearcompany.com/careers/jobs/b410da75-22f3-5baa-5886-bd988ddfcf82/apply · posted 2026-12-26
+- Donald Danforth Plant Science Center - Data Scientist 1 - Research Software Developer (St. Louis, MO) https://www.paycomonline.net/v4/ats/web.php/portal/0386834d209cd1ea462a147f53a126ff/jobs/441996 · posted 2026-12-21
