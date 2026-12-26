@@ -8413,3 +8413,32 @@
 - Rocketdyne - Associate Electrical Test Systems Engineer (Mason, OH) https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2e2e53cb-a46b-4af4-8de5-702135f719fe&jobId=66057892_1&requisitionId=66057892_1 · posted 2026-12-26
 - Identity Digital - Software Engineer 1 (Bellevue, WA) https://identitydigital.clearcompany.com/careers/jobs/b410da75-22f3-5baa-5886-bd988ddfcf82/apply · posted 2026-12-26
 - Donald Danforth Plant Science Center - Data Scientist 1 - Research Software Developer (St. Louis, MO) https://www.paycomonline.net/v4/ats/web.php/portal/0386834d209cd1ea462a147f53a126ff/jobs/441996 · posted 2026-12-21
+- Teradyne - AI Engineer Intern (North Reading, MA) https://jobs.teradyne.com/Teradyne/job/North-Reading-AI-Engineering-Intern,-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1455140800/?ats=successfactors · posted 2026-12-26
+- Teradyne - Test Engineer Co-op (North Reading, MA) https://jobs.teradyne.com/Teradyne/job/North-Reading-Test-Engineering-Co-Op,-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1454985300/?ats=successfactors · posted 2026-12-26
+- Electronic Theatre Controls (ETC) - Software Engineer Intern (Middleton, WI) https://etcconnect.clearcompany.com/careers/jobs/536234b0-0ab5-1521-21b7-1836e5ae3bd0/apply · posted 2026-12-26
+- Mitsubishi Electric Research Laboratories - Physical AI for Dexterous, Contact-Rich Humanoid Manipulation Intern (Cambridge, MA) https://merl.clearcompany.com/careers/jobs/3772111d-be87-1494-0baf-8035fef8d0f9/apply · posted 2026-12-26
+- Mitsubishi Electric Research Laboratories - Multimodal Embodied AI Intern (Cambridge, MA) https://merl.clearcompany.com/careers/jobs/4a823b25-a8e4-e763-b6c1-6d364b132f24/apply · posted 2026-12-26
+- Mitsubishi Electric Research Laboratories - Physical AI Reasoning Intern (Cambridge, MA) https://merl.clearcompany.com/careers/jobs/6318615a-25da-f43d-5231-0222d2f4a456/apply · posted 2026-12-26
+- Mitsubishi Electric Research Laboratories - Neuromorphic Computing for Future AI Intern (Cambridge, MA) https://merl.clearcompany.com/careers/jobs/8850695f-c510-e592-9f89-88dc9896f798/apply · posted 2026-12-26
+- Mitsubishi Electric Research Laboratories - Scientific Machine Learning for PDE Surrogate Modeling Intern (Cambridge, MA) https://merl.clearcompany.com/careers/jobs/9806ab8c-3b04-4073-0708-0f44031d5c5e/apply · posted 2026-12-26
+- Mitsubishi Electric Research Laboratories - Research Intern - AI-Aided Fluid Modeling and Engineering Design (Cambridge, MA) https://merl.clearcompany.com/careers/jobs/a2ed2f14-0568-977d-c95c-24fbd4c8b348/apply · posted 2026-12-26
+- Mitsubishi Electric Research Laboratories - Embodied AI & Humanoid Robotics Intern (Cambridge, MA) https://merl.clearcompany.com/careers/jobs/e620640e-7cf0-5449-b4b3-b5b90dbadbd9/apply · posted 2026-12-26
+- Farm Bureau Financial Services - Information Technology Intern (West Des Moines, IA) https://fbfs.csod.com/ux/ats/careersite/1/requisition/6816/application?c=fbfs · posted 2026-12-26
+- Farm Bureau Financial Services - Information Technology Intern - Data Management (West Des Moines, IA) https://fbfs.csod.com/ux/ats/careersite/1/requisition/6827/application?c=fbfs · posted 2026-12-26
+- Edible Brands - Software Engineer Intern (Sandy Springs, GA) https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3496665c-85f2-452a-8263-0aeb92099601&jobId=9205768640844_66&requisitionId=9205768640844_66 · posted 2026-12-26
+- Greater New York Mutual Insurance Company - Data Science Intern - Summer 2027 (NYC) https://www.paycomonline.net/v4/ats/web.php/portal/d25120971391831ba4315c705aa7abf1/jobs/424575 · posted 2026-10-09
+- Linde - AI/Digital Intern (Tonawanda, NY) https://linde.csod.com/ux/ats/careersite/23/requisition/33618/application?c=linde · posted 2026-12-26
+- Chartway Credit Union - Data Engineering Intern (Virginia Beach, VA) https://chartway.csod.com/ux/ats/careersite/8/requisition/2368/application?c=chartway · posted 2026-12-26
+- Greystar Worldwide - Data Engineering Intern (Michigan) https://greystar.wd1.myworkdayjobs.com/Campus/job/Remote-Michigan-Remote-Michigan-MI/Data-Engineering-Intern_R0200240 · posted 2026-09-14
+- Chartway Credit Union - Core Developer Intern - Core Developer (Virginia Beach, VA) https://chartway.csod.com/ux/ats/careersite/8/requisition/2372/application?c=chartway · posted 2026-12-26
+- Trench Group - AI & ML Developer Intern (Scarborough, ON, Canada) https://trench.csod.com/ux/ats/careersite/1/requisition/1720/application?c=trench · posted 2026-12-26
+- Trench Group - Artificial Intelligence & Machine Learning Intern - Applied Sciences (Scarborough, ON, Canada) https://trench.csod.com/ux/ats/careersite/1/requisition/1723/application?c=trench · posted 2026-12-26
+- Trench Group - AI & Robotics Intern (Scarborough, ON, Canada) https://trench.csod.com/ux/ats/careersite/1/requisition/1722/application?c=trench · posted 2026-12-26
+- Trench Group - AI & ML Intern (Scarborough, ON, Canada) https://trench.csod.com/ux/ats/careersite/1/requisition/1759/application?c=trench · posted 2026-12-26
+- FEG Investment Advisors - Software Engineer Intern (Cincinnati, OH) https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c666139348016635c302d84cc9&id=8a7885a8a1f5f45301a2330ca75402ea · posted 2026-12-26
+- MedPro Group - Application Developer Intern (Fort Wayne, IN) https://medprou.csod.com/ux/ats/careersite/5/requisition/2184/application?c=medprou · posted 2026-12-26
+- Design Ready Controls - Software Developer Intern (Brooklyn Park, MN) https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c67036b68d0170796f73392245&id=8a78859fa2397f4601a2898623013715 · posted 2026-12-26
+- Beemac Logistics - Automation Developer (Beaver, PA) https://beemaclogistics.clearcompany.com/careers/jobs/faf8b28a-d6e7-8b9f-7346-815a8356e5c2/apply · posted 2026-12-17
+- United Wheels - Junior Data Engineer (Miamisburg, OH) https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c68ab5129a018afbd77ef02487&id=8a78839ea2397fdc01a2514c840d1981 · posted 2026-12-26
+- Metropolitan Council - Associate Data Engineer (Minneapolis, MN) https://www.governmentjobs.com/careers/metrocouncil/jobs/5577248-0 · posted 2026-12-21
+- Maverick Power - Junior Software Developer - Research and Development (Plano, TX) https://maverickpwr.clearcompany.com/careers/jobs/3f3e4e71-0ad2-6320-60e6-8cef4d2c4a6d/apply · posted 2026-11-04
