@@ -8472,3 +8472,5 @@
 - Advanced Assembly Products - AI & Automation Engineer Intern (Van Buren Twp, MI) https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d094b427e80194b8fbcc3700f9&id=8a78879e9fd3ba5c019fd7b302796812 · posted 2026-12-26
 - Fishbeck - Data Science and AI/Machine Learning Intern (Grand Rapids, MI) https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882675847984a01586a96a318115f&id=8a7887a8a0abfc8001a0b5c434900421 · posted 2026-12-26
 - Brewer Science - Data Scientist 1, 2, Or 3 (Rolla, MO) https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8acda110429450380142bb4441fe1efd&id=8a78839fa2397dff01a264f6738f1cb7 · posted 2026-12-26
+- Cuyahoga Community College - Computer Science Intern (Parma, OH) https://tri-c.csod.com/ux/ats/careersite/10/requisition/6488/application?c=tri-c · posted 2026-12-26
+- ACS Technologies - Software Engineer Intern (Florence, SC, South Carolina, Greenville, SC) https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882605a4a9832015a4dfb52683116&id=8a7882325a6efe9e015a7095cdf75ca3 · posted 2026-12-26
