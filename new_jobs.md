@@ -8474,3 +8474,9 @@
 - Brewer Science - Data Scientist 1, 2, Or 3 (Rolla, MO) https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8acda110429450380142bb4441fe1efd&id=8a78839fa2397dff01a264f6738f1cb7 · posted 2026-12-26
 - Cuyahoga Community College - Computer Science Intern (Parma, OH) https://tri-c.csod.com/ux/ats/careersite/10/requisition/6488/application?c=tri-c · posted 2026-12-26
 - ACS Technologies - Software Engineer Intern (Florence, SC, South Carolina, Greenville, SC) https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882605a4a9832015a4dfb52683116&id=8a7882325a6efe9e015a7095cdf75ca3 · posted 2026-12-26
+- Data Device Corporation - Software Engineer Intern - Software (Poway, CA) https://ddc.clearcompany.com/careers/jobs/2606ccbc-c0a9-ce82-412b-e04d093880a0/apply · posted 2026-12-27
+- Kentucky Personnel Cabinet - Team Kentucky Internship Program - Public Protection, Office of Information Technology (Frankfort, KY) https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82827/application?c=kypersonnelcabinet · posted 2026-12-26
+- OpenBots - Junior AI Engineer (Sunrise, FL) https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d08d19fedb018d6c4443033b30&id=8a7887a8a1f5f44e01a2079a7ebc0454 · posted 2026-12-27
+- BOOST LLC - Software Developer (Maryland) https://boostllc.clearcompany.com/careers/jobs/1f8c27da-1c22-c5da-012c-4b94699166dd/apply · posted 2026-12-27
+- RealCold - Associate Integration Developer (Polk City, FL) https://realcold.clearcompany.com/careers/jobs/52c6ba14-3073-ca74-d326-12c87a355161/apply · posted 2026-11-02
+- Mobility Ideal Health - Software Engineer 1 (Edison, NJ) https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c68dce8d76018dd6f5b0950d78&id=8a7885a89447f94d019450e44ad12073 · posted 2026-12-26
