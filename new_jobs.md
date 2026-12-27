@@ -8487,3 +8487,5 @@
 - American Industrial Transport - Software Development & Quality Assurance Intern (St Charles, MO) https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6509ee70-a027-4564-8c52-a940ca8d35b3&jobId=9200897864420_160&requisitionId=9200897864420_160 · posted 2026-12-27
 - Bask Health - Junior Backend Engineer - Platform (Remote in USA) https://apply.workable.com/bask-health-1/j/1A2C5E6D86/apply · posted 2026-11-11
 - Bask Health - Junior Backend Engineer (Remote in USA) https://apply.workable.com/bask-health-1/j/007CBE9F1D/apply · posted 2026-11-11
+- FedWriters - Data Engineer (Arlington County, Arlington, VA) https://job-boards.greenhouse.io/fedwritersinc/jobs/4568478009 · posted 2026-12-24
+- Bask Health - Junior Full Stack Engineer - Merchant Tools (Remote in USA) https://apply.workable.com/bask-health-1/j/A48E0F40EA/apply · posted 2026-11-11
