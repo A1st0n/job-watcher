@@ -8480,3 +8480,5 @@
 - BOOST LLC - Software Developer (Maryland) https://boostllc.clearcompany.com/careers/jobs/1f8c27da-1c22-c5da-012c-4b94699166dd/apply · posted 2026-12-27
 - RealCold - Associate Integration Developer (Polk City, FL) https://realcold.clearcompany.com/careers/jobs/52c6ba14-3073-ca74-d326-12c87a355161/apply · posted 2026-11-02
 - Mobility Ideal Health - Software Engineer 1 (Edison, NJ) https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c68dce8d76018dd6f5b0950d78&id=8a7885a89447f94d019450e44ad12073 · posted 2026-12-26
+- Spotlight - Software Development Intern (Kansas City, MO) https://careers.spotlightar.com/jobs/751591-software-development-intern?ats=teamtailor · posted 2026-12-02
+- Numberly - Forward Deployed Engineer - AI & Data Analyst (Paris, France, Brooklyn, NY) https://joinus.numberly.com/jobs/8228011-forward-deployed-engineer-ai-data-analyst-vie-new-york?ats=teamtailor · posted 2026-08-17
