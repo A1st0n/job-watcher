@@ -8484,3 +8484,6 @@
 - Numberly - Forward Deployed Engineer - AI & Data Analyst (Paris, France, Brooklyn, NY) https://joinus.numberly.com/jobs/8228011-forward-deployed-engineer-ai-data-analyst-vie-new-york?ats=teamtailor · posted 2026-08-17
 - CLEAR - Conversational AI & Member Experience Intern (NYC) https://job-boards.greenhouse.io/clear/jobs/8507036 · posted 2026-12-27
 - ENGIE - AI Governance & Agent Development Intern (Houston, TX) https://jobs.engie.com/job/HOUSTON-Intern-AI-Governance-&-Agent-Development-TX-77056/1378548655/?ats=successfactors · posted 2026-12-26
+- American Industrial Transport - Software Development & Quality Assurance Intern (St Charles, MO) https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6509ee70-a027-4564-8c52-a940ca8d35b3&jobId=9200897864420_160&requisitionId=9200897864420_160 · posted 2026-12-27
+- Bask Health - Junior Backend Engineer - Platform (Remote in USA) https://apply.workable.com/bask-health-1/j/1A2C5E6D86/apply · posted 2026-11-11
+- Bask Health - Junior Backend Engineer (Remote in USA) https://apply.workable.com/bask-health-1/j/007CBE9F1D/apply · posted 2026-11-11
