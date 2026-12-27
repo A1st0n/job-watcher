@@ -8483,3 +8483,4 @@
 - Spotlight - Software Development Intern (Kansas City, MO) https://careers.spotlightar.com/jobs/751591-software-development-intern?ats=teamtailor · posted 2026-12-02
 - Numberly - Forward Deployed Engineer - AI & Data Analyst (Paris, France, Brooklyn, NY) https://joinus.numberly.com/jobs/8228011-forward-deployed-engineer-ai-data-analyst-vie-new-york?ats=teamtailor · posted 2026-08-17
 - CLEAR - Conversational AI & Member Experience Intern (NYC) https://job-boards.greenhouse.io/clear/jobs/8507036 · posted 2026-12-27
+- ENGIE - AI Governance & Agent Development Intern (Houston, TX) https://jobs.engie.com/job/HOUSTON-Intern-AI-Governance-&-Agent-Development-TX-77056/1378548655/?ats=successfactors · posted 2026-12-26
