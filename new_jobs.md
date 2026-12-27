@@ -8489,3 +8489,4 @@
 - Bask Health - Junior Backend Engineer (Remote in USA) https://apply.workable.com/bask-health-1/j/007CBE9F1D/apply · posted 2026-11-11
 - FedWriters - Data Engineer (Arlington County, Arlington, VA) https://job-boards.greenhouse.io/fedwritersinc/jobs/4568478009 · posted 2026-12-24
 - Bask Health - Junior Full Stack Engineer - Merchant Tools (Remote in USA) https://apply.workable.com/bask-health-1/j/A48E0F40EA/apply · posted 2026-11-11
+- Lockheed Martin - Software Engineer Early Career - Space (Sunnyvale, CA) https://lockheedmartin.eightfold.ai/careers/job/996477505006 · posted 2026-12-27
