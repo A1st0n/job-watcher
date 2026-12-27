@@ -8490,3 +8490,4 @@
 - FedWriters - Data Engineer (Arlington County, Arlington, VA) https://job-boards.greenhouse.io/fedwritersinc/jobs/4568478009 · posted 2026-12-24
 - Bask Health - Junior Full Stack Engineer - Merchant Tools (Remote in USA) https://apply.workable.com/bask-health-1/j/A48E0F40EA/apply · posted 2026-11-11
 - Lockheed Martin - Software Engineer Early Career - Space (Sunnyvale, CA) https://lockheedmartin.eightfold.ai/careers/job/996477505006 · posted 2026-12-27
+- Pioneering Evolution - Junior Software Engineer - .NET/Angular (Arlington County, Arlington, VA) https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6a353f7f-f18f-48ad-ac9e-c2ba710d511c&jobId=9201656471906_1&requisitionId=9201656471906_1 · posted 2026-12-27
