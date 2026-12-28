@@ -8579,3 +8579,9 @@
 - Fiery - Software Engineer - Color, RIP & Imaging (Fremont, CA) https://fiery.jobs.hr.cloud.sap/job/Fremont-Software-Engineer,-Color,-RIP-&-Imaging-CA-94555/1444833500/?ats=successfactors · posted 2026-12-28
 - Southern Glazer's Wine & Spirits - NextGen OneTech Program - AI & Data (Miami, FL) https://recruiting.southernglazers.com/job/Miramar-2027-NextGen-OneTech-Program-AI-&-Data-FL-33027/1452700000/?ats=successfactors · posted 2026-12-28
 - Oak Ridge National Laboratory - R&D Associate - Robotics and Navigation (Oak Ridge, TN) https://jobs.ornl.gov/job/Oak-Ridge-R&D-Associate-Robotics-and-Navigation-TN-37830/1448572100/?ats=successfactors · posted 2026-12-28
+- Codal - Full Stack Software Engineer Intern (Chicago, IL) http://codal.jobs/?gh_jid=5520773008 · posted 2026-12-28
+- Boston Children's Hospital - AI + Healthcare Intern - COACH College Program (Boston, MA) https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767854 · posted 2026-12-28
+- Boston Children's Hospital - Machine Learning in Brain Image Analysis Intern - COACH College (Boston, MA) https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767774 · posted 2026-12-28
+- Boston Children's Hospital - Software Engineer Intern (Boston, MA) https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3777762 · posted 2026-12-28
+- AAA Northeast - Google Dialogflow Developer 1 (Providence, RI) https://aaanortheast.pinpointhq.com/en/postings/6487a980-4b9c-4b35-96f7-e8c3c0194162?ats=pinpointhq · posted 2026-11-17
+- United Airlines - Junior Full Stack Developer (Chicago, IL) https://careers.united.com/us/en/job/WHQ00027118 · posted 2026-12-28
