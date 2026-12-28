@@ -8492,3 +8492,10 @@
 - Lockheed Martin - Software Engineer Early Career - Space (Sunnyvale, CA) https://lockheedmartin.eightfold.ai/careers/job/996477505006 · posted 2026-12-27
 - Pioneering Evolution - Junior Software Engineer - .NET/Angular (Arlington County, Arlington, VA) https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6a353f7f-f18f-48ad-ac9e-c2ba710d511c&jobId=9201656471906_1&requisitionId=9201656471906_1 · posted 2026-12-27
 - Plymouth Rock Assurance - Data Science Intern (Boston, MA) https://myjobs.adp.com/plymouthrock/cx/job-details?reqId=5001245042200 · posted 2026-12-27
+- RouteOne - Software Engineer Intern - Java (Farmington Hills, MI) https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171129228_1&requisitionId=9203171129228_1 · posted 2026-12-27
+- RouteOne - Software Engineer Intern (Farmington Hills, MI) https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171126782_1&requisitionId=9203171126782_1 · posted 2026-12-27
+- TransTech Group - Business Data Analyst Intern - AI & Fabric (Chagrin Falls, OH) https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=97125276-4780-4e11-a423-c8307f114837&jobId=9201079967281_1&requisitionId=9201079967281_1 · posted 2026-12-27
+- Simmonds Precision Products - Software Engineer Co-op (Vergennes, VT) https://myjobs.adp.com/simmondsprecision/cx/job-details?reqId=5001234587406 · posted 2026-12-27
+- Boston Public Health Commission - AI Engineer Intern (Boston, MA) https://myjobs.adp.com/bphccareers/cx/job-details?reqId=5001241313006 · posted 2026-12-27
+- Toyota Automated Logistics - Software Developer (Noblesville, IN) https://myjobs.adp.com/talcareers/cx/job-details?reqId=5001218303500 · posted 2026-12-27
+- Advantest - AI Automation/Applications Engineer - EDA to ATE Conversion (San Jose, CA) https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001224596200 · posted 2026-12-27
