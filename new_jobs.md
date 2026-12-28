@@ -8525,3 +8525,4 @@
 - Meow - Software Engineer (NYC) https://jobs.ashbyhq.com/meow/277055dc-d55f-4afd-93df-ac2b659fcec8/application?embed=true · posted 2026-12-28
 - New Eagle - Hardware Test Engineer (Ann Arbor, MI) https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e7b68190-d64b-4649-81ca-3ffb914ba1fe&jobId=619419298_1&requisitionId=619419298_1 · posted 2026-12-28
 - Intel - AI Software Engineering Summer Intern (US, Arizona, Phoenix) https://intel.wd1.myworkdayjobs.com/External/job/US-Arizona-Phoenix/AI-Software-Engineering-Summer-Intern_JR0288283 · posted 2026-12-28
+- Symbotic - New Grad- Software Engineer, Platform (USA Wilmington,  MA - HQ) https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer---Platform_R8826 · posted 2026-12-28
