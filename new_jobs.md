@@ -8503,3 +8503,4 @@
 - Phoenix Group - Junior HR AI Solutions Engineer (London, UK, Edinburgh, UK, Birmingham, UK) https://fa-enor-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21580 · posted 2026-12-28
 - Nvidia - Enterprise Software Test Development Engineer (RDSS Intern) (Taiwan, Taipei) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Taiwan-Taipei/Enterprise-Software-Test-Development-Engineer--RDSS-Intern-_JR2032342 · posted 2026-12-28
 - PayPal - Software Engineer Intern (Shanghai, China) https://paypal.wd1.myworkdayjobs.com/jobs/job/Shanghai-China/Software-Engineer-Intern_R0138873 · posted 2026-12-28
+- Amazon - Graduate Solutions Architect, EMEA Cloud Sales Center Technology (Milan, Lombardy, ITA) https://www.amazon.jobs/en/jobs/10636376/graduate-solutions-architect-emea-cloud-sales-center-technology · posted 2026-12-23
