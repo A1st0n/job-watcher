@@ -8520,3 +8520,7 @@
 - DigiFlight - Software Engineer L1 (Fort Meade, MD) https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=244a96b2-61cf-4805-839d-558c7cbe4e3c&jobId=9200978944902_1&requisitionId=9200978944902_1 · posted 2026-12-28
 - KiddeFenwal - Embedded Software Engineering Co-op Intern (Ashland, MA) https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9c811143-29d4-4b53-a728-29426c33870e&jobId=9207647236822_44&requisitionId=9207647236822_44 · posted 2026-12-28
 - IBM - Research Scientist - AI foundations (Cambridge, MA) https://careers.ibm.com/en_US/careers/JobDetail?jobId=142303 · posted 2026-12-28
+- CareSource - 2027 Summer Internship - IT Encounter modernization and Automation (Remote in USA) https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---IT-Encounter-modernization-and-Automation_R14786 · posted 2026-12-28
+- Xylem - AI and Automation Solutions Analyst - Entry Level (Clackamas County, OR, Vancouver, BC, Canada) https://xylem.wd5.myworkdayjobs.com/en-US/xylem-careers/job/Clackamas/AI-and-Automation-Solutions-Analyst---Entry-Level_R52250 · posted 2026-12-28
+- Meow - Software Engineer (NYC) https://jobs.ashbyhq.com/meow/277055dc-d55f-4afd-93df-ac2b659fcec8/application?embed=true · posted 2026-12-28
+- New Eagle - Hardware Test Engineer (Ann Arbor, MI) https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e7b68190-d64b-4649-81ca-3ffb914ba1fe&jobId=619419298_1&requisitionId=619419298_1 · posted 2026-12-28
