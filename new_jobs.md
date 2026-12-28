@@ -8518,3 +8518,5 @@
 - Blackstone - Data Science Summer Analyst (NYC) https://blackstone.wd1.myworkdayjobs.com/zh-CN/Blackstone_Campus_Careers/job/New-York/XMLNAME-2027-Data-Science-Summer-Analyst_44862 · posted 2026-08-21
 - Blackstone - Investment Data Science Summer Analyst Intern (NYC) https://blackstone.wd1.myworkdayjobs.com/Blackstone_Campus_Careers/job/New-York/XMLNAME-2028-Blackstone-Investment-Data-Science-Summer-Analyst_46788 · posted 2026-12-28
 - DigiFlight - Software Engineer L1 (Fort Meade, MD) https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=244a96b2-61cf-4805-839d-558c7cbe4e3c&jobId=9200978944902_1&requisitionId=9200978944902_1 · posted 2026-12-28
+- KiddeFenwal - Embedded Software Engineering Co-op Intern (Ashland, MA) https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9c811143-29d4-4b53-a728-29426c33870e&jobId=9207647236822_44&requisitionId=9207647236822_44 · posted 2026-12-28
+- IBM - Research Scientist - AI foundations (Cambridge, MA) https://careers.ibm.com/en_US/careers/JobDetail?jobId=142303 · posted 2026-12-28
