@@ -8554,3 +8554,28 @@
 - Keurig Dr Pepper - Mobile App Development Co-op - Mobile App Development, Information Technology (Burlington, MA) https://kdrp.eightfold.ai/careers/job/1305713747044 · posted 2026-12-28
 - Keurig Dr Pepper - Platform Integrations/eCommerce Co-op - Platform Integrations/eCommerce, Engineering/Technology (Burlington, MA) https://kdrp.eightfold.ai/careers/job/1305713746420 · posted 2026-12-28
 - Gallo - Geospatial Data Science Intern (Modesto, CA) https://careers.gallo.com/job/Modesto-Geospatial-Data-Science-Internship-2027-CA-95354/1426872900/?ats=successfactors · posted 2026-12-28
+- Cypherpunk - Software Engineer Intern (NYC) https://jobs.ashbyhq.com/cypherpunk/79b9582a-87bb-4540-86b9-06d2b4f30df5/application?embed=true · posted 2026-12-10
+- Murata Americas - Test Engineering Software Development Intern (Nashua, NH) https://jobs.murata.com/pSemi/job/Nashua-Intern,-Test-Engineering-Software-Development-NH-03060/1459235800/?ats=successfactors · posted 2026-12-28
+- IBM - Hardware Developer Intern (Tucson, AZ) https://careers.ibm.com/en_US/careers/JobDetail?jobId=130928 · posted 2026-12-28
+- J. Wagner - Analytics and AI Intern (Plymouth, MN) https://careers.wagner-group.com/Wagner_Spray_Tech_Corp/job/Plymouth-Analytics-and-AI-Intern-MN-55447/1467977933/?ats=successfactors · posted 2026-12-28
+- Oak Ridge National Laboratory - Postdoctoral Research Associate Intern - AI for Lab Operations (Oak Ridge, TN) https://jobs.ornl.gov/job/Oak-Ridge-Postdoctoral-Research-Associate-AI-for-Lab-Operations-TN-37830/1446358200/?ats=successfactors · posted 2026-12-28
+- Our National Conversation - Software Development Intern (LA) https://jobs.smartrecruiters.com/OurNationalConversation/744000169149440 · posted 2026-12-28
+- Beli - Data Science Intern (NYC) https://jobs.ashbyhq.com/beli/25876312-d48f-4464-bf22-3080b0ed9187/application?embed=true · posted 2026-12-24
+- Beli - Software Engineer Intern (NYC) https://jobs.ashbyhq.com/beli/6650a9e5-30e8-4742-979c-7bc3efe0845b/application?embed=true · posted 2026-12-24
+- Leonardo DRS - Test Engineer 1 New Grad (Danbury, CT) https://careers.leonardodrs.com/job/Danbury-Test-Engineer-I-2027-New-Grad-Opportunity-CT-06810-8147/1458454500/?ats=successfactors · posted 2026-12-28
+- Leonardo DRS - Software Engineer 1/2 - Radar Software (Germantown, MD) https://careers.leonardodrs.com/job/Germantown-Software-Engineer-III-Radar-Software-MD-20876/1439248800/?ats=successfactors · posted 2026-12-28
+- IMP Group - IT Systems Developer/Analyst (Halifax Regional Municipality, NS, Canada) https://careers.impgroup.com/Aerospace/job/Halifax-IT-Systems-DeveloperAnalyst-Nova/607301017/?ats=successfactors · posted 2026-12-28
+- MTSI - Software Engineer (Annapolis Junction, MD) https://mtsi-va.eightfold.ai/careers/job/1133916401127 · posted 2026-12-28
+- Vodafone - Level 6 Software Engineer Apprentice (London, UK, Newbury, UK) https://vodafone.eightfold.ai/careers/job/563018698591567 · posted 2026-12-28
+- Microsoft - Software Engineer (Redmond, WA) https://apply.careers.microsoft.com/careers/job/1970393557159027 · posted 2026-12-28
+- UK Civil Aviation Authority - Graduate Software Engineer (Gatwick, UK) https://careers.caa.co.uk/job/Gatwick-Graduate-Software-Engineering/1465200533/?ats=successfactors · posted 2026-12-28
+- Infineon Technologies - Graduate Unit Test Engineer (Leominster, MA) https://infineon.eightfold.ai/careers/job/563808971993995 · posted 2026-12-28
+- Infineon Technologies - Graduate Radiation Test Engineer (Leominster, MA) https://infineon.eightfold.ai/careers/job/563808972103694 · posted 2026-12-28
+- Texas Health and Human Services - Quality Assurance Specialist (Austin, TX) https://careers.hhs.texas.gov/dshsjobs/job/AUSTIN-Quality-Assurance-Specialist-TX-78756/1460546100/?ats=successfactors · posted 2026-12-28
+- Newtson Industries - Founding Software Engineer (SF) https://jobs.ashbyhq.com/newtson/831eded6-d4f6-4e18-ae3c-d98cc0ca28d6/application?embed=true · posted 2026-12-11
+- L3Harris Technologies - Associate Systems Engineer (Carlsbad, CA) https://jobs.l3harris.com/job/Carlsbad-Associate,-Systems-Engineer-CA-92009/1449623600/?ats=successfactors · posted 2026-11-10
+- Crown Equipment Corporation - Electronic Test Engineer (New Bremen, OH) https://us-careers.crown.com/job/New-Bremen-Electronic-Test-Engineer-OH-45869/1460782400/?ats=successfactors · posted 2026-12-28
+- Fiery - Software Engineer (Fremont, CA) https://fiery.jobs.hr.cloud.sap/job/Fremont-Software-Engineer-CA-94555/1442582300/?ats=successfactors · posted 2026-12-28
+- Fiery - Software Engineer - Color, RIP & Imaging (Fremont, CA) https://fiery.jobs.hr.cloud.sap/job/Fremont-Software-Engineer,-Color,-RIP-&-Imaging-CA-94555/1444833500/?ats=successfactors · posted 2026-12-28
+- Southern Glazer's Wine & Spirits - NextGen OneTech Program - AI & Data (Miami, FL) https://recruiting.southernglazers.com/job/Miramar-2027-NextGen-OneTech-Program-AI-&-Data-FL-33027/1452700000/?ats=successfactors · posted 2026-12-28
+- Oak Ridge National Laboratory - R&D Associate - Robotics and Navigation (Oak Ridge, TN) https://jobs.ornl.gov/job/Oak-Ridge-R&D-Associate-Robotics-and-Navigation-TN-37830/1448572100/?ats=successfactors · posted 2026-12-28
