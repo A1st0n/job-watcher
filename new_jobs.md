@@ -8502,3 +8502,4 @@
 - Milwaukee Bucks - Digital Platforms Developer Intern (Milwaukee, WI) https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&jobId=9201893806172_38&requisitionId=9201893806172_38 · posted 2026-12-28
 - Phoenix Group - Junior HR AI Solutions Engineer (London, UK, Edinburgh, UK, Birmingham, UK) https://fa-enor-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21580 · posted 2026-12-28
 - Nvidia - Enterprise Software Test Development Engineer (RDSS Intern) (Taiwan, Taipei) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Taiwan-Taipei/Enterprise-Software-Test-Development-Engineer--RDSS-Intern-_JR2032342 · posted 2026-12-28
+- PayPal - Software Engineer Intern (Shanghai, China) https://paypal.wd1.myworkdayjobs.com/jobs/job/Shanghai-China/Software-Engineer-Intern_R0138873 · posted 2026-12-28
