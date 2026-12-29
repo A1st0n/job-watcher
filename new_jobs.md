@@ -8653,3 +8653,5 @@
 - RidgeTech Automation - Integrated Software Co-op (Cambridge, ON, Canada) https://ridgetech.bamboohr.com/careers/112/ · posted 2026-12-29
 - Co-operators - Systems Developer Intern - Digital Technology (Guelph, ON, Canada) https://recruiting.ultipro.com/COO5000COOP/JobBoard/89716f3e-90b1-4ae2-addd-f7e3010fabcd/OpportunityDetail?opportunityId=6e3c5421-f00c-4f8e-b09f-46426928bfeb · posted 2026-12-29
 - BNY - Associate Full-Stack Engineer (NYC) https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/84983 · posted 2026-12-29
+- SAIC - Junior Embedded Software Engineer Intern (Panama City Beach, FL, United States) https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620251 · posted 2026-12-29
+- Rocket Lab - Mechanical Development & Test Engineer I (Long Beach, CA) https://job-boards.greenhouse.io/rocketlab/jobs/8053936003 · posted 2026-10-28
