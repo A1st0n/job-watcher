@@ -8632,3 +8632,5 @@
 - Nvidia - AI Research Scientist - New College Grad 2027 (US, CA, Santa Clara) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-Research-Scientist---New-College-Grad-2027_JR2032405 · posted 2026-12-29
 - Microsoft - Research Intern - AI Frameworks (United States, Washington, Redmond) https://apply.careers.microsoft.com/careers/job/1970393557167996 · posted 2026-12-28
 - Nvidia - Research Scientist, Deep Learning and Computer Vision - New College Graduate (Taiwan, Taipei) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Taiwan-Taipei/Research-Scientist--Deep-Learning-and-Computer-Vision---New-College-Graduate_JR2031739 · posted 2026-12-29
+- Symbotic - Robotics Controls Engineer New Grad (Wilmington, MA) https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Robotics-Controls-Engineer_R8807 · posted 2026-12-20
+- Visa - Data Engineer (Foster City, CA) https://visa.wd5.myworkdayjobs.com/Visa/job/US---Foster-City-CA/Data-Engineer_REF088064W · posted 2026-12-15
