@@ -8642,3 +8642,11 @@
 - OMERS - Data Engineering Student Intern - Analytics & AI, 8 Months (Toronto, ON, Canada) https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student--Data-Engineering--Analytics---AI--Summer-2027--8-Months-_JR-8653 · posted 2026-12-29
 - OMERS - Software Engineer Co-op (Toronto, ON, Canada) https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student--Software-Engineer--Summer-2027--4-Months-_JR-8655 · posted 2026-12-29
 - Snap - Machine Learning Engineer (London, UK) https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/London-United-Kingdom/Machine-Learning-Engineer--Snapchat_R0047890 · posted 2026-12-29
+- Nvidia - Developer Technology Intern - Video (Germany, Wuerselen) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Wuerselen/Developer-Technology-Intern---Video_JR2029859 · posted 30+ days ago
+- Nvidia - Applied Physics ML Research Intern - Summer 2027 (US, CA, Santa Clara) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-Physics-ML-Research-Intern---Summer-2027_JR2031239 · posted 2026-12-15
+- Nvidia - AI Compiler Formal Verification Intern (Switzerland, Zurich) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Switzerland-Zurich/AI-Compiler-Formal-Verification-Intern_JR2027025 · posted 30+ days ago
+- Nvidia - AI Factory Digital Twin Intern - Summer 2027 (3 Locations) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-Factory-Digital-Twin-Intern---Summer-2027_JR2031587 · posted 2026-12-16
+- Woven - Software Engineer Intern - Embedded (Palo Alto, CA, Ann Arbor, MI) https://jobs.lever.co/woven-by-toyota/a732926c-44b0-460a-81da-e68eb4e73f02/apply · posted 2026-12-29
+- Woven - Software Engineer Intern - Tooling (Ann Arbor, MI) https://jobs.lever.co/woven-by-toyota/2560d437-1b0f-4fdf-80be-c2e9a1b13296/apply · posted 2026-12-29
+- Jack Henry - AI Platform Support Engineer Intern (Allen, TX, Springfield, MO) https://jackhenry.avature.net/careers/JobDetail/17712 · posted 2026-12-29
+- Techary - Graduate Developer (Orpington, UK) https://job-boards.eu.greenhouse.io/techary/jobs/5015838101 · posted 2026-12-29
