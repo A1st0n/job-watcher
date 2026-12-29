@@ -8680,3 +8680,7 @@
 - Qualcomm - Government Technologies Machine Learning / AI Engineer Intern - Multiple Teams (Boulder, CO, San Diego, CA) https://qualcomm.eightfold.ai/careers/job/446723037891 · posted 2026-12-29
 - Sharp Electronics - AI & Automation Intern (Montvale, NJ) https://job-boards.greenhouse.io/sharpelectronics/jobs/4562130009 · posted 2026-12-29
 - SAIC - Junior Embedded Software Engineer Intern (Panama City Beach, FL) https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620251 · posted 2026-12-29
+- Loop - AI Software Engineer Intern (Chicago, IL) https://ats.rippling.com/loop/jobs/0919abc2-5aad-45ef-8139-da04aea0d0b1 · posted 2026-12-29
+- Copart - Software Engineer Intern (Dallas, TX) https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113572 · posted 2026-12-29
+- Teradyne - Software Engineering Co-op (North Reading, MA) https://jobs.teradyne.com/Teradyne/job/North-Reading-Software-Engineering-Co-Op,-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1461696400/?ats=successfactors · posted 2026-12-29
+- Bealls - AI Specialist (Bradenton, FL) https://beallsinc.taleo.net/careersection/bealls+outlet+mobile/jobdetail.ftl?job=260000JT · posted 2026-12-29
