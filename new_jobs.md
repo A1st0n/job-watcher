@@ -8663,3 +8663,8 @@
 - Philips - Data AI/ML Engineer Intern - Image Guided Therapy Devices - Software R&D (Plymouth, MN) https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Plymouth-Minnesota-United-States/Intern---Data-AI-ML-Engineering---Plymouth--MN---Summer-2027_590404 · posted 2026-08-28
 - Redwire - Simulation Software Engineer Intern (Denver, CO) https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0766d99fc0176b0cd67871d57&id=8a7887a1a2397e2501a28aa5fbd24e59 · posted 2026-12-29
 - Altis - Software Engineering Intern (NYC) https://jobs.ashbyhq.com/altis/f791ece4-24ba-4c08-bdad-6f2e5a6c90d7/application?embed=true · posted 2026-12-29
+- Boston Dynamics - Manufacturing Test Engineer Co-Op (Waltham Office (POST)) https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Manufacturing-Test-Engineer-Co-Op_R3562
+- Netcompany - Software Developer - .NET (Leeds, UK) https://jobs.smartrecruiters.com/Netcompany1/744000169263186 · posted 2026-12-29
+- Bank of Montreal - Data Science Analyst New Grad - Audit AI & Analytics (Toronto, ON, Canada) https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--New-or-Recent-Graduate-Opportunity--Immediate-Start-Date---1-year-Contract_R260035132-1 · posted 2026-12-29
+- Parsons - Software Engineer (Centreville, VA) https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---VA-Centreville/Software-Engineer-TS_R190027 · posted 2026-12-29
+- Lindy - Full Stack Software Engineer – Early Career (SF) https://careers.lindy.ai/jobs/613760-full-stack-software-engineer-early-career?ats=teamtailor · posted 2026-05-17
