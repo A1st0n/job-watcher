@@ -8650,3 +8650,6 @@
 - Woven - Software Engineer Intern - Tooling (Ann Arbor, MI) https://jobs.lever.co/woven-by-toyota/2560d437-1b0f-4fdf-80be-c2e9a1b13296/apply · posted 2026-12-29
 - Jack Henry - AI Platform Support Engineer Intern (Allen, TX, Springfield, MO) https://jackhenry.avature.net/careers/JobDetail/17712 · posted 2026-12-29
 - Techary - Graduate Developer (Orpington, UK) https://job-boards.eu.greenhouse.io/techary/jobs/5015838101 · posted 2026-12-29
+- RidgeTech Automation - Integrated Software Co-op (Cambridge, ON, Canada) https://ridgetech.bamboohr.com/careers/112/ · posted 2026-12-29
+- Co-operators - Systems Developer Intern - Digital Technology (Guelph, ON, Canada) https://recruiting.ultipro.com/COO5000COOP/JobBoard/89716f3e-90b1-4ae2-addd-f7e3010fabcd/OpportunityDetail?opportunityId=6e3c5421-f00c-4f8e-b09f-46426928bfeb · posted 2026-12-29
+- BNY - Associate Full-Stack Engineer (NYC) https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/84983 · posted 2026-12-29
