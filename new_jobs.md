@@ -8668,3 +8668,15 @@
 - Bank of Montreal - Data Science Analyst New Grad - Audit AI & Analytics (Toronto, ON, Canada) https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--New-or-Recent-Graduate-Opportunity--Immediate-Start-Date---1-year-Contract_R260035132-1 · posted 2026-12-29
 - Parsons - Software Engineer (Centreville, VA) https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---VA-Centreville/Software-Engineer-TS_R190027 · posted 2026-12-29
 - Lindy - Full Stack Software Engineer – Early Career (SF) https://careers.lindy.ai/jobs/613760-full-stack-software-engineer-early-career?ats=teamtailor · posted 2026-05-17
+- Parsons - Data Science Intern () https://parsons.wd5.myworkdayjobs.com/Search/job/AE---Dubai/Data-Science-Intern_R189180
+- FedEx Freight - Data Scientist Intern (Memphis, TN) https://freight.wd108.myworkdayjobs.com/FXF_External_Career_Site/job/FXF-USUSAFXFMHQMemphis-Headquarters/Intern-Data-Scientist_RC5660 · posted 2026-10-22
+- Bank of Montreal - Data Science Analyst Co-op Intern - Audit AI & Analytics (Toronto, ON, Canada) https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--Summer-2027--Co-op-Internship----4-Months_R260032932-1 · posted 2026-12-29
+- Parsons - Electro-Optical Systems / Computer Vision Intern (Westminster, CO) https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---CO-Westminster/Electro-Optical-Systems---Computer-Vision-Intern---Summer-2027_R189936 · posted 2026-12-29
+- Forj Medical - Software Engineer Intern - Summer 2027 (Vadnais Heights, MN) https://jobs.dayforcehcm.com/en-US/minnetronix/candidateportal/jobs/1073 · posted 2026-12-29
+- Lindy - Software Engineer Intern (SF) https://careers.lindy.ai/jobs/656963-software-engineer-internship?ats=teamtailor · posted 2026-07-02
+- Forj Medical - Design Software Engineer Intern (St Paul, MN) https://jobs.dayforcehcm.com/en-US/minnetronix/candidateportal/jobs/1085 · posted 2026-12-29
+- DCA Design International - Software Student Placement Intern (Warwick, UK) https://careers.dca-design.com/jobs/6441352-software-student-placement?ats=teamtailor · posted 2026-09-18
+- Nordic Semiconductor - Wi-Fi SoC Software Intern (Bristol, UK) https://careers.nordicsemi.com/jobs/8854498-summer-internship-2027-wi-fi-soc-software-uk?ats=teamtailor · posted 2026-12-08
+- Qualcomm - Government Technologies Machine Learning / AI Engineer Intern - Multiple Teams (Boulder, CO, San Diego, CA) https://qualcomm.eightfold.ai/careers/job/446723037891 · posted 2026-12-29
+- Sharp Electronics - AI & Automation Intern (Montvale, NJ) https://job-boards.greenhouse.io/sharpelectronics/jobs/4562130009 · posted 2026-12-29
+- SAIC - Junior Embedded Software Engineer Intern (Panama City Beach, FL) https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620251 · posted 2026-12-29
