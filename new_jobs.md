@@ -8637,3 +8637,8 @@
 - Equifax - Software Engineer I (IND-Trivandrum-Equifax Analytics-PEC) https://equifax.wd5.myworkdayjobs.com/External/job/IND-Trivandrum-Equifax-Analytics-PEC/Software-Engineer-I_J00180778-1 · posted 2026-12-29
 - Qualcomm - FY27 Intern - AI Research Intern, Hod Hasharon, Israel (Hod Hasharon, Haifa District, Israel) https://qualcomm.eightfold.ai/careers/job/446723031153 · posted 2026-12-29
 - Symbotic - Software Engineer New Grad - Platform (Wilmington, MA) https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer---Platform_R8826 · posted 2026-12-21
+- VivSoft - Junior Salesforce Developer (Remote) https://vivsofttechnologiesfa.applytojob.com/apply/IgB6hQwXsr/Junior-Salesforce-Developer
+- OMERS - Full-Stack Developer Intern (Toronto, ON, Canada) https://omers.wd3.myworkdayjobs.com/omers_external/job/Head-Office-Toronto/Student--Full-Stack-Developer--Summer-2027--4-Months-_JR-8654 · posted 2026-12-29
+- OMERS - Data Engineering Student Intern - Analytics & AI, 8 Months (Toronto, ON, Canada) https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student--Data-Engineering--Analytics---AI--Summer-2027--8-Months-_JR-8653 · posted 2026-12-29
+- OMERS - Software Engineer Co-op (Toronto, ON, Canada) https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student--Software-Engineer--Summer-2027--4-Months-_JR-8655 · posted 2026-12-29
+- Snap - Machine Learning Engineer (London, UK) https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/London-United-Kingdom/Machine-Learning-Engineer--Snapchat_R0047890 · posted 2026-12-29
