@@ -8631,3 +8631,4 @@
 - Qualcomm - New Grad- Product & Test Engineer (Shanghai, China) https://qualcomm.eightfold.ai/careers/job/446723008190 · posted 2026-12-29
 - Nvidia - AI Research Scientist - New College Grad 2027 (US, CA, Santa Clara) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-Research-Scientist---New-College-Grad-2027_JR2032405 · posted 2026-12-29
 - Microsoft - Research Intern - AI Frameworks (United States, Washington, Redmond) https://apply.careers.microsoft.com/careers/job/1970393557167996 · posted 2026-12-28
+- Nvidia - Research Scientist, Deep Learning and Computer Vision - New College Graduate (Taiwan, Taipei) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Taiwan-Taipei/Research-Scientist--Deep-Learning-and-Computer-Vision---New-College-Graduate_JR2031739 · posted 2026-12-29
