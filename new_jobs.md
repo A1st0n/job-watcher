@@ -8626,3 +8626,5 @@
 - Bitdeer - Site Reliability Engineer Monitoring Platform Software Engineer (Austin, TX, San Jose, CA) https://bitdeer.breezy.hr/p/ed6314823d0c/apply · posted 2026-12-29
 - SpaceX - Embedded Software Engineer - Wireless, Starlink (Palo Alto, CA) https://boards.greenhouse.io/spacex/jobs/9001001002 · posted 2026-12-28
 - SpaceX - Embedded Software Engineer - Wireless (Redmond, WA) https://boards.greenhouse.io/spacex/jobs/9001002002 · posted 2026-12-28
+- Infinite Computer Solutions - Application Developer (California) https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26656&siteid=5008&PageType=JobDetails&jobid=62603 · posted 2026-12-29
+- Infinite Computer Solutions - Associate Application Developer (Indiana) https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26656&siteid=5008&PageType=JobDetails&jobid=58714 · posted 2026-12-29
