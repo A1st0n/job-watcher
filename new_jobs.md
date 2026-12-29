@@ -8628,3 +8628,4 @@
 - SpaceX - Embedded Software Engineer - Wireless (Redmond, WA) https://boards.greenhouse.io/spacex/jobs/9001002002 · posted 2026-12-28
 - Infinite Computer Solutions - Application Developer (California) https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26656&siteid=5008&PageType=JobDetails&jobid=62603 · posted 2026-12-29
 - Infinite Computer Solutions - Associate Application Developer (Indiana) https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26656&siteid=5008&PageType=JobDetails&jobid=58714 · posted 2026-12-29
+- Qualcomm - New Grad- Product & Test Engineer (Shanghai, China) https://qualcomm.eightfold.ai/careers/job/446723008190 · posted 2026-12-29
