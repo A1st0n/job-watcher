@@ -2112,5 +2112,43 @@
  "Inco AI": [
   "ashby",
   "inco"
- ]
+ ],
+ "Goodfire": [
+  "greenhouse",
+  "goodfire"
+ ],
+ "Doppel": [
+  "greenhouse",
+  "doppel"
+ ],
+ "NetBox Labs": [
+  "ashby",
+  "netboxlabs"
+ ],
+ "Teamworks": [
+  "ashby",
+  "teamworks"
+ ],
+ "SuperDial": [
+  "ashby",
+  "superdial"
+ ],
+ "Mujin": [
+  "lever",
+  "mujininc"
+ ],
+ "Amca": [
+  "ashby",
+  "amca"
+ ],
+ "Westmag": [
+  "ashby",
+  "westmag"
+ ],
+ "GovCIO": null,
+ "Navitas Business Consulting": [
+  "jazzhr",
+  "navitas"
+ ],
+ "Flexion": null
 }
