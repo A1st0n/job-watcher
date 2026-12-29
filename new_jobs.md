@@ -8585,3 +8585,44 @@
 - Boston Children's Hospital - Software Engineer Intern (Boston, MA) https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3777762 · posted 2026-12-28
 - AAA Northeast - Google Dialogflow Developer 1 (Providence, RI) https://aaanortheast.pinpointhq.com/en/postings/6487a980-4b9c-4b35-96f7-e8c3c0194162?ats=pinpointhq · posted 2026-11-17
 - United Airlines - Junior Full Stack Developer (Chicago, IL) https://careers.united.com/us/en/job/WHQ00027118 · posted 2026-12-28
+- Nvidia - Physical AI Technical Marketing Engineering Intern, Events and Program - Fall 2027 (US, CA, Santa Clara) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Physical-AI-Technical-Marketing-Engineering-Intern--Events-and-Program---Fall-2027_JR2028152 · posted 2026-12-29
+- Paylocity - Machine Learning Engineer Intern (Rochester, NY) https://2000recruiting.paylocity.com/Recruiting/Jobs/Details/47853 · posted 2026-12-04
+- Redwire - Software Engineer Intern (Centennial, CO) https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0766d99fc0176b0cd67871d57&id=8a78879ea2397f4701a25ba4ea0e0f1f · posted 2026-12-29
+- United States Steel - Software Engineer Intern (Pittsburgh, PA) https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25307&siteid=5238&PageType=JobDetails&jobid=3388655 · posted 2026-12-29
+- Paylocity - Implementation Software Engineer Intern (Pittsford, NY) https://2000recruiting.paylocity.com/Recruiting/Jobs/Details/49634 · posted 2026-12-19
+- United States Steel - IT / Software Intern (Fairfield, AL) https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25307&siteid=5238&PageType=JobDetails&jobid=3393474 · posted 2026-12-29
+- Paylocity - Software Engineer Intern - AI Labs (Pittsford, NY) https://2000recruiting.paylocity.com/Recruiting/Jobs/Details/48121 · posted 2026-10-02
+- Progress Rail - AI Intern 3 - Student Support (Southlake, TX) https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=772252 · posted 2026-12-29
+- ALTREN AI - AI Data Science Intern (London, UK) https://apply.workable.com/altrenai/j/1206BF981C/apply · posted 2026-12-29
+- ALTREN AI - AI Data Science Intern - Simulation Optimization and Reinforcement Learning (Santa Monica, CA) https://apply.workable.com/altrenai/j/263B34D737/apply · posted 2026-12-29
+- Progress Rail - Software Intern 3 - Student Support (Southlake, TX) https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=771481 · posted 2026-12-29
+- BAE Systems - Software Intern 2 (Manchester, NH, Nashua, NH, Hudson, NH, Merrimack, NH) https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=302042 · posted 2026-12-29
+- BAE Systems - Software Engineer 2 Intern (Wayne, NJ) https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=305469 · posted 2026-12-29
+- BAE Systems - Software Engineer 1 Intern (United States) https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=308347 · posted 2026-12-29
+- iCIMS - Software Engineer Intern (Holmdel, NJ) https://icims.pinpointhq.com/en/postings/e4ed33cf-6838-4be4-89e5-03c32a81f34b?ats=pinpointhq · posted 2026-11-06
+- KEB America - Software Design Engineer Intern (Shakopee, MN) https://recruiting.paylocity.com/Recruiting/Jobs/Details/4507357 · posted 2026-09-17
+- SWBC - Software Engineer Intern (San Antonio, TX) https://swbc.wd1.myworkdayjobs.com/swivel/job/San-Antonio-TX/Software-Engineering-Intern_R0015482 · posted 2026-09-08
+- NVIDIA - Product Management MBA Intern - Gaming, Content Creation, And PC AI (United States) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2028420 · posted 2026-12-28
+- Institute of Foundation Models - AI Research Intern - Product (Sunnyvale, CA) https://jobs.lever.co/ifm-us/4438cd6d-44cd-4945-a861-311c0b4015b8/apply · posted 2026-12-29
+- Cologix - Data Center AI and Software Development Intern (Columbus, OH) https://jobs.lever.co/cologix/c623c1e7-6951-46bf-abd7-9504ccb8c6b9/apply · posted 2026-12-29
+- Treatspace - Associate Full-Stack Product Engineer (Pittsburgh, PA) https://treatspace.applytojob.com/apply/bEPGfhaSO9/Associate-FullStack-Product-Engineer-AIForward · posted 2026-12-29
+- Infosys - Java Developer (Hartford, CT) https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25633&siteid=5439&PageType=JobDetails&jobid=2255597 · posted 2026-12-29
+- Infosys - Generative AI Engineer (Houston, TX, Dallas, TX, Raleigh, NC, Charlotte, NC, Richardson, TX) https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25633&siteid=5439&PageType=JobDetails&jobid=2255350 · posted 2026-12-29
+- Infosys - Java Fullstack Developer (Richardson, TX) https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25633&siteid=5439&PageType=JobDetails&jobid=2255403 · posted 2026-12-29
+- Infosys - Enterprise AI/Business Analyst - Data & Analytics-Business Consulting (Houston, TX, Dallas, TX, Charlotte, NC, Atlanta, GA) https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25633&siteid=5439&PageType=JobDetails&jobid=2253134 · posted 2026-12-29
+- BAE Systems - Systems Engineer 1 (Nashua, NH) https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=304823 · posted 2026-12-29
+- BAE Systems - Software Engineer 2 (Manchester, NH, Nashua, NH, Hudson, NH, Merrimack, NH) https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=306693 · posted 2026-12-29
+- BAE Systems - Power Supply Test Engineer (Fort Wayne, IN) https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=304672 · posted 2026-12-29
+- BAE Systems - Software Engineer 1 (Wayne, NJ) https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=305466 · posted 2026-12-29
+- BAE Systems - Product Test Engineer (Fort Wayne, IN) https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=306056 · posted 2026-12-29
+- BAE Systems - Test Engineer 2 (Fort Wayne, IN) https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=307669 · posted 2026-12-29
+- General Atomics - Software Developer 1 (United States) https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5221148 · posted 2026-12-29
+- KEB America - Software Design Engineer (Shakopee, MN) https://recruiting.paylocity.com/Recruiting/Jobs/Details/4736656 · posted 2026-12-16
+- General Atomics - Software Developer 2 (United States) https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5223369 · posted 2026-12-29
+- General Atomics - Machine Learning Engineer 1 (Poway, CA) https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5236877 · posted 2026-12-29
+- Microsoft - Software Engineer (Redmond, WA) https://apply.careers.microsoft.com/careers/job/1970393557073452 · posted 2026-12-29
+- NVIDIA - AI Research Scientist New Grad (Santa Clara, CA) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-Research-Scientist---New-College-Grad-2027_JR2032405 · posted 2026-12-28
+- Matrix Global - AI Engineer (Miami, FL) https://www.comeet.com/jobs/matrix-ifs/19.00F/ai-engineer/AF.57E · posted 2026-12-29
+- Bitdeer - Site Reliability Engineer Monitoring Platform Software Engineer (Austin, TX, San Jose, CA) https://bitdeer.breezy.hr/p/ed6314823d0c/apply · posted 2026-12-29
+- SpaceX - Embedded Software Engineer - Wireless, Starlink (Palo Alto, CA) https://boards.greenhouse.io/spacex/jobs/9001001002 · posted 2026-12-28
+- SpaceX - Embedded Software Engineer - Wireless (Redmond, WA) https://boards.greenhouse.io/spacex/jobs/9001002002 · posted 2026-12-28
