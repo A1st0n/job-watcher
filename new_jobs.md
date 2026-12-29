@@ -8635,3 +8635,4 @@
 - Symbotic - Robotics Controls Engineer New Grad (Wilmington, MA) https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Robotics-Controls-Engineer_R8807 · posted 2026-12-20
 - Visa - Data Engineer (Foster City, CA) https://visa.wd5.myworkdayjobs.com/Visa/job/US---Foster-City-CA/Data-Engineer_REF088064W · posted 2026-12-15
 - Equifax - Software Engineer I (IND-Trivandrum-Equifax Analytics-PEC) https://equifax.wd5.myworkdayjobs.com/External/job/IND-Trivandrum-Equifax-Analytics-PEC/Software-Engineer-I_J00180778-1 · posted 2026-12-29
+- Qualcomm - FY27 Intern - AI Research Intern, Hod Hasharon, Israel (Hod Hasharon, Haifa District, Israel) https://qualcomm.eightfold.ai/careers/job/446723031153 · posted 2026-12-29
