@@ -8694,3 +8694,6 @@
 - Motorola Solutions - Embedded Software Engineer (Allen, TX) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Allen-TX-TX139/Embedded-Software-Engineer_R71451 · posted 2026-12-29
 - Bosch - [SX/EIT-MM] Data & AI / AI Agent Engineer Intern (Thành phố Hồ Chí Minh, Hồ Chí Minh) https://jobs.smartrecruiters.com/BoschGroup/744000169357939 · posted 2026-12-30
 - Micron - Intern, Test Engineering (MSB, Singapore) https://micron.wd1.myworkdayjobs.com/External/job/MSB-Singapore/Intern--Test-Engineering_JR120783 · posted 2026-12-30
+- DC Water - Summer Intern - IT-Data and Analytics (Washington, DC) https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2390 · posted 2026-12-30
+- DC Water - Water Infrastructure Intern (Washington, DC) https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2407 · posted 2026-12-30
+- DC Water - Water Infrastructure Intern - Water Infrastructure (Washington, DC) https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2405 · posted 2026-12-30
