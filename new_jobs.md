@@ -8693,3 +8693,4 @@
 - SpaceX - AI Tutor – Humanities (Remote in USA) https://job-boards.greenhouse.io/spacexglobal/jobs/8946343002 · posted 2026-12-01
 - Motorola Solutions - Embedded Software Engineer (Allen, TX) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Allen-TX-TX139/Embedded-Software-Engineer_R71451 · posted 2026-12-29
 - Bosch - [SX/EIT-MM] Data & AI / AI Agent Engineer Intern (Thành phố Hồ Chí Minh, Hồ Chí Minh) https://jobs.smartrecruiters.com/BoschGroup/744000169357939 · posted 2026-12-30
+- Micron - Intern, Test Engineering (MSB, Singapore) https://micron.wd1.myworkdayjobs.com/External/job/MSB-Singapore/Intern--Test-Engineering_JR120783 · posted 2026-12-30
