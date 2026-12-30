@@ -8691,3 +8691,4 @@
 - IBM - Associate Data Engineer - AI & Analytics (Monroe, LA) https://careers.ibm.com/en_US/careers/JobDetail?jobId=129114 · posted 2026-12-30
 - Rocket Lab - Systems Engineer I (Tempe, AZ) https://job-boards.greenhouse.io/rocketlab/jobs/8245055003 · posted 2026-12-29
 - SpaceX - AI Tutor – Humanities (Remote in USA) https://job-boards.greenhouse.io/spacexglobal/jobs/8946343002 · posted 2026-12-01
+- Motorola Solutions - Embedded Software Engineer (Allen, TX) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Allen-TX-TX139/Embedded-Software-Engineer_R71451 · posted 2026-12-29
