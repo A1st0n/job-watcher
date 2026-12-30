@@ -8711,3 +8711,28 @@
 - RWS - AI Data Specialist - Maltese (London, UK, Birkirkara, Malta, Sliema, Malta, SF, Detroit, MI, Brussels, Belgium, Rome, Metropolitan City of Rome Capital, Italy, Melbourne VIC, Australia, NYC, Berlin, Germany, Valletta, Malta) https://jobs.lever.co/rws/5e7db9e1-5ca8-42e0-bd4f-ccdc415f0489/apply · posted 2026-12-30
 - Moog - Software Engineer Intern (Torrance, CA) https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Torrance-CA/Intern--Software-Engineering_R-26-22102 · posted 2026-12-30
 - Visa - Software Engineer (Bellevue, WA) https://visa.wd5.myworkdayjobs.com/Visa_Talent_Portal/job/US---Bellevue-WA/SW-Engineer_REF088996W-2 · posted 2026-12-30
+- Univera Healthcare - College Intern - AI Engineering (Rochester, NY, De Witt, NY, Utica, NY, Albany, NY, Binghamton, NY, Buffalo, NY) https://careers.univerahealthcare.com/us/en/job/JR104463 · posted 2026-12-30
+- CAPITAL Services - Data Scientist Intern (Sioux Falls, SD) https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d2e5186c-bd2b-4f25-b7b2-f7dcd02526e0&jobId=9201927629515_89&requisitionId=9201927629515_89 · posted 2026-12-30
+- Brooks Running - Run Research Data Science Intern (Seattle, WA) https://careers.brooksrunning.com/us/en/job/P-100095 · posted 2026-12-30
+- Brooks Running - AI & Data Innovation Intern (Seattle, WA) https://careers.brooksrunning.com/us/en/job/P-100099 · posted 2026-12-30
+- CAPITAL Services - Software Development Intern (Sioux Falls, SD) https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d2e5186c-bd2b-4f25-b7b2-f7dcd02526e0&jobId=9201943634243_28&requisitionId=9201943634243_28 · posted 2026-12-30
+- Brooks Running - AI and Data Innovation Intern (Seattle, WA) https://careers.brooksrunning.com/us/en/job/P-100098 · posted 2026-12-30
+- MITRE - Generative and Agentic AI Intern (McLean, VA, Bedford, MA) https://careers.mitre.org/us/en/job/R117796 · posted 2026-12-30
+- Kinetic Vision - Hardware Embedded Co-op (Cincinnati, OH) https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201321199122_1&requisitionId=9201321199122_1 · posted 2026-12-30
+- MITRE - Data Science Intern (McLean, VA) https://careers.mitre.org/us/en/job/R118209 · posted 2026-12-30
+- Kinetic Vision - Machine Learning and Data Engineering Co-op (Cincinnati, OH) https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201321465565_1&requisitionId=9201321465565_1 · posted 2026-12-30
+- Kinetic Vision - Web and Cloud Co-op (Cincinnati, OH) https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201321468788_1&requisitionId=9201321468788_1 · posted 2026-12-30
+- Kinetic Vision - Firmware Embedded Co-op (Cincinnati, OH) https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201418758664_305&requisitionId=9201418758664_305 · posted 2026-12-30
+- MITRE - Trustworthy AI Intern (McLean, VA) https://careers.mitre.org/us/en/job/R117833 · posted 2026-12-30
+- MITRE - Data Science and Engineering Intern (McLean, VA) https://careers.mitre.org/us/en/job/R117661 · posted 2026-12-30
+- MITRE - AI Solutions Architect Intern (McLean, VA, Bedford, MA, San Diego, CA) https://careers.mitre.org/us/en/job/R117733 · posted 2026-12-30
+- MITRE - AI Engineer Intern (McLean, VA, Bedford, MA) https://careers.mitre.org/us/en/job/R117620 · posted 2026-12-30
+- Genmab - Data Engineer and Analyst Intern - Databricks (Princeton, NJ) https://careers.genmab.com/global/en/job/R18979 · posted 2026-12-30
+- Colorfuel - Software Developer Intern (Minneapolis, MN) https://colorfuel.bamboohr.com/careers/59/ · posted 2026-12-30
+- UVA Health - Undergraduate / Graduate Research Assistant Intern - VR/AR Developer (Charlottesville, VA) https://careers.uvahealth.org/us/en/job/R0089451 · posted 2026-12-30
+- MITRE - Associate Generative AI Engineer (McLean, VA, Bedford, MA) https://careers.mitre.org/us/en/job/R117797 · posted 2026-12-30
+- MITRE - Associate Software Engineer (McLean, VA, Bedford, MA) https://careers.mitre.org/us/en/job/R118031 · posted 2026-12-30
+- MITRE - Associate Cloud Developer (McLean, VA) https://careers.mitre.org/us/en/job/R117424 · posted 2026-12-30
+- MITRE - Associate Systems Engineer (McLean, VA, Bedford, MA) https://careers.mitre.org/us/en/job/R118084 · posted 2026-12-30
+- MITRE - Associate Data Scientist (McLean, VA, Bedford, MA) https://careers.mitre.org/us/en/job/R117471 · posted 2026-12-30
+- MITRE - Associate Embedded Software Engineer (Bedford, MA) https://careers.mitre.org/us/en/job/R117606 · posted 2026-12-30
