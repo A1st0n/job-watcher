@@ -8687,3 +8687,5 @@
 - Qualitest - Enablement Intern - AI Center of Excellence (Remote in USA) https://careers.quality-ai.com/job/Santa-Clara-ENABLEMENTCOE-Intern-(AI-CoE)-CA-95054/62724944/?ats=successfactors · posted 2026-12-29
 - Together AI - Software Engineer New Grad (SF) https://job-boards.greenhouse.io/togetherai/jobs/5211582007 · posted 2026-09-18
 - Ventura Foods - Associate AI Engineer (Irvine, CA) https://jobs.venturafoods.com/job/Irvine-Associate-AI-Engineer-CA-92618/1452644800/?ats=successfactors · posted 2026-12-29
+- L3Harris Technologies - Software Engineering Intern (Lynchburg, VA) https://jobs.l3harris.com/job/Lynchburg-Software-Engineering-Intern-VA-24501-6952/1413299200/?ats=successfactors · posted 2026-12-29
+- IBM - Associate Data Engineer - AI & Analytics (Monroe, LA) https://careers.ibm.com/en_US/careers/JobDetail?jobId=129114 · posted 2026-12-30
