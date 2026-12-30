@@ -8702,3 +8702,6 @@
 - Nvidia - Software Engineering Intern, Agentic Log Analysis - 2027 (2 Locations) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Vietnam-Ho-Chi-Minh-City/Software-Engineering-Intern--Agentic-Log-Analysis---2027_JR2031744 · posted 2026-12-30
 - Nvidia - AI ML Engineering Intern, Agentic Log Analysis - 2027 (2 Locations) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Vietnam-Ho-Chi-Minh-City/AI-ML-Engineering-Intern--Agentic-Log-Analysis---2027_JR2031746 · posted 2026-12-30
 - Achievers - Junior Software Engineer (Toronto, ON, Canada) https://jobs.lever.co/achievers/fce30ae7-2bfc-4853-862b-fe6ab337feed/apply · posted 2026-12-30
+- Skydio - Embedded Software Engineer Intern - Fall 2027 (San Mateo, California, United States) https://jobs.ashbyhq.com/skydio/8994767e-fd53-4ca2-b0ef-fe0923c1e260 · posted 2026-12-30
+- Royal Bank of Canada - Data Engineer Intern (Toronto, ON, Canada) https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Data-Engineer--RBC-Amplify-2027_R-0000195458 · posted 2026-12-30
+- The Jackson Laboratory - Associate Scientific Software Engineer (Bar Harbor, ME, Farmington, CT) https://thejacksonlaboratory.wd503.myworkdayjobs.com/External_JAX/job/Bar-Harbor-Maine/Associate-Scientific-Software-Engineer_JR006495 · posted 2026-12-30
