@@ -8689,3 +8689,4 @@
 - Ventura Foods - Associate AI Engineer (Irvine, CA) https://jobs.venturafoods.com/job/Irvine-Associate-AI-Engineer-CA-92618/1452644800/?ats=successfactors · posted 2026-12-29
 - L3Harris Technologies - Software Engineering Intern (Lynchburg, VA) https://jobs.l3harris.com/job/Lynchburg-Software-Engineering-Intern-VA-24501-6952/1413299200/?ats=successfactors · posted 2026-12-29
 - IBM - Associate Data Engineer - AI & Analytics (Monroe, LA) https://careers.ibm.com/en_US/careers/JobDetail?jobId=129114 · posted 2026-12-30
+- Rocket Lab - Systems Engineer I (Tempe, AZ) https://job-boards.greenhouse.io/rocketlab/jobs/8245055003 · posted 2026-12-29
