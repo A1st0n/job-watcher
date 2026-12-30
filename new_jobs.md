@@ -8705,3 +8705,7 @@
 - Skydio - Embedded Software Engineer Intern - Fall 2027 (San Mateo, California, United States) https://jobs.ashbyhq.com/skydio/8994767e-fd53-4ca2-b0ef-fe0923c1e260 · posted 2026-12-30
 - Royal Bank of Canada - Data Engineer Intern (Toronto, ON, Canada) https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Data-Engineer--RBC-Amplify-2027_R-0000195458 · posted 2026-12-30
 - The Jackson Laboratory - Associate Scientific Software Engineer (Bar Harbor, ME, Farmington, CT) https://thejacksonlaboratory.wd503.myworkdayjobs.com/External_JAX/job/Bar-Harbor-Maine/Associate-Scientific-Software-Engineer_JR006495 · posted 2026-12-30
+- Databricks - AI FDE (Forward Deployed Engineer) - New Grad (2027) (New York City, New York; San Francisco, California) https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002 · posted 2026-12-23
+- Haemonetics - Software Development Intern - R&D (Boston, MA) https://haemonetics.wd5.myworkdayjobs.com/HAE/job/Boston-MA/Internship---R-D-Software-Development--Hybrid--Boston-_R11359 · posted 2026-12-30
+- Q2 - Software Engineer (Austin, TX, Lincoln, NE) https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Austin-TX/Software-Engineer_REQ-13280 · posted 2026-12-30
+- RWS - AI Data Specialist - Maltese (London, UK, Birkirkara, Malta, Sliema, Malta, SF, Detroit, MI, Brussels, Belgium, Rome, Metropolitan City of Rome Capital, Italy, Melbourne VIC, Australia, NYC, Berlin, Germany, Valletta, Malta) https://jobs.lever.co/rws/5e7db9e1-5ca8-42e0-bd4f-ccdc415f0489/apply · posted 2026-12-30
