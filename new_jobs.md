@@ -8709,3 +8709,5 @@
 - Haemonetics - Software Development Intern - R&D (Boston, MA) https://haemonetics.wd5.myworkdayjobs.com/HAE/job/Boston-MA/Internship---R-D-Software-Development--Hybrid--Boston-_R11359 · posted 2026-12-30
 - Q2 - Software Engineer (Austin, TX, Lincoln, NE) https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Austin-TX/Software-Engineer_REQ-13280 · posted 2026-12-30
 - RWS - AI Data Specialist - Maltese (London, UK, Birkirkara, Malta, Sliema, Malta, SF, Detroit, MI, Brussels, Belgium, Rome, Metropolitan City of Rome Capital, Italy, Melbourne VIC, Australia, NYC, Berlin, Germany, Valletta, Malta) https://jobs.lever.co/rws/5e7db9e1-5ca8-42e0-bd4f-ccdc415f0489/apply · posted 2026-12-30
+- Moog - Software Engineer Intern (Torrance, CA) https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Torrance-CA/Intern--Software-Engineering_R-26-22102 · posted 2026-12-30
+- Visa - Software Engineer (Bellevue, WA) https://visa.wd5.myworkdayjobs.com/Visa_Talent_Portal/job/US---Bellevue-WA/SW-Engineer_REF088996W-2 · posted 2026-12-30
