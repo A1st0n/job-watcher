@@ -8699,3 +8699,6 @@
 - DC Water - Water Infrastructure Intern - Water Infrastructure (Washington, DC) https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2405 · posted 2026-12-30
 - Loop - AI Software Engineer New Grad (Chicago, IL) https://ats.rippling.com/loop/jobs/a093ba53-8fd1-4b30-b44b-624e3c285e16 · posted 2026-12-30
 - Westat - Full Stack AI Engineer - AWS (Bethesda, MD) https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=82&siteid=5197&PageType=JobDetails&jobid=945891 · posted 2026-12-30
+- Nvidia - Software Engineering Intern, Agentic Log Analysis - 2027 (2 Locations) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Vietnam-Ho-Chi-Minh-City/Software-Engineering-Intern--Agentic-Log-Analysis---2027_JR2031744 · posted 2026-12-30
+- Nvidia - AI ML Engineering Intern, Agentic Log Analysis - 2027 (2 Locations) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Vietnam-Ho-Chi-Minh-City/AI-ML-Engineering-Intern--Agentic-Log-Analysis---2027_JR2031746 · posted 2026-12-30
+- Achievers - Junior Software Engineer (Toronto, ON, Canada) https://jobs.lever.co/achievers/fce30ae7-2bfc-4853-862b-fe6ab337feed/apply · posted 2026-12-30
