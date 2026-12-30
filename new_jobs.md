@@ -8684,3 +8684,6 @@
 - Copart - Software Engineer Intern (Dallas, TX) https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113572 · posted 2026-12-29
 - Teradyne - Software Engineering Co-op (North Reading, MA) https://jobs.teradyne.com/Teradyne/job/North-Reading-Software-Engineering-Co-Op,-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1461696400/?ats=successfactors · posted 2026-12-29
 - Bealls - AI Specialist (Bradenton, FL) https://beallsinc.taleo.net/careersection/bealls+outlet+mobile/jobdetail.ftl?job=260000JT · posted 2026-12-29
+- Qualitest - Enablement Intern - AI Center of Excellence (Remote in USA) https://careers.quality-ai.com/job/Santa-Clara-ENABLEMENTCOE-Intern-(AI-CoE)-CA-95054/62724944/?ats=successfactors · posted 2026-12-29
+- Together AI - Software Engineer New Grad (SF) https://job-boards.greenhouse.io/togetherai/jobs/5211582007 · posted 2026-09-18
+- Ventura Foods - Associate AI Engineer (Irvine, CA) https://jobs.venturafoods.com/job/Irvine-Associate-AI-Engineer-CA-92618/1452644800/?ats=successfactors · posted 2026-12-29

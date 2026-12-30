@@ -1775,3 +1775,7 @@
 
 # Added 2026-12-13: open roles at newly watched companies
 - [AI Research Intern](https://jobs.ashbyhq.com/pangramlabs/2d00752c-b3f2-40e1-9c50-60147c858d0b) — Pangram Labs, Brooklyn · posted 2026-10-04
+
+# Added 2026-12-30: open roles at newly watched companies
+- [Electrical Test Engineer I](https://jobs.ashbyhq.com/Amca/a7e46b04-2d58-4f6d-8e86-236d25d454a0) — Amca, El Segundo, CA · posted 2026-12-21
+- [Mechanical Test Engineer I](https://jobs.ashbyhq.com/Amca/3feee15f-eebf-47fc-b1e8-16214242446d) — Amca, El Segundo, CA · posted 2026-12-09
