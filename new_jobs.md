@@ -8692,3 +8692,4 @@
 - Rocket Lab - Systems Engineer I (Tempe, AZ) https://job-boards.greenhouse.io/rocketlab/jobs/8245055003 · posted 2026-12-29
 - SpaceX - AI Tutor – Humanities (Remote in USA) https://job-boards.greenhouse.io/spacexglobal/jobs/8946343002 · posted 2026-12-01
 - Motorola Solutions - Embedded Software Engineer (Allen, TX) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Allen-TX-TX139/Embedded-Software-Engineer_R71451 · posted 2026-12-29
+- Bosch - [SX/EIT-MM] Data & AI / AI Agent Engineer Intern (Thành phố Hồ Chí Minh, Hồ Chí Minh) https://jobs.smartrecruiters.com/BoschGroup/744000169357939 · posted 2026-12-30
