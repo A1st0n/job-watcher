@@ -8780,3 +8780,6 @@
 - Empower - Data Scientist Intern (Greenwood Village, CO) https://empower.wd12.myworkdayjobs.com/empower/job/CO-Greenwood-Village/Summer-2027-Intern---Data-Scientist_R0064444 · posted 2026-12-31
 - Northwestern Mutual - Data Engineer 1 (Milwaukee, WI) https://northwesternmutual.wd5.myworkdayjobs.com/corporate-careers/job/Milwaukee-WI-Corporate/Data-Engineer-I_JR-46561-1 · posted 2026-12-31
 - Amazon - Cloud Hardware Development Engineer – Early Career (Seattle, WA, Austin, TX, Cupertino, CA, Denver, CO) https://amazon.jobs/en/jobs/10627335/cloud-hardware-engineer-aws-early-career-2027 · posted 2026-12-31
+- Boston Dynamics - Systems Test Engineer Co-Op (Waltham Office (POST)) https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Systems-Test-Engineer-Co-Op_R3565
+- Overwatch Imaging - Computer Vision Intern - Computer Vision/AI (Hood River, OR) https://overwatchimaging.bamboohr.com/careers/102/ · posted 2026-12-31
+- Samsung Research America - Summer Intern - AI Wireless Research (Plano, TX) https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/9001225002 · posted 2026-12-31
