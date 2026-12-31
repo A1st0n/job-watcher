@@ -8773,3 +8773,10 @@
 - Marvell - AMS CAD - ML/AI Developer Intern (Ho Chi Minh) https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ho-Chi-Minh/AMS-CAD---ML-AI-Developer-Intern_2604463 · posted 2026-12-31
 - Qualcomm - FY27 Intern - Firmware/Embedded Software Engineering Internship - Canada (12 or 16 months) (Toronto, Ontario, Canada) https://qualcomm.eightfold.ai/careers/job/446721141411 · posted 2026-09-17
 - Rocket Lab -  Systems Engineer I  (Long Beach, CA) https://job-boards.greenhouse.io/rocketlab/jobs/8055035003 · posted 2026-10-28
+- Mayo Clinic - Computational Pathology and AI Intern (Rochester, MN) https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/388028 · posted 2026-12-31
+- Amazon - Cloud Hardware Development Engineer Intern (Seattle, WA, Cupertino, CA, Denver, CO) https://amazon.jobs/en/jobs/10640394/cloud-hardware-development-engineer-intern-summer-2027 · posted 2026-12-31
+- RosaicLabs - Platforms Intern (Santa Clara, CA) https://jobs.lever.co/rosaiclabs/ee22c3b4-9a3d-433d-adb2-6bb0affb126c/apply · posted 2026-12-31
+- Great West Casualty Company - Data Science Intern (South Sioux City, NE, Sioux City, IA) https://myjobs.adp.com/greatwestcareers/cx/job-details?reqId=5001222290906 · posted 2026-12-31
+- Empower - Data Scientist Intern (Greenwood Village, CO) https://empower.wd12.myworkdayjobs.com/empower/job/CO-Greenwood-Village/Summer-2027-Intern---Data-Scientist_R0064444 · posted 2026-12-31
+- Northwestern Mutual - Data Engineer 1 (Milwaukee, WI) https://northwesternmutual.wd5.myworkdayjobs.com/corporate-careers/job/Milwaukee-WI-Corporate/Data-Engineer-I_JR-46561-1 · posted 2026-12-31
+- Amazon - Cloud Hardware Development Engineer – Early Career (Seattle, WA, Austin, TX, Cupertino, CA, Denver, CO) https://amazon.jobs/en/jobs/10627335/cloud-hardware-engineer-aws-early-career-2027 · posted 2026-12-31
