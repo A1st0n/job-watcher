@@ -8783,3 +8783,4 @@
 - Boston Dynamics - Systems Test Engineer Co-Op (Waltham Office (POST)) https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Systems-Test-Engineer-Co-Op_R3565
 - Overwatch Imaging - Computer Vision Intern - Computer Vision/AI (Hood River, OR) https://overwatchimaging.bamboohr.com/careers/102/ · posted 2026-12-31
 - Samsung Research America - Summer Intern - AI Wireless Research (Plano, TX) https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/9001225002 · posted 2026-12-31
+- Qualcomm - FY27 Intern - PAL Firmware Development Internship - Canada (16 months) (Markham, Ontario, Canada) https://qualcomm.eightfold.ai/careers/job/446721229661 · posted 2026-09-23
