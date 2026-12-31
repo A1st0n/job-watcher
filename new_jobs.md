@@ -8751,3 +8751,4 @@
 - Dalio Family Office - IT Data Intern - Summer 2027 (Westport, CT) https://job-boards.greenhouse.io/marinomanagementllc/jobs/6307409004 · posted 2026-12-30
 - The Church of Jesus Christ of Latter-day Saints - Data Scientist Intern (Salt Lake City, UT) https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379723 · posted 2026-12-31
 - SpaceX - Software Engineer - Hardware Test & Automation, Starlink (Redmond, WA) https://boards.greenhouse.io/spacex/jobs/9003982002 · posted 2026-12-31
+- Nuro - 2027 Summer Intern, Embedded Software Engineer (Mountain View, California (HQ)) https://nuro.ai/careersitem?gh_jid=8470421 · posted 2026-12-30
