@@ -8755,3 +8755,4 @@
 - Agiliti - Associate Software Engineer (Eden Prairie, MN) https://agiliti.wd5.myworkdayjobs.com/Corporate/job/Minneapolis---Corporate/Associate-Software-Engineer_JR45226 · posted 2026-12-30
 - SpaceX - AI Tutor – Math (Remote in UK) https://job-boards.greenhouse.io/spacexglobal/jobs/8966546002 · posted 2026-12-31
 - Nuro - Embedded Software Engineer Intern (Mountain View, CA) https://nuro.ai/careersitem?gh_jid=8470421 · posted 2026-12-31
+- Onyx Odds - Data Science Associate (NYC) https://job-boards.greenhouse.io/onyxodds/jobs/4409822009 · posted 2026-09-20
