@@ -8736,3 +8736,14 @@
 - MITRE - Associate Systems Engineer (McLean, VA, Bedford, MA) https://careers.mitre.org/us/en/job/R118084 · posted 2026-12-30
 - MITRE - Associate Data Scientist (McLean, VA, Bedford, MA) https://careers.mitre.org/us/en/job/R117471 · posted 2026-12-30
 - MITRE - Associate Embedded Software Engineer (Bedford, MA) https://careers.mitre.org/us/en/job/R117606 · posted 2026-12-30
+- Qualitest - Software Development Intern (Remote in USA) https://careers.quality-ai.com/job/Santa-Clara-Internship-%C2%A0Software-Development-Intern-CA-95054/62740044/?ats=successfactors · posted 2026-12-30
+- Woven - Software Engineer Intern - Full Stack (Ann Arbor, MI) https://jobs.lever.co/woven-by-toyota/8a2a89e6-21ea-48ae-b62e-fec680b8aedd/apply · posted 2026-12-30
+- Tesla - Electrical Engineer Intern - Embedded Systems & Test Engineering, Supply Chain (Palo Alto, CA, Fremont, CA) https://www.tesla.com/careers/search/job/292731 · posted 2026-12-30
+- Activision-Blizzard - Software Engineering Co-op - Software Development (Vancouver, BC, Canada) https://xboxgaming.wd1.myworkdayjobs.com/External/job/Vancouver/XMLNAME-2027-Summer-Co-Ops---Software-Development---Demonware--Vancouver-_R028404 · posted 2026-12-18
+- Idaho National Laboratory - Embedded Software Engineer Intern (Idaho Falls, ID) https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2517 · posted 2026-12-30
+- The Kresge Foundation - Information Technology Intern (Troy, MI) https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=87274f4c-cc7a-4ce9-97ab-d86186933f96&jobId=9207393043473_149&requisitionId=9207393043473_149 · posted 2026-12-30
+- ITI Engineering - Applied AI Intern (Winter Springs, FL) https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8bd854a2-487e-4cb7-8a54-aded80e03e26&jobId=9201885573435_1&requisitionId=9201885573435_1 · posted 2026-12-30
+- Watlow - Rotational Engineer-AI Champion (St. Louis, MO) https://jobs.dayforcehcm.com/en-US/watlow/WATLOWCAREERSITE/jobs/20363 · posted 2026-12-30
+- Tesla - Systems Engineer - Energy Service Tooling (Hayward, CA) https://www.tesla.com/careers/search/job/293904 · posted 2026-12-30
+- TrustFlight - AI and Digital Solutions Engineer (Bracknell, UK) https://trustflight.recruitee.com/o/ai-and-digital-solutions-engineer · posted 2026-06-23
+- Phenom People - Product Development Engineer 1 - AI-Native (Horsham, PA) https://careers.phenom.com/global/en/job/P-104781 · posted 2026-12-30
