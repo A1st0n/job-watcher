@@ -8756,3 +8756,5 @@
 - SpaceX - AI Tutor – Math (Remote in UK) https://job-boards.greenhouse.io/spacexglobal/jobs/8966546002 · posted 2026-12-31
 - Nuro - Embedded Software Engineer Intern (Mountain View, CA) https://nuro.ai/careersitem?gh_jid=8470421 · posted 2026-12-31
 - Onyx Odds - Data Science Associate (NYC) https://job-boards.greenhouse.io/onyxodds/jobs/4409822009 · posted 2026-09-20
+- SetPoint Medical - Systems Engineering Intern (Valencia, Santa Clarita, CA) https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746293 · posted 2026-12-19
+- Auria - Junior-Mid Software Engineer - Sentinel (Ogden, UT) https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a78826058e20ec40158e56e507a02b2&id=8a7883aca184742f01a1c583303d71ac · posted 2026-12-26
