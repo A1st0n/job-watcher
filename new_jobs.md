@@ -8771,3 +8771,4 @@
 - Red Hawk Technologies - Entry Level AI Engineer (Cincinnati, OH) https://redhawktechnologies.applytojob.com/apply/E2isXl5Fee/Entry-Level-AI-Engineer · posted 2026-12-31
 - Marvell - Software/Firmware Intern (Ho Chi Minh) https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ho-Chi-Minh/Software-Firmware-Intern_2604634 · posted 2026-12-31
 - Marvell - AMS CAD - ML/AI Developer Intern (Ho Chi Minh) https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ho-Chi-Minh/AMS-CAD---ML-AI-Developer-Intern_2604463 · posted 2026-12-31
+- Qualcomm - FY27 Intern - Firmware/Embedded Software Engineering Internship - Canada (12 or 16 months) (Toronto, Ontario, Canada) https://qualcomm.eightfold.ai/careers/job/446721141411 · posted 2026-09-17
