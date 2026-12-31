@@ -8747,3 +8747,7 @@
 - Tesla - Systems Engineer - Energy Service Tooling (Hayward, CA) https://www.tesla.com/careers/search/job/293904 · posted 2026-12-30
 - TrustFlight - AI and Digital Solutions Engineer (Bracknell, UK) https://trustflight.recruitee.com/o/ai-and-digital-solutions-engineer · posted 2026-06-23
 - Phenom People - Product Development Engineer 1 - AI-Native (Horsham, PA) https://careers.phenom.com/global/en/job/P-104781 · posted 2026-12-30
+- Midland Scientific - Agentic AI Developer Intern (La Vista, NE) https://recruiting.paylocity.com/Recruiting/Jobs/Details/4758713 · posted 2026-12-29
+- Dalio Family Office - IT Data Intern - Summer 2027 (Westport, CT) https://job-boards.greenhouse.io/marinomanagementllc/jobs/6307409004 · posted 2026-12-30
+- The Church of Jesus Christ of Latter-day Saints - Data Scientist Intern (Salt Lake City, UT) https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379723 · posted 2026-12-31
+- SpaceX - Software Engineer - Hardware Test & Automation, Starlink (Redmond, WA) https://boards.greenhouse.io/spacex/jobs/9003982002 · posted 2026-12-31
