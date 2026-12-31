@@ -8769,3 +8769,5 @@
 - Manulife Financial - Associate Data Scientist (Boston, MA, Toronto, ON, Canada) https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Boston-Massachusetts/Associate-Data-Scientist_JR26110981-2 · posted 2026-12-31
 - Avera - Data Scientist (Sioux Falls, SD) https://avera.wd5.myworkdayjobs.com/avera-careers/job/Sioux-Falls-SD/Data-Scientist_R-260032151 · posted 2026-12-31
 - Red Hawk Technologies - Entry Level AI Engineer (Cincinnati, OH) https://redhawktechnologies.applytojob.com/apply/E2isXl5Fee/Entry-Level-AI-Engineer · posted 2026-12-31
+- Marvell - Software/Firmware Intern (Ho Chi Minh) https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ho-Chi-Minh/Software-Firmware-Intern_2604634 · posted 2026-12-31
+- Marvell - AMS CAD - ML/AI Developer Intern (Ho Chi Minh) https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ho-Chi-Minh/AMS-CAD---ML-AI-Developer-Intern_2604463 · posted 2026-12-31
