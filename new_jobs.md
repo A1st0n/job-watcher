@@ -8794,3 +8794,4 @@
 - Visa - Data Science Graduate (PL - Warsaw, Poland) https://visa.wd5.myworkdayjobs.com/Visa/job/PL---Warsaw-Poland/Data-Science-Graduate_REF089534W-1 · posted 2027-01-01
 - Qualcomm - FY27 Intern - AI/ML Research - Autonomous Agents - Canada (4 Months) (Markham, Ontario, Canada) https://qualcomm.eightfold.ai/careers/job/446722470696 · posted 2026-12-02
 - Boeing - Associate/Entry Level Design, Analysis and Test Engineer **Sign on Bonus Potential** (4 Locations) https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Associate-Entry-Level-Design--Analysis-and-Test-Engineer---Sign-on-Bonus-Potential--_JR2026532330 · posted 2026-12-20
+- NetJets - Software Engineer New Grad (Columbus, OH) https://netjets.jobs.hr.cloud.sap/job/Columbus-New-Grad-Software-Engineer-Interview-Day-OH-43219/1386337600/?ats=successfactors · posted 2026-12-14
