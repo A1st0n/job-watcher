@@ -8788,3 +8788,4 @@
 - IBM - AI Native Hardware & Software Codesign Intern (San Jose, CA, Yorktown Heights, NY) https://careers.ibm.com/en_US/careers/JobDetail?jobId=149488 · posted 2026-12-31
 - AddSecure - Junior Software Developer: Embedded Linux (Reading, UK) https://career.addsecure.com/jobs/8447809-junior-software-developer-working-on-embedded-linux-products?ats=teamtailor · posted 2026-09-24
 - Fortinet - Early Careers: Applied AI Engineer (Sunnyvale, CA) https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25587 · posted 2026-12-31
+- Medical Mutual of Ohio - Software Developer 1 (Brooklyn, OH) https://medmutual.rec.pro.ukg.net/MED1500MMOO/JobBoard/ef821115-21e9-4a27-9b98-50f8e2f05f30/OpportunityDetail?opportunityId=110cacb9-afdf-4c9c-a2ff-28df4cd84d42 · posted 2027-01-01
