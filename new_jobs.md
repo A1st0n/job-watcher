@@ -8801,3 +8801,4 @@
 - Apogee Research - Embedded Software Engineer (Arlington County, Arlington, VA) https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cc7b1562-35f8-45ea-ae99-92d84e0c5d46&jobId=9201233103824_1&requisitionId=9201233103824_1 · posted 2027-01-01
 - Qualcomm - FY27 Intern - AI Solutions Engineer - 3 months, Riyadh (Riyadh, Saudi Arabia) https://qualcomm.eightfold.ai/careers/job/446722155833 · posted 2026-11-25
 - Qualcomm - AI & Datacenter Business Development Intern (São Paulo) (Sao Paulo, São Paulo, Brazil) https://qualcomm.eightfold.ai/careers/job/446722651301 · posted 2026-12-11
+- NXP Semiconductors - Entry Level Product/Test Engineer (Austin, TX) https://nxp.myworkdayjobs.com/careers/job/Austin-Oakhill-Office/Entry-Level-Product-Test-Engineer_R-10067659 · posted 2026-12-09
