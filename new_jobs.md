@@ -8792,3 +8792,4 @@
 - Qualcomm - FY27 Intern - Firmware Engineering Internship - Canada (16 months) (Toronto, Ontario, Canada) https://qualcomm.eightfold.ai/careers/job/446722038614 · posted 2026-12-03
 - Siemens - Enterprise AI Engineer (United Kingdom) https://siemens.avature.net/en_US/externaljobs/JobDetail/528856 · posted 2027-01-01
 - Visa - Data Science Graduate (PL - Warsaw, Poland) https://visa.wd5.myworkdayjobs.com/Visa/job/PL---Warsaw-Poland/Data-Science-Graduate_REF089534W-1 · posted 2027-01-01
+- Qualcomm - FY27 Intern - AI/ML Research - Autonomous Agents - Canada (4 Months) (Markham, Ontario, Canada) https://qualcomm.eightfold.ai/careers/job/446722470696 · posted 2026-12-02
