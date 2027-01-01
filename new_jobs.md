@@ -8802,3 +8802,4 @@
 - Qualcomm - FY27 Intern - AI Solutions Engineer - 3 months, Riyadh (Riyadh, Saudi Arabia) https://qualcomm.eightfold.ai/careers/job/446722155833 · posted 2026-11-25
 - Qualcomm - AI & Datacenter Business Development Intern (São Paulo) (Sao Paulo, São Paulo, Brazil) https://qualcomm.eightfold.ai/careers/job/446722651301 · posted 2026-12-11
 - NXP Semiconductors - Entry Level Product/Test Engineer (Austin, TX) https://nxp.myworkdayjobs.com/careers/job/Austin-Oakhill-Office/Entry-Level-Product-Test-Engineer_R-10067659 · posted 2026-12-09
+- Qualcomm - 2026 Intern-Machine Learning/AI  Engineer (Beijing, China) https://qualcomm.eightfold.ai/careers/job/446717251723 · posted 2026-03-04
