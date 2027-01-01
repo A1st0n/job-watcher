@@ -8804,3 +8804,4 @@
 - NXP Semiconductors - Entry Level Product/Test Engineer (Austin, TX) https://nxp.myworkdayjobs.com/careers/job/Austin-Oakhill-Office/Entry-Level-Product-Test-Engineer_R-10067659 · posted 2026-12-09
 - Qualcomm - 2026 Intern-Machine Learning/AI  Engineer (Beijing, China) https://qualcomm.eightfold.ai/careers/job/446717251723 · posted 2026-03-04
 - Asbury Automotive Group - Software Development Intern (Sandy Springs, GA) https://jobs.dayforcehcm.com/en-US/asburyauto/ASBURYCAREERSITE/jobs/88983 · posted 2027-01-01
+- JANSON - Junior Data Analyst/Developer (Fort Cavazos, TX) https://recruiting.paylocity.com/Recruiting/Jobs/Details/4765768 · posted 2027-01-01
