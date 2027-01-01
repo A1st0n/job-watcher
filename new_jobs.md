@@ -8797,3 +8797,4 @@
 - NetJets - Software Engineer New Grad (Columbus, OH) https://netjets.jobs.hr.cloud.sap/job/Columbus-New-Grad-Software-Engineer-Interview-Day-OH-43219/1386337600/?ats=successfactors · posted 2026-12-14
 - Adidas - AI & Automation Engineering Intern - Software Engineering (Portland, OR) https://jobs.adidas-group.com/job/Portland-2027-US-Undergraduate-Internship-Software-Engineering-AI-&-Automation-Engineering-OR/1469945933/?ats=successfactors · posted 2027-01-01
 - Qualcomm - FY27 Intern - Deep Learning Research Internship - Embodied AI - Canada (4 Months) (Markham, Ontario, Canada) https://qualcomm.eightfold.ai/careers/job/446721858024 · posted 2026-10-29
+- The Church of Jesus Christ of Latter-day Saints - Software Engineer Technical Intern (Riverton, UT, Lehi, UT) https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379280 · posted 2027-01-01
