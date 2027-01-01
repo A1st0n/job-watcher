@@ -8793,3 +8793,4 @@
 - Siemens - Enterprise AI Engineer (United Kingdom) https://siemens.avature.net/en_US/externaljobs/JobDetail/528856 · posted 2027-01-01
 - Visa - Data Science Graduate (PL - Warsaw, Poland) https://visa.wd5.myworkdayjobs.com/Visa/job/PL---Warsaw-Poland/Data-Science-Graduate_REF089534W-1 · posted 2027-01-01
 - Qualcomm - FY27 Intern - AI/ML Research - Autonomous Agents - Canada (4 Months) (Markham, Ontario, Canada) https://qualcomm.eightfold.ai/careers/job/446722470696 · posted 2026-12-02
+- Boeing - Associate/Entry Level Design, Analysis and Test Engineer **Sign on Bonus Potential** (4 Locations) https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Associate-Entry-Level-Design--Analysis-and-Test-Engineer---Sign-on-Bonus-Potential--_JR2026532330 · posted 2026-12-20
