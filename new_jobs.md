@@ -8791,3 +8791,4 @@
 - Medical Mutual of Ohio - Software Developer 1 (Brooklyn, OH) https://medmutual.rec.pro.ukg.net/MED1500MMOO/JobBoard/ef821115-21e9-4a27-9b98-50f8e2f05f30/OpportunityDetail?opportunityId=110cacb9-afdf-4c9c-a2ff-28df4cd84d42 · posted 2027-01-01
 - Qualcomm - FY27 Intern - Firmware Engineering Internship - Canada (16 months) (Toronto, Ontario, Canada) https://qualcomm.eightfold.ai/careers/job/446722038614 · posted 2026-12-03
 - Siemens - Enterprise AI Engineer (United Kingdom) https://siemens.avature.net/en_US/externaljobs/JobDetail/528856 · posted 2027-01-01
+- Visa - Data Science Graduate (PL - Warsaw, Poland) https://visa.wd5.myworkdayjobs.com/Visa/job/PL---Warsaw-Poland/Data-Science-Graduate_REF089534W-1 · posted 2027-01-01
