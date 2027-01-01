@@ -8798,3 +8798,4 @@
 - Adidas - AI & Automation Engineering Intern - Software Engineering (Portland, OR) https://jobs.adidas-group.com/job/Portland-2027-US-Undergraduate-Internship-Software-Engineering-AI-&-Automation-Engineering-OR/1469945933/?ats=successfactors · posted 2027-01-01
 - Qualcomm - FY27 Intern - Deep Learning Research Internship - Embodied AI - Canada (4 Months) (Markham, Ontario, Canada) https://qualcomm.eightfold.ai/careers/job/446721858024 · posted 2026-10-29
 - The Church of Jesus Christ of Latter-day Saints - Software Engineer Technical Intern (Riverton, UT, Lehi, UT) https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379280 · posted 2027-01-01
+- Apogee Research - Embedded Software Engineer (Arlington County, Arlington, VA) https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cc7b1562-35f8-45ea-ae99-92d84e0c5d46&jobId=9201233103824_1&requisitionId=9201233103824_1 · posted 2027-01-01
