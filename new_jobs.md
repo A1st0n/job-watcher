@@ -8785,3 +8785,6 @@
 - Samsung Research America - Summer Intern - AI Wireless Research (Plano, TX) https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/9001225002 · posted 2026-12-31
 - Qualcomm - FY27 Intern - PAL Firmware Development Internship - Canada (16 months) (Markham, Ontario, Canada) https://qualcomm.eightfold.ai/careers/job/446721229661 · posted 2026-09-23
 - HMSA - Associate AI Engineer (Honolulu, HI) https://myjobs.adp.com/hmsacareers/cx/job-details?reqId=5001245930006 · posted 2026-12-31
+- IBM - AI Native Hardware & Software Codesign Intern (San Jose, CA, Yorktown Heights, NY) https://careers.ibm.com/en_US/careers/JobDetail?jobId=149488 · posted 2026-12-31
+- AddSecure - Junior Software Developer: Embedded Linux (Reading, UK) https://career.addsecure.com/jobs/8447809-junior-software-developer-working-on-embedded-linux-products?ats=teamtailor · posted 2026-09-24
+- Fortinet - Early Careers: Applied AI Engineer (Sunnyvale, CA) https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25587 · posted 2026-12-31
