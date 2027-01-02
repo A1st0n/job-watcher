@@ -8808,3 +8808,5 @@
 - Qualcomm - 2026 Intern- Software Development Wireless Communication Engineer (Shanghai, China) https://qualcomm.eightfold.ai/careers/job/446717250792 · posted 2026-03-04
 - WingSwept - Full Stack Web Developer Intern (Garner, NC) https://wingswept.bamboohr.com/careers/10/ · posted 2027-01-02
 - Flexi Software - Junior Full-Stack Software Engineer (Atlanta, GA) https://flexisoftware.applytojob.com/apply/BYaRf7Kn1m/Junior-FullStack-Software-Engineer · posted 2027-01-02
+- Qualcomm - Intern - GenAI Benchmarking (MLE) / On-Device Model Deployment (SWE) (Seoul, Korea, Republic of) https://qualcomm.eightfold.ai/careers/job/446719752421 · posted 2026-07-22
+- WoodmenLife - Software Engineer Intern (Omaha, NE) https://jobs.dayforcehcm.com/en-US/woodmenlife/CANDIDATEPORTAL/jobs/3048 · posted 2027-01-02
