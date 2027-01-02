@@ -8807,3 +8807,4 @@
 - JANSON - Junior Data Analyst/Developer (Fort Cavazos, TX) https://recruiting.paylocity.com/Recruiting/Jobs/Details/4765768 · posted 2027-01-01
 - Qualcomm - 2026 Intern- Software Development Wireless Communication Engineer (Shanghai, China) https://qualcomm.eightfold.ai/careers/job/446717250792 · posted 2026-03-04
 - WingSwept - Full Stack Web Developer Intern (Garner, NC) https://wingswept.bamboohr.com/careers/10/ · posted 2027-01-02
+- Flexi Software - Junior Full-Stack Software Engineer (Atlanta, GA) https://flexisoftware.applytojob.com/apply/BYaRf7Kn1m/Junior-FullStack-Software-Engineer · posted 2027-01-02
