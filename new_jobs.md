@@ -8805,3 +8805,5 @@
 - Qualcomm - 2026 Intern-Machine Learning/AI  Engineer (Beijing, China) https://qualcomm.eightfold.ai/careers/job/446717251723 · posted 2026-03-04
 - Asbury Automotive Group - Software Development Intern (Sandy Springs, GA) https://jobs.dayforcehcm.com/en-US/asburyauto/ASBURYCAREERSITE/jobs/88983 · posted 2027-01-01
 - JANSON - Junior Data Analyst/Developer (Fort Cavazos, TX) https://recruiting.paylocity.com/Recruiting/Jobs/Details/4765768 · posted 2027-01-01
+- Qualcomm - 2026 Intern- Software Development Wireless Communication Engineer (Shanghai, China) https://qualcomm.eightfold.ai/careers/job/446717250792 · posted 2026-03-04
+- WingSwept - Full Stack Web Developer Intern (Garner, NC) https://wingswept.bamboohr.com/careers/10/ · posted 2027-01-02
